@@ -1,7 +1,7 @@
 import os, json, base64, urllib.request, urllib.error
 A='Basic '+base64.b64encode(f"{os.environ['JS_LOGIN']}:{os.environ['JS_TOKEN']}".encode()).decode()
 def api(p,data=None,m='GET'):
-    r=urllib.request.Request('https://api.jumpseller.com/v1/'+p,method=m,headers={'Authorization':A,'Content-Type':'application/json','User-Agent':'sdt-bot'},data=json.dumps(data).encode() if data else None)
+    r=urllib.request.Request('https://api.jumpseller.com/v1/'+p,method=m,headers=dict({'Authorization':A,'User-Agent':'sdt-bot'},**({'Content-Type':'application/json'} if data else {})),data=json.dumps(data).encode() if data else None)
     try: return json.loads(urllib.request.urlopen(r,timeout=60).read())
     except urllib.error.HTTPError as e: raise Exception(f'{e.code} {e.read()[:300]}')
 cfg=json.load(open('jumpseller/paginas.json')); log=[]
