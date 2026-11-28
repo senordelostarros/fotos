@@ -140,6 +140,9 @@ DATOS = {
     'sopletear': ['ms-pistola-de-sopletear-corta.jpg', (0.18, 0.22), 'Es una pistola de sopletear',
                   'Pistola de sopletear corta', 'DG10B1',
                   ['Limpia piezas con aire', 'Gatillo de control', 'Para compresor'], 10450, False],
+    'probador-bat': ['ms5-probador-de-bateria-y-alternador-12-v-1.jpg', (0.36, 0.30), 'Es un probador de batería',
+                     'Probador de batería y alternador 12 V YATO', 'YT83101',
+                     ['Revisa batería y alternador', 'Lectura al instante', 'Pinzas para bornes'], 16489, True],
 }
 CARD = {'fundas280': 'card-fundas-250.png'}
 PREG = {'jabon': ('¿Adivinas qué', 'producto es?'), 'orings': ('¿Adivinas qué', 'producto es?'), 'cable': ('¿Sabes qué', 'cable es este?'), 'williams': ('¿Adivinas qué', 'producto es?'), 'fundas280': ('¿Adivinas qué', 'producto es?')}
