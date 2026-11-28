@@ -3,17 +3,19 @@
  "actualizar": [
   {
    "id": 2316292,
-   "status": "public",
-   "meta_description": "Tips de taller, guías rápidas y novedades del mundo automotriz. Aporte de El Señor de los Tarros."
+   "body": "<div style=\"font-family:Poppins,Arial,sans-serif\"><p style=\"font-size:17px\">Tips de taller, guías rápidas y novedades del rubro. Gratis, para que trabajes mejor. Un aporte de El Señor de los Tarros al mundo automotriz.</p><a href=\"/llave-de-torque-errores\" style=\"display:flex;gap:16px;align-items:center;flex-wrap:wrap;border:1px solid #e3e7eb;border-left:8px solid #FFC72C;border-radius:14px;padding:14px;text-decoration:none;color:#1D2126;margin:14px 0\"><img src=\"https://senordelostarros.github.io/fotos/trabajo/tecnicos/torque/1-portada.jpg\" alt=\"\" style=\"width:160px;border-radius:10px\"><span style=\"flex:1;min-width:200px\"><span style=\"background:#FFC72C;font-weight:700;font-size:12px;border-radius:99px;padding:3px 10px\">Tip de taller</span><br><b style=\"font-size:20px\">¿Estás usando mal tu llave de torque?</b><br><span style=\"color:#5b646d\">Para qué sirve, cómo se usa en 3 pasos y 3 errores que la descalibran.</span><br><span style=\"color:#1D2126;font-weight:700\">Leer artículo →</span></span></a><p style=\"color:#5b646d\">Próximamente: cómo leer un probador de batería · encontrar un rodamiento malo por el sonido.</p></div>"
   },
   {
    "id": 2918133,
    "categories": [
     {
-     "id": 1021877
+     "id": 1021877,
+     "name": "Blog"
     }
    ],
-   "meta_description": "Para qué sirve la llave de torque, cómo se usa en 3 pasos y los 3 errores que la descalibran."
+   "category_ids": [
+    1021877
+   ]
   }
  ]
 }
