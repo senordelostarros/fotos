@@ -1,0 +1,24 @@
+{
+ "crear": [
+  {
+   "title": "¿Estás usando mal tu llave de torque?",
+   "permalink": "llave-de-torque-errores",
+   "meta_description": "Para qué sirve la llave de torque, cómo se usa en 3 pasos y los 3 errores que la descalibran. Tips de taller de El Señor de los Tarros.",
+   "body": "<p><img src=\"https://senordelostarros.github.io/fotos/trabajo/tecnicos/torque/1-portada.jpg\" alt=\"¿Estás usando mal tu llave de torque?\" style=\"max-width:100%;border-radius:12px\"></p>\n<h2>Para qué sirve</h2>\n<p>La llave de torque aprieta pernos y tuercas <b>a la fuerza exacta que indica el fabricante</b>. Si aprietas de más, puedes romper el perno o barrer el hilo; si aprietas de menos, la pieza se suelta con la vibración.</p>\n<p>Se usa, por ejemplo, en tuercas de rueda, tapa de culata, cárter, bujías y en general en piezas de aluminio, que son más delicadas.</p>\n<h2>Cómo se usa, en 3 pasos</h2>\n<ol style=\"padding-left:20px\"><li><b>Busca el torque.</b> Está en el manual del vehículo o de la pieza, en Nm (newton metro) o lb·pie.</li>\n<li><b>Marca el valor.</b> Gira el mango hasta que la escala muestre el torque exacto.</li>\n<li><b>Aprieta hasta el \"clic\".</b> Tira suave y parejo. Cuando suena el clic, detente: ya llegaste.</li></ol>\n<h2>3 errores que la descalibran</h2>\n<div style=\"border-left:5px solid #d64541;background:#fdf1f0;padding:12px 16px;border-radius:8px;margin:10px 0\"><b>Guardarla apretada.</b> Después de usarla, déjala en el valor más bajo de la escala (no bajo cero). Si queda tensa, el resorte pierde precisión.</div>\n<div style=\"border-left:5px solid #d64541;background:#fdf1f0;padding:12px 16px;border-radius:8px;margin:10px 0\"><b>Usarla para soltar pernos.</b> Para soltar usa un barrote o una llave común. La llave de torque es un instrumento de medición.</div>\n<div style=\"border-left:5px solid #d64541;background:#fdf1f0;padding:12px 16px;border-radius:8px;margin:10px 0\"><b>Seguir apretando después del clic.</b> El clic avisa que llegaste. Si sigues, aplicas más torque del indicado.</div>\n<div style=\"border-left:5px solid #2ea05a;background:#eaf7ef;padding:12px 16px;border-radius:8px;margin:16px 0\"><b>Tip:</b> manda a revisar su calibración una vez al año, o antes si se cayó o la usas a diario.</div>\n<div style=\"display:flex;gap:16px;align-items:center;border:2px solid #FFC72C;border-radius:16px;padding:14px;margin-top:26px;flex-wrap:wrap\"><img style=\"width:150px;height:110px;object-fit:contain\" src=\"https://senordelostarros.github.io/fotos/ms-llave-de-torque-cuadrante-12-dual-nm-y-ftlb-20-100-nm-y-15-75-lbpie.jpg\" alt=\"\"><div><b>Llave de torque 1/2\" dual 20-100 Nm YATO</b><span>Código YT-07413 · escala en Nm y lb·pie</span><div style=\"font-weight:800;font-size:20px\">$131.989 + IVA</div>\n<a style=\"display:inline-block;background:#FFC72C;color:#1D2126;font-weight:700;text-decoration:none;padding:10px 16px;border-radius:10px;margin-top:6px\" href=\"https://elsenordelostarros.cl/llave-de-torque-cuadrante-12-dual-nm-y-ftlb-20-100-nm-y-15-75-lbpie\" target=\"_top\">Ver en la tienda</a></div></div>\n",
+   "status": "available",
+   "categories": [
+    {
+     "id": 1021877
+    }
+   ]
+  }
+ ],
+ "actualizar": [
+  {
+   "id": 2316292,
+   "title": "Rincón del Mecánico",
+   "status": "available",
+   "meta_description": "Tips de taller, guías rápidas y novedades del mundo automotriz. Aporte de El Señor de los Tarros."
+  }
+ ]
+}
