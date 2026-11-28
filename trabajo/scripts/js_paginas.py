@@ -5,7 +5,7 @@ def api(p,data=None,m='GET'):
     try: return json.loads(urllib.request.urlopen(r,timeout=60).read())
     except urllib.error.HTTPError as e: raise Exception(f'{e.code} {e.read()[:300]}')
 cfg=json.load(open('jumpseller/paginas.json')); log=[]
-existentes={x['page']['permalink']:x['page']['id'] for x in api('pages.json?limit=100')}
+existentes={x['page']['permalink']:x['page']['id'] for x in api('pages.json')}
 for pg in cfg.get('crear',[]):
     try:
         if pg['permalink'] in existentes:
