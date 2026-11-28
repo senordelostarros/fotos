@@ -1,0 +1,18 @@
+name: Jumpseller sondeo
+on:
+  push:
+    paths: ['trabajo/scripts/js_sondeo.py']
+permissions:
+  contents: write
+jobs:
+  s:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 trabajo/scripts/js_sondeo.py
+        env:
+          JS_LOGIN: ${{ secrets.JUMPSELLER_LOGIN }}
+          JS_TOKEN: ${{ secrets.JUMPSELLER_TOKEN }}
+      - run: |
+          git config user.name "fotos-bot"; git config user.email "fotos-bot@users.noreply.github.com"
+          git add jumpseller/sondeo.txt; git commit -m "sondeo" || true; git pull --rebase origin main; git push origin HEAD:main
