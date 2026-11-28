@@ -1,2 +1,2 @@
-CREADA id 2918133 /llave-de-torque-errores status public
-ACTUALIZADA id 2316292 titulo Rincón del Mecánico status hidden /blog
+ACTUALIZADA id 2316292 titulo Rincón del Mecánico status public /blog
+ACTUALIZADA id 2918133 titulo ¿Estás usando mal tu llave de torque? status public /llave-de-torque-errores
