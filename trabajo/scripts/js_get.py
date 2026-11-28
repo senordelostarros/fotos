@@ -13,6 +13,13 @@ for pid in open('jumpseller/get.txt').read().split():
             try:
                 r=get('https://elsenordelostarros.cl'+path,False); h=r.read().decode('utf8','ignore'); out['URL '+path]=f'{r.status} final={r.url} error={"pudimos encontrar" in h} torque={"torque" in h.lower()}'
             except urllib.error.HTTPError as e: out['URL '+path]=f'HTTP {e.code}'
+        import re
+        for path in ('/llave-de-torque-errores','/blog','/'):
+            try:
+                h=get('https://elsenordelostarros.cl'+path,False).read().decode('utf8','ignore')
+                out['LINKS '+path]=sorted(set(re.findall(r'<a[^>]+href="([^"]*)"[^>]*>(?:\s|<[^>]+>)*([^<]{0,40})',h)))
+                out['LINKS '+path]=[x for x in out['LINKS '+path] if 'blog' in (x[0]+x[1]).lower() or 'rinc' in (x[0]+x[1]).lower()]
+            except Exception as e: out['LINKS '+path]=str(e)
         json.dump(out,open('jumpseller/get-pages.json','w'),indent=1,ensure_ascii=False); continue
     p=json.loads(get(f'https://api.jumpseller.com/v1/products/{pid}.json').read()); p=p.get('product',p)
     for k in ('description','images'): p.pop(k,None)
