@@ -174,5 +174,39 @@
  "URL /rincon-del-mecanico": "HTTP 404",
  "URL /blog/rincon-del-mecanico": "HTTP 404",
  "URL /pages": "HTTP 404",
- "URL /blog/blog": "HTTP 404"
+ "URL /blog/blog": "HTTP 404",
+ "LINKS /llave-de-torque-errores": [
+  [
+   "/blog",
+   "Rincón del Mecánico"
+  ],
+  [
+   "/blog-1",
+   "Blog"
+  ]
+ ],
+ "LINKS /blog": [
+  [
+   "/blog",
+   "Rincón del Mecánico"
+  ],
+  [
+   "/blog-1",
+   "Blog"
+  ],
+  [
+   "https://elsenordelostarros.cl/blog",
+   "Español (Chile) "
+  ],
+  [
+   "https://elsenordelostarros.cl/en/blog",
+   "English\n      "
+  ]
+ ],
+ "LINKS /": [
+  [
+   "/blog",
+   "Rincón del Mecánico"
+  ]
+ ]
 }
