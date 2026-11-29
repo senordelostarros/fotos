@@ -1,3 +1,9 @@
+2026-11-29 14:29 UTC · hoy 2026-11-29 · REAL
+vuelve a precio normal: Probador de batería y alternador 12 V (id 37114320) precio 13191.0 -> 16489
+   OK ahora precio 16489.0 stock 0
+BOMBA -20%: Cubo para comprimir caliper de freno (id 37114270) precio 8789.0 -> 7031
+   OK ahora precio 7031.0 stock 0
+
 2026-11-28 18:06 UTC · hoy 2026-11-28 · REAL
 vuelve a precio normal: ESTETOSCOPIO PARA DETECTAR RUIDO DE MOTORES (id 27697880) precio 10890.0 -> 10890
    OK ahora precio 10890.0 stock 5
