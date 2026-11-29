@@ -143,9 +143,18 @@ DATOS = {
     'probador-bat': ['ms5-probador-de-bateria-y-alternador-12-v-1.jpg', (0.36, 0.30), 'Es un probador de batería',
                      'Probador de batería y alternador 12 V YATO', 'YT83101',
                      ['Revisa batería y alternador', 'Lectura al instante', 'Pinzas para bornes'], 16489, True],
+    'cubo-caliper': ['ms5-cubo-para-comprimir-caliper-de-freno.jpg', (0.72, 0.62), 'Es un cubo para comprimir caliper',
+                     'Cubo para comprimir caliper de freno YATO', 'YT0683',
+                     ['Retrae el pistón trasero', 'Para cambio de pastillas', 'GM, Ford, Chrysler y Fiat'], 8789, True],
+    'extractor-plumas': ['ms5-extractor-de-plumas-de-limpiaparabrisas-1.jpg', (0.30, 0.55), 'Es un extractor de plumas',
+                         'Extractor de brazos de limpiaparabrisas YATO', 'YT0846',
+                         ['Saca el brazo sin dañarlo', 'Tornillo de presión', 'Para autos y camionetas'], 7689, False],
+    'embudo-filtro': ['ms5-embudo-con-filtro-para-aceite-y-combustible.jpg', (0.50, 0.84), 'Es un embudo con filtro',
+                      'Embudo con filtro YATO', 'YT0696',
+                      ['Filtra impurezas al cargar', 'Aceite y combustible', 'Pico largo, sin derrames'], 5159, False],
 }
 CARD = {'fundas280': 'card-fundas-250.png'}
-PREG = {'jabon': ('¿Adivinas qué', 'producto es?'), 'orings': ('¿Adivinas qué', 'producto es?'), 'cable': ('¿Sabes qué', 'cable es este?'), 'williams': ('¿Adivinas qué', 'producto es?'), 'fundas280': ('¿Adivinas qué', 'producto es?')}
+PREG = {'embudo-filtro': ('¿Adivinas qué', 'producto es?'), 'jabon': ('¿Adivinas qué', 'producto es?'), 'orings': ('¿Adivinas qué', 'producto es?'), 'cable': ('¿Sabes qué', 'cable es este?'), 'williams': ('¿Adivinas qué', 'producto es?'), 'fundas280': ('¿Adivinas qué', 'producto es?')}
 CLAVE, OUT, TMP = sys.argv[1], sys.argv[2], sys.argv[3]
 FOTO, ZP, ES, NOM, COD, USOS, PRECIO, BOMBA = DATOS[CLAVE]
 W, H, FPS = 1080, 1920, 30
