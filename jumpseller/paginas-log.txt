@@ -1,1 +1,2 @@
-ACTUALIZADA id 2918133 titulo ¿Estás usando mal tu llave de torque? status public /llave-de-torque-errores
+CREADA id 2918768 /comparativa-launch-x431-pro3-vs-foxwell-i70bt status public
+ACTUALIZADA id 2316292 titulo Rincón del Mecánico status public /blog
