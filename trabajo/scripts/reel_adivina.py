@@ -152,9 +152,18 @@ DATOS = {
     'embudo-filtro': ['ms5-embudo-con-filtro-para-aceite-y-combustible.jpg', (0.50, 0.84), 'Es un embudo con filtro',
                       'Embudo con filtro YATO', 'YT0696',
                       ['Filtra impurezas al cargar', 'Aceite y combustible', 'Pico largo, sin derrames'], 5159, False],
+    'extractor-pernos': ['ms5-juego-extractor-de-pernos-cola-de-chancho.jpg', (0.22, 0.30), 'Es un extractor de pernos',
+                         'Extractor de pernos cortados YATO', 'YT0590',
+                         ['Saca pernos cortados o barridos', 'Rosca izquierda', '5 medidas en estuche'], 6589, True],
+    'aceitera': ['ms5-aceitera-manual-con-aplicador-flexible-300-cc.jpg', (0.30, 0.18), 'Es una aceitera manual',
+                 'Aceitera manual 300 cc YATO', 'YT06913',
+                 ['Aplicador flexible', 'Llega a puntos difíciles', 'Gatillo de bombeo'], 8679, False],
+    'seeger-ext': ['ms5-display-de-seguros-seeger-externos-300-unidades.jpg', (0.50, 0.50), 'Son seguros seeger',
+                   'Seguros seeger externos YATO 300 u.', 'YT06880',
+                   ['300 unidades surtidas', 'Varias medidas', 'Caja organizadora'], 10989, False],
 }
 CARD = {'fundas280': 'card-fundas-250.png'}
-PREG = {'embudo-filtro': ('¿Adivinas qué', 'producto es?'), 'jabon': ('¿Adivinas qué', 'producto es?'), 'orings': ('¿Adivinas qué', 'producto es?'), 'cable': ('¿Sabes qué', 'cable es este?'), 'williams': ('¿Adivinas qué', 'producto es?'), 'fundas280': ('¿Adivinas qué', 'producto es?')}
+PREG = {'seeger-ext': ('¿Adivinas qué', 'producto es?'), 'embudo-filtro': ('¿Adivinas qué', 'producto es?'), 'jabon': ('¿Adivinas qué', 'producto es?'), 'orings': ('¿Adivinas qué', 'producto es?'), 'cable': ('¿Sabes qué', 'cable es este?'), 'williams': ('¿Adivinas qué', 'producto es?'), 'fundas280': ('¿Adivinas qué', 'producto es?')}
 CLAVE, OUT, TMP = sys.argv[1], sys.argv[2], sys.argv[3]
 FOTO, ZP, ES, NOM, COD, USOS, PRECIO, BOMBA = DATOS[CLAVE]
 W, H, FPS = 1080, 1920, 30
