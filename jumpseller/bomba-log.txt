@@ -1,3 +1,9 @@
+2026-11-30 23:17 UTC · hoy 2026-11-30 · REAL
+vuelve a precio normal: Cubo para comprimir caliper de freno (id 37114270) precio 8789.0 -> 8789
+   OK ahora precio 8789.0 stock 0
+BOMBA -20%: Juego extractor de pernos cola de chancho (id 37114242) precio 5271.0 -> 5271
+   OK ahora precio 5271.0 stock 0
+
 2026-11-30 10:42 UTC · hoy 2026-11-30 · REAL
 vuelve a precio normal: Cubo para comprimir caliper de freno (id 37114270) precio 7031.0 -> 8789
    OK ahora precio 8789.0 stock 0
