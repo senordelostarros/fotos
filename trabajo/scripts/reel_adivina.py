@@ -161,9 +161,18 @@ DATOS = {
     'seeger-ext': ['ms5-display-de-seguros-seeger-externos-300-unidades.jpg', (0.50, 0.50), 'Son seguros seeger',
                    'Seguros seeger externos YATO 300 u.', 'YT06880',
                    ['300 unidades surtidas', 'Varias medidas', 'Caja organizadora'], 10989, False],
+    'ganchos': ['ms5-juego-de-4-ganchos-largos-240-mm.jpg', (0.80, 0.12), 'Son ganchos largos',
+                'Juego de 4 ganchos largos 240 mm YATO', 'YT08429',
+                ['Sacan sellos y o-rings', 'Llegan a lo más profundo', 'Mango antideslizante'], 7689, True],
+    'abrazaderas': ['ms5-display-de-abrazaderas-con-perno-26-piezas.jpg', (0.62, 0.40), 'Son abrazaderas con perno',
+                    'Abrazaderas con perno YATO 26 piezas', 'YT06782',
+                    ['26 abrazaderas surtidas', 'Para mangueras', 'Caja organizadora'], 8789, False],
+    'alicate-abrazaderas': ['ms5-alicate-saca-abrazaderas-de-manguera-230-mm-2.jpg', (0.50, 0.12), 'Es un alicate saca abrazaderas',
+                            'Alicate saca abrazaderas 230 mm YATO', 'YT0651',
+                            ['Abre abrazaderas de resorte', 'Traba para dejarla abierta', 'Ideal en espacios estrechos'], 14839, False],
 }
 CARD = {'fundas280': 'card-fundas-250.png'}
-PREG = {'seeger-ext': ('¿Adivinas qué', 'producto es?'), 'embudo-filtro': ('¿Adivinas qué', 'producto es?'), 'jabon': ('¿Adivinas qué', 'producto es?'), 'orings': ('¿Adivinas qué', 'producto es?'), 'cable': ('¿Sabes qué', 'cable es este?'), 'williams': ('¿Adivinas qué', 'producto es?'), 'fundas280': ('¿Adivinas qué', 'producto es?')}
+PREG = {'abrazaderas': ('¿Adivinas qué', 'producto es?'), 'seeger-ext': ('¿Adivinas qué', 'producto es?'), 'embudo-filtro': ('¿Adivinas qué', 'producto es?'), 'jabon': ('¿Adivinas qué', 'producto es?'), 'orings': ('¿Adivinas qué', 'producto es?'), 'cable': ('¿Sabes qué', 'cable es este?'), 'williams': ('¿Adivinas qué', 'producto es?'), 'fundas280': ('¿Adivinas qué', 'producto es?')}
 CLAVE, OUT, TMP = sys.argv[1], sys.argv[2], sys.argv[3]
 FOTO, ZP, ES, NOM, COD, USOS, PRECIO, BOMBA = DATOS[CLAVE]
 W, H, FPS = 1080, 1920, 30
