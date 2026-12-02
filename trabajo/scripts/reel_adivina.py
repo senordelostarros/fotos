@@ -170,9 +170,18 @@ DATOS = {
     'alicate-abrazaderas': ['ms5-alicate-saca-abrazaderas-de-manguera-230-mm-2.jpg', (0.50, 0.12), 'Es un alicate saca abrazaderas',
                             'Alicate saca abrazaderas 230 mm YATO', 'YT0651',
                             ['Abre abrazaderas de resorte', 'Traba para dejarla abierta', 'Ideal en espacios estrechos'], 14839, False],
+    'llave-800': ['redbo/li0004.jpg', (0.45, 0.14), 'Es una llave de impacto',
+                  'Llave de impacto 20 V 800 Nm Redbo', 'LI0004',
+                  ['800 Nm para pernos pesados', 'Brushless, 4 velocidades', '2 baterías, maletín y 3 dados'], 160590, False],
+    'extension-impacto': ['ms5-extension-de-impacto-12-75-mm.jpg', (0.50, 0.08), 'Es una extensión de impacto',
+                          'Extensión de impacto 1/2" 75 mm YATO', 'YT1060',
+                          ['Para pistola de impacto', 'Acero CrMo resistente', 'Llega a pernos hundidos'], 6589, False],
+    'adaptadores': ['ms5-juego-de-8-adaptadores-para-dados.jpg', (0.90, 0.24), 'Son adaptadores para dados',
+                    'Juego de 8 adaptadores para dados YATO', 'YT04639',
+                    ['Usa dados con el taladro', '1/4", 3/8" y 1/2"', 'Encaje hexagonal'], 7689, False],
 }
 CARD = {'fundas280': 'card-fundas-250.png'}
-PREG = {'abrazaderas': ('¿Adivinas qué', 'producto es?'), 'seeger-ext': ('¿Adivinas qué', 'producto es?'), 'embudo-filtro': ('¿Adivinas qué', 'producto es?'), 'jabon': ('¿Adivinas qué', 'producto es?'), 'orings': ('¿Adivinas qué', 'producto es?'), 'cable': ('¿Sabes qué', 'cable es este?'), 'williams': ('¿Adivinas qué', 'producto es?'), 'fundas280': ('¿Adivinas qué', 'producto es?')}
+PREG = {'adaptadores': ('¿Adivinas qué', 'son estos?'), 'abrazaderas': ('¿Adivinas qué', 'producto es?'), 'seeger-ext': ('¿Adivinas qué', 'producto es?'), 'embudo-filtro': ('¿Adivinas qué', 'producto es?'), 'jabon': ('¿Adivinas qué', 'producto es?'), 'orings': ('¿Adivinas qué', 'producto es?'), 'cable': ('¿Sabes qué', 'cable es este?'), 'williams': ('¿Adivinas qué', 'producto es?'), 'fundas280': ('¿Adivinas qué', 'producto es?')}
 CLAVE, OUT, TMP = sys.argv[1], sys.argv[2], sys.argv[3]
 FOTO, ZP, ES, NOM, COD, USOS, PRECIO, BOMBA = DATOS[CLAVE]
 W, H, FPS = 1080, 1920, 30

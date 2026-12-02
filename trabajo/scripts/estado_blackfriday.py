@@ -22,11 +22,11 @@ d.text((W // 2, 360), etq, font=fe, fill=AMAR, anchor='mm')
 d.text((W // 2, 460), sub, font=f(FM, 46), fill=BLANCO, anchor='mm')
 d.rounded_rectangle([110, 540, W - 110, 1220], radius=40, fill=BLANCO)
 colocar(c, recortar(R + foto), (150, 580, W - 150, 1180))
-d.ellipse([W - 250, 490, W - 80, 660], fill=AMAR); d.text((W - 165, 575), f'-{pct}%', font=f(FB, 52), fill=(0, 0, 0), anchor='mm')
+if pct > 0: d.ellipse([W - 250, 490, W - 80, 660], fill=AMAR); d.text((W - 165, 575), f'-{pct}%', font=f(FB, 52), fill=(0, 0, 0), anchor='mm')
 ft, ls = texto_ajustado(d, nom, FB, W - 140, 60, 40); y = 1290
 for ln in ls: d.text((W // 2, y), ln, font=ft, fill=BLANCO, anchor='mm'); y += ft.size + 12
 a = 'Antes ' + cl(normal); fa = f(FM, 44); aw = d.textlength(a, font=fa)
-d.text((W // 2, y + 30), a, font=fa, fill=(150, 156, 162), anchor='mm'); d.line([(W // 2 - aw / 2, y + 32), (W // 2 + aw / 2, y + 32)], fill=(150, 156, 162), width=4)
+if pct > 0: d.text((W // 2, y + 30), a, font=fa, fill=(150, 156, 162), anchor='mm'); d.line([(W // 2 - aw / 2, y + 32), (W // 2 + aw / 2, y + 32)], fill=(150, 156, 162), width=4)
 t = cl(final) + ' + IVA'; fp = f(FB, 96); tw = d.textlength(t, font=fp); py = y + 90
 d.rounded_rectangle([W // 2 - tw / 2 - 50, py, W // 2 + tw / 2 + 50, py + 150], radius=75, fill=AMAR)
 d.text((W // 2, py + 75), t, font=fp, fill=(0, 0, 0), anchor='mm')
