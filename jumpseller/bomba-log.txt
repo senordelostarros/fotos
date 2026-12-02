@@ -1,3 +1,7 @@
+2026-12-02 07:49 UTC · hoy 2026-12-02 · REAL
+vuelve a precio normal: Juego de 4 ganchos largos 240 mm (id 37114195) precio 6151.0 -> 7689
+   OK ahora precio 7689.0 stock 0
+
 2026-12-01 10:41 UTC · hoy 2026-12-01 · REAL
 vuelve a precio normal: Juego extractor de pernos cola de chancho (id 37114242) precio 5271.0 -> 6589
    OK ahora precio 6589.0 stock 0
