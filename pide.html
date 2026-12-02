@@ -1,0 +1,135 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Pide tu producto · El Señor de los Tarros</title>
+<meta name="description" content="¿No encuentras lo que buscas? Pídelo y te lo conseguimos: herramientas, insumos de taller, químicos y repuestos para talleres, industria y minería.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{--carbon:#1D2126;--turq:#6FC8DA;--amar:#FFC72C;--gris:#6b7480;--linea:#e3e7eb;--fondo:#f5f7f8;--rojo:#E0473A}
+*{box-sizing:border-box}
+body{margin:0;font-family:Poppins,system-ui,sans-serif;background:var(--fondo);color:var(--carbon);font-size:15px;line-height:1.45}
+header{background:var(--carbon);color:#fff}
+.top{max-width:900px;margin:0 auto;padding:14px 16px;display:flex;align-items:center;justify-content:space-between;gap:12px}
+.top img{height:54px;display:block}
+.top a.vol{color:#fff;text-decoration:none;font-size:14px;border:1.5px solid #3a4048;border-radius:10px;padding:8px 12px;white-space:nowrap}
+.hero{max-width:900px;margin:0 auto;padding:16px 16px 28px}
+.hero small{color:var(--turq);font-weight:700;letter-spacing:.14em;text-transform:uppercase;font-size:12px}
+.hero h1{margin:6px 0 8px;font-size:clamp(26px,5vw,40px);line-height:1.1;font-weight:800}
+.hero h1 span{color:var(--amar)}
+.hero p{margin:0;color:#c9d0d7;max-width:620px}
+main{max-width:900px;margin:0 auto;padding:18px 16px 60px;display:grid;gap:18px}
+@media(min-width:820px){main{grid-template-columns:1.4fr 1fr;align-items:start}}
+.card{background:#fff;border-radius:16px;border:1px solid var(--linea);padding:20px}
+.card h2{margin:0 0 12px;font-size:18px}
+label{display:block;font-weight:600;font-size:13.5px;margin:12px 0 5px}
+label i{font-style:normal;font-weight:400;color:var(--gris)}
+input,textarea,select{width:100%;font:inherit;border:1.5px solid var(--linea);border-radius:10px;padding:11px 12px;background:#fff;color:var(--carbon)}
+input:focus,textarea:focus,select:focus{outline:none;border-color:var(--turq)}
+textarea{min-height:110px;resize:vertical}
+.dos{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.tipos{display:flex;flex-wrap:wrap;gap:8px}
+.tipos label{margin:0;font-weight:500;border:1.5px solid var(--linea);border-radius:99px;padding:7px 13px;cursor:pointer;font-size:13.5px}
+.tipos input{display:none}
+.tipos input:checked+span{font-weight:700}
+.tipos label:has(input:checked){background:var(--amar);border-color:var(--amar)}
+.btn{display:block;width:100%;margin-top:18px;font:inherit;font-weight:800;font-size:16px;border:0;border-radius:12px;padding:14px;cursor:pointer;background:#25D366;color:#fff}
+.err{color:var(--rojo);font-size:13px;margin-top:8px;display:none}
+.lado h3{margin:0 0 10px;font-size:16px}
+.lado ol{margin:0;padding-left:20px}
+.lado li{margin:8px 0}
+.lado .nota{background:#fff4d1;border-radius:12px;padding:12px 14px;margin-top:14px;font-size:14px}
+.lado .marcas{color:var(--gris);font-size:13px;margin-top:14px}
+footer{text-align:center;color:var(--gris);font-size:13px;padding:0 16px 30px}
+</style>
+</head>
+<body>
+<header>
+  <div class="top">
+    <a href="https://elsenordelostarros.cl" target="_top"><img src="trabajo/marca/logo-000.png" alt="El Señor de los Tarros"></a>
+    <a class="vol" href="https://elsenordelostarros.cl" target="_top">← Volver a la tienda</a>
+  </div>
+  <div class="hero">
+    <small>Solicitudes especiales</small>
+    <h1>¿No encuentras lo que buscas? <span>Pídelo aquí</span></h1>
+    <p>Cuéntanos qué necesitas y te lo conseguimos. Herramientas, insumos, químicos, repuestos o equipos para tu taller, industria o faena. También recibimos tus opiniones y sugerencias.</p>
+  </div>
+</header>
+<main>
+  <form class="card" id="f" novalidate>
+    <h2>Tu solicitud</h2>
+    <div class="tipos" id="tipos">
+      <label><input type="radio" name="tipo" value="Busco un producto" checked><span>Busco un producto</span></label>
+      <label><input type="radio" name="tipo" value="Pedido especial / volumen"><span>Pedido especial o por volumen</span></label>
+      <label><input type="radio" name="tipo" value="Opinión o sugerencia"><span>Opinión o sugerencia</span></label>
+    </div>
+    <div id="prod">
+      <label for="producto">¿Qué producto necesitas? *</label>
+      <input id="producto" placeholder="Ej: dado de impacto 1/2&quot; 27 mm largo">
+      <div class="dos">
+        <div><label for="marca">Marca, medida o código <i>(opcional)</i></label><input id="marca" placeholder="Ej: YATO YT-1061"></div>
+        <div><label for="cant">Cantidad</label><input id="cant" inputmode="numeric" placeholder="Ej: 2"></div>
+      </div>
+      <label for="uso">¿Para qué lo usarás? <i>(opcional, nos ayuda a recomendarte)</i></label>
+      <input id="uso" placeholder="Ej: ruedas de camión, mantención de grúas">
+    </div>
+    <label for="detalle" id="ldet">Comentarios <i>(opcional)</i></label>
+    <textarea id="detalle" placeholder="Plazo, alternativas que te sirven, cualquier detalle…"></textarea>
+    <div class="dos">
+      <div><label for="nombre">Tu nombre *</label><input id="nombre" autocomplete="name"></div>
+      <div><label for="empresa">Empresa o taller <i>(opcional)</i></label><input id="empresa" autocomplete="organization"></div>
+    </div>
+    <label for="comuna">Comuna <i>(opcional, para el despacho)</i></label>
+    <input id="comuna" placeholder="Ej: Quilicura">
+    <button class="btn" type="submit">Enviar por WhatsApp</button>
+    <div class="err" id="err">Completa los campos marcados con *.</div>
+  </form>
+  <aside class="card lado">
+    <h3>Cómo funciona</h3>
+    <ol>
+      <li>Completa el formulario y aprieta <b>Enviar por WhatsApp</b>.</li>
+      <li>Se abre WhatsApp con tu solicitud lista: solo aprieta enviar. Si tienes una <b>foto</b> del producto o de la pieza, adjúntala en el mismo chat.</li>
+      <li>Te respondemos con precio y plazo de entrega.</li>
+    </ol>
+    <div class="nota"><b>¿Necesitas factura?</b> Sin problema: emitimos factura en todas las compras. Despacho gratis en Santiago sobre $30.000 + IVA.</div>
+    <div class="marcas">Trabajamos con YATO, Bahco, Force, Jonnesway, Irimo, Hella, Senfineco, Loctite, Permatex, EOX, Bosch y más.</div>
+  </aside>
+</main>
+<footer>El Señor de los Tarros SPA · WhatsApp +56 9 4969 1686 · elsenordelostarros.cl</footer>
+<script>
+(function(){
+  var f=document.getElementById('f'),prod=document.getElementById('prod'),ldet=document.getElementById('ldet');
+  function v(id){return document.getElementById(id).value.trim()}
+  function tipo(){return f.querySelector('input[name=tipo]:checked').value}
+  function ajustar(){
+    var op=tipo()==='Opinión o sugerencia';
+    prod.style.display=op?'none':'';
+    ldet.innerHTML=op?'Tu opinión o sugerencia *':'Comentarios <i>(opcional)</i>';
+  }
+  f.addEventListener('change',ajustar);
+  f.addEventListener('submit',function(e){
+    e.preventDefault();
+    var op=tipo()==='Opinión o sugerencia', err=document.getElementById('err');
+    if(!v('nombre')||(op?!v('detalle'):!v('producto'))){err.style.display='block';return}
+    err.style.display='none';
+    var l=['*'+tipo()+'* (desde la página web)',''];
+    if(!op){
+      l.push('Producto: '+v('producto'));
+      if(v('marca'))l.push('Marca/medida/código: '+v('marca'));
+      if(v('cant'))l.push('Cantidad: '+v('cant'));
+      if(v('uso'))l.push('Uso: '+v('uso'));
+    }
+    if(v('detalle'))l.push((op?'Opinión: ':'Comentarios: ')+v('detalle'));
+    l.push('');
+    l.push('Nombre: '+v('nombre'));
+    if(v('empresa'))l.push('Empresa: '+v('empresa'));
+    if(v('comuna'))l.push('Comuna: '+v('comuna'));
+    window.open('https://wa.me/56949691686?text='+encodeURIComponent(l.join('\n')),'_blank');
+  });
+  ajustar();
+})();
+</script>
+</body>
+</html>
