@@ -1,3 +1,28 @@
+CREADO Llave de impacto inalámbrica Brushless 20 V 300 Nm 1/2" Redbo id 1235397954 precio 107090.0 permalink llave-de-impacto-inalambrica-brushless-20-v-300-nm-12-redbo categoria Herramientas eléctricas y neumáticas
+   foto OK
+CREADO Llave de impacto inalámbrica Brushless 20 V 800 Nm 1/2" Redbo id 1235397955 precio 160590.0 permalink llave-de-impacto-inalambrica-brushless-20-v-800-nm-12-redbo categoria Herramientas eléctricas y neumáticas
+   foto OK
+CREADO Atornillador de impacto inalámbrico Brushless 20 V 230 Nm Redbo id 1235397956 precio 86490.0 permalink atornillador-de-impacto-inalambrico-brushless-20-v-230-nm-redbo categoria Herramientas eléctricas y neumáticas
+   foto OK
+CREADO Taladro atornillador inalámbrico Brushless 20 V 50 Nm cabezales intercambiables Redbo id 1235397957 precio 88990.0 permalink taladro-atornillador-inalambrico-brushless-20-v-50-nm-cabezales-intercambiables-redbo categoria Herramientas eléctricas y neumáticas
+   foto OK
+CREADO Taladro atornillador inalámbrico 12 V 30 Nm Redbo id 1235397958 precio 35490.0 permalink taladro-atornillador-inalambrico-12-v-30-nm-redbo categoria Herramientas eléctricas y neumáticas
+   foto OK
+CREADO Combo inalámbrico Brushless 20 V taladro percutor + atornillador de impacto Redbo id 1235397959 precio 103790.0 permalink combo-inalambrico-brushless-20-v-taladro-percutor-atornillador-de-impacto-redbo categoria Herramientas eléctricas y neumáticas
+   foto OK
+CREADO Combo inalámbrico Brushless 20 V taladro percutor + llave de impacto Redbo id 1235397965 precio 112090.0 permalink combo-inalambrico-brushless-20-v-taladro-percutor-llave-de-impacto-redbo categoria Herramientas eléctricas y neumáticas
+   foto OK
+CREADO Combo inalámbrico Brushless 20 V llave de impacto + esmeril angular Redbo id 1235397966 precio 118590.0 permalink combo-inalambrico-brushless-20-v-llave-de-impacto-esmeril-angular-redbo categoria Herramientas eléctricas y neumáticas
+   foto OK
+CREADO Combo inalámbrico Brushless 20 V taladro + llave de impacto + esmeril Redbo id 1235397967 precio 150890.0 permalink combo-inalambrico-brushless-20-v-taladro-llave-de-impacto-esmeril-redbo categoria Herramientas eléctricas y neumáticas
+   foto OK
+CREADO Hidrolavadora inalámbrica Brushless 20 V 35 bar Redbo id 1235397968 precio 70890.0 permalink hidrolavadora-inalambrica-brushless-20-v-35-bar-redbo categoria Equipamiento de taller
+   foto OK
+CREADO Hidrolavadora eléctrica 1600 W 100 bar Redbo id 1235397970 precio 60190.0 permalink hidrolavadora-electrica-1600-w-100-bar-redbo categoria Equipamiento de taller
+   foto OK
+CREADO Hidrolavadora industrial 3000 W 160 bar Redbo id 1235397971 precio 532890.0 permalink hidrolavadora-industrial-3000-w-160-bar-redbo categoria Equipamiento de taller
+   foto OK
+
 CREADO Cinta de embalaje silenciosa 50 mm x 40 m Bilden id 1235321150 precio 2590.0 permalink cinta-de-embalaje-silenciosa-50-mm-x-40-m-bilden categoria Insumos de taller
    foto OK
 
