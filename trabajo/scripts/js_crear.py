@@ -23,6 +23,7 @@ for it in json.load(open('jumpseller/crear.json')):
         prod = {'name': it['nombre'], 'price': it['precio'], 'sku': it['sku'], 'stock': it.get('stock', 10), 'status': 'available',
                 'description': it.get('descripcion', ''), 'brand': it.get('marca', ''), 'permalink': it.get('permalink')}
         if it.get('barcode'): prod['barcode'] = it['barcode']
+        if it.get('ilimitado'): prod['stock_unlimited'] = True
         if cat: prod['categories'] = [{'id': cat[0]['id']}]
         p = api('products.json', {'product': prod}, 'POST'); p = p.get('product', p)
         log.append(f'CREADO {p.get("name")} id {p["id"]} precio {p.get("price")} permalink {p.get("permalink")} categoria {cat[0]["name"] if cat else "(ninguna)"}')
