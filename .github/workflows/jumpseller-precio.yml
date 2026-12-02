@@ -1,0 +1,20 @@
+name: Cambiar precios
+on:
+  push:
+    paths: ['jumpseller/precio.json']
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  precio:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 trabajo/scripts/js_precio.py
+        env:
+          JS_LOGIN: ${{ secrets.JUMPSELLER_LOGIN }}
+          JS_TOKEN: ${{ secrets.JUMPSELLER_TOKEN }}
+      - run: |
+          git config user.name "fotos-bot"; git config user.email "fotos-bot@users.noreply.github.com"
+          git add jumpseller/precio-log.txt; git commit -m "Precios cambiados (API)" || true
+          git pull --rebase origin ${GITHUB_REF_NAME}; git push origin HEAD:${GITHUB_REF_NAME}

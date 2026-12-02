@@ -1,0 +1,15 @@
+# Cambia precio/stock de productos por id. Lee jumpseller/precio.json: [{"id":..,"precio":..,"nota":".."}]
+import os, json, base64, urllib.request, urllib.error, datetime
+AUTH = 'Basic ' + base64.b64encode(f"{os.environ['JS_LOGIN']}:{os.environ['JS_TOKEN']}".encode()).decode()
+log = [f'{datetime.datetime.utcnow():%Y-%m-%d %H:%M} UTC']
+for it in json.load(open('jumpseller/precio.json')):
+    body = {'product': {'price': it['precio']}}
+    if 'stock' in it: body['product']['stock'] = it['stock']
+    r = urllib.request.Request(f"https://api.jumpseller.com/v1/products/{it['id']}.json", method='PUT', data=json.dumps(body).encode(),
+                               headers={'Authorization': AUTH, 'Content-Type': 'application/json', 'User-Agent': 'sdt-bot'})
+    try:
+        p = json.loads(urllib.request.urlopen(r, timeout=60).read()); p = p.get('product', p)
+        log.append(f"OK {it['id']} {p.get('name')} precio {p.get('price')} {it.get('nota','')}")
+    except urllib.error.HTTPError as e: log.append(f"ERROR {it['id']}: {e.code} {e.read()[:200]}")
+old = open('jumpseller/precio-log.txt').read() if os.path.exists('jumpseller/precio-log.txt') else ''
+open('jumpseller/precio-log.txt', 'w').write('\n'.join(log) + '\n\n' + old); print('\n'.join(log))
