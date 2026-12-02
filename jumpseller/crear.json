@@ -1,16 +1,170 @@
 [
  {
-  "nombre": "Cinta de embalaje silenciosa 50 mm x 40 m Bilden",
-  "sku": "642102",
-  "barcode": "7809824011338",
-  "precio": 2590,
-  "stock": 10,
-  "marca": "Bilden",
-  "categoria": "Insumos de taller",
-  "permalink": "cinta-embalaje-silenciosa-50mm-40mt-bilden",
-  "descripcion": "<p>Cinta de embalaje silenciosa transparente Bilden de 50 mm x 40 m.</p><ul><li>Fuerte adhesión y alta resistencia a la tracción.</li><li>Reduce el ruido al desprender y cortar la cinta.</li><li>Aplicar en superficies planas, limpias y secas.</li></ul><p>Código 642102. Precio neto + IVA.</p>",
+  "nombre": "Llave de impacto inalámbrica Brushless 20 V 300 Nm 1/2\" Redbo",
+  "sku": "RB-LI0003",
+  "precio": 107090,
+  "ilimitado": true,
+  "stock": 0,
+  "marca": "Redbo",
+  "categoria": "Herramientas eléctricas y neumáticas",
+  "permalink": "llave-de-impacto-inalambrica-brushless-20-v-300-nm-1-2-redbo",
+  "descripcion": "<p>Llave de impacto inalámbrica Brushless 20 V 300 Nm 1/2\" Redbo. Modelo RB-LI20V300.</p><ul><li>Motor Brushless 20 V, más potencia y vida útil</li><li>Torque de 300 Nm, cuadrante de 1/2\"</li><li>Incluye 2 baterías de 4,0 Ah, cargador, maletín y 2 dados</li></ul><p><b>Producto a pedido: despacho en 2 a 4 días hábiles.</b> Precio neto + IVA. Emitimos factura.</p>",
   "imagenes": [
-   "https://senordelostarros.github.io/fotos/ms-cinta-embalaje-silenciosa-50mm-40mt-bilden.jpg"
+   "https://senordelostarros.github.io/fotos/redbo/li0003.jpg"
+  ]
+ },
+ {
+  "nombre": "Llave de impacto inalámbrica Brushless 20 V 800 Nm 1/2\" Redbo",
+  "sku": "RB-LI0004",
+  "precio": 160590,
+  "ilimitado": true,
+  "stock": 0,
+  "marca": "Redbo",
+  "categoria": "Herramientas eléctricas y neumáticas",
+  "permalink": "llave-de-impacto-inalambrica-brushless-20-v-800-nm-1-2-redbo",
+  "descripcion": "<p>Llave de impacto inalámbrica Brushless 20 V 800 Nm 1/2\" Redbo. Modelo RB-LI20V800.</p><ul><li>Motor Brushless 20 V de alto torque</li><li>800 Nm, cuadrante de 1/2\", 4 velocidades</li><li>Incluye 2 baterías de 4,0 Ah, cargador, maletín y 3 dados</li></ul><p><b>Producto a pedido: despacho en 2 a 4 días hábiles.</b> Precio neto + IVA. Emitimos factura.</p>",
+  "imagenes": [
+   "https://senordelostarros.github.io/fotos/redbo/li0004.jpg"
+  ]
+ },
+ {
+  "nombre": "Atornillador de impacto inalámbrico Brushless 20 V 230 Nm Redbo",
+  "sku": "RB-AI0001",
+  "precio": 86490,
+  "ilimitado": true,
+  "stock": 0,
+  "marca": "Redbo",
+  "categoria": "Herramientas eléctricas y neumáticas",
+  "permalink": "atornillador-de-impacto-inalambrico-brushless-20-v-230-nm-redbo",
+  "descripcion": "<p>Atornillador de impacto inalámbrico Brushless 20 V 230 Nm Redbo. Modelo RB-302D.</p><ul><li>Motor Brushless 20 V</li><li>230 Nm, 4 velocidades hasta 3.600 rpm</li><li>Incluye 2 baterías de 4,0 Ah, cargador y 3 adaptadores</li></ul><p><b>Producto a pedido: despacho en 2 a 4 días hábiles.</b> Precio neto + IVA. Emitimos factura.</p>",
+  "imagenes": [
+   "https://senordelostarros.github.io/fotos/redbo/ai0001.jpg"
+  ]
+ },
+ {
+  "nombre": "Taladro atornillador inalámbrico Brushless 20 V 50 Nm cabezales intercambiables Redbo",
+  "sku": "RB-TI0008",
+  "precio": 88990,
+  "ilimitado": true,
+  "stock": 0,
+  "marca": "Redbo",
+  "categoria": "Herramientas eléctricas y neumáticas",
+  "permalink": "taladro-atornillador-inalambrico-brushless-20-v-50-nm-cabezales-intercambiables-redbo",
+  "descripcion": "<p>Taladro atornillador inalámbrico Brushless 20 V 50 Nm cabezales intercambiables Redbo. Modelo RB-20PBLSS PLUS.</p><ul><li>Motor Brushless 20 V, 50 Nm</li><li>Mandril de 10 mm y cabezales intercambiables</li><li>Incluye 2 baterías de 2,0 Ah, cargador y accesorios</li></ul><p><b>Producto a pedido: despacho en 2 a 4 días hábiles.</b> Precio neto + IVA. Emitimos factura.</p>",
+  "imagenes": [
+   "https://senordelostarros.github.io/fotos/redbo/ti0008.jpg"
+  ]
+ },
+ {
+  "nombre": "Taladro atornillador inalámbrico 12 V 30 Nm Redbo",
+  "sku": "RB-TI0006",
+  "precio": 35490,
+  "ilimitado": true,
+  "stock": 0,
+  "marca": "Redbo",
+  "categoria": "Herramientas eléctricas y neumáticas",
+  "permalink": "taladro-atornillador-inalambrico-12-v-30-nm-redbo",
+  "descripcion": "<p>Taladro atornillador inalámbrico 12 V 30 Nm Redbo. Modelo RB-12LI1 SS.</p><ul><li>12 V, 30 Nm, mandril de 10 mm</li><li>Liviano y compacto, ideal para atornillar</li><li>Incluye 2 baterías de 2,0 Ah, cargador, maletín y 26 accesorios</li></ul><p><b>Producto a pedido: despacho en 2 a 4 días hábiles.</b> Precio neto + IVA. Emitimos factura.</p>",
+  "imagenes": [
+   "https://senordelostarros.github.io/fotos/redbo/ti0006.jpg"
+  ]
+ },
+ {
+  "nombre": "Combo inalámbrico Brushless 20 V taladro percutor + atornillador de impacto Redbo",
+  "sku": "RB-CB0006",
+  "precio": 103790,
+  "ilimitado": true,
+  "stock": 0,
+  "marca": "Redbo",
+  "categoria": "Herramientas eléctricas y neumáticas",
+  "permalink": "combo-inalambrico-brushless-20-v-taladro-percutor-atornillador-de-impacto-redbo",
+  "descripcion": "<p>Combo inalámbrico Brushless 20 V taladro percutor + atornillador de impacto Redbo. Modelo RB-COMBO 2F Kit.</p><ul><li>Taladro percutor de 40 Nm</li><li>Atornillador de impacto de 230 Nm</li><li>Incluye 2 baterías de 2,0 Ah, cargador y accesorios</li></ul><p><b>Producto a pedido: despacho en 2 a 4 días hábiles.</b> Precio neto + IVA. Emitimos factura.</p>",
+  "imagenes": [
+   "https://senordelostarros.github.io/fotos/redbo/cb0006.jpg"
+  ]
+ },
+ {
+  "nombre": "Combo inalámbrico Brushless 20 V taladro percutor + llave de impacto Redbo",
+  "sku": "RB-CB0001",
+  "precio": 112090,
+  "ilimitado": true,
+  "stock": 0,
+  "marca": "Redbo",
+  "categoria": "Herramientas eléctricas y neumáticas",
+  "permalink": "combo-inalambrico-brushless-20-v-taladro-percutor-llave-de-impacto-redbo",
+  "descripcion": "<p>Combo inalámbrico Brushless 20 V taladro percutor + llave de impacto Redbo. Modelo RB-COMBO 2A Kit.</p><ul><li>Taladro percutor de 40 Nm</li><li>Llave de impacto de 300 Nm, 1/2\"</li><li>Incluye 2 baterías de 4,0 Ah, cargador, maletín y accesorios</li></ul><p><b>Producto a pedido: despacho en 2 a 4 días hábiles.</b> Precio neto + IVA. Emitimos factura.</p>",
+  "imagenes": [
+   "https://senordelostarros.github.io/fotos/redbo/cb0001.jpg"
+  ]
+ },
+ {
+  "nombre": "Combo inalámbrico Brushless 20 V llave de impacto + esmeril angular Redbo",
+  "sku": "RB-CB0002",
+  "precio": 118590,
+  "ilimitado": true,
+  "stock": 0,
+  "marca": "Redbo",
+  "categoria": "Herramientas eléctricas y neumáticas",
+  "permalink": "combo-inalambrico-brushless-20-v-llave-de-impacto-esmeril-angular-redbo",
+  "descripcion": "<p>Combo inalámbrico Brushless 20 V llave de impacto + esmeril angular Redbo. Modelo RB-COMBO 2B Kit.</p><ul><li>Llave de impacto de 300 Nm, 1/2\"</li><li>Esmeril angular 115 mm, 8.000 rpm</li><li>Incluye 2 baterías de 4,0 Ah, cargador, maletín y accesorios</li></ul><p><b>Producto a pedido: despacho en 2 a 4 días hábiles.</b> Precio neto + IVA. Emitimos factura.</p>",
+  "imagenes": [
+   "https://senordelostarros.github.io/fotos/redbo/cb0002.jpg"
+  ]
+ },
+ {
+  "nombre": "Combo inalámbrico Brushless 20 V taladro + llave de impacto + esmeril Redbo",
+  "sku": "RB-CB0005",
+  "precio": 150890,
+  "ilimitado": true,
+  "stock": 0,
+  "marca": "Redbo",
+  "categoria": "Herramientas eléctricas y neumáticas",
+  "permalink": "combo-inalambrico-brushless-20-v-taladro-llave-de-impacto-esmeril-redbo",
+  "descripcion": "<p>Combo inalámbrico Brushless 20 V taladro + llave de impacto + esmeril Redbo. Modelo RB-COMBO 3A Kit.</p><ul><li>Taladro percutor de 40 Nm</li><li>Llave de impacto de 300 Nm y esmeril angular 115 mm</li><li>Incluye 2 baterías de 4,0 Ah, cargador, maletín y accesorios</li></ul><p><b>Producto a pedido: despacho en 2 a 4 días hábiles.</b> Precio neto + IVA. Emitimos factura.</p>",
+  "imagenes": [
+   "https://senordelostarros.github.io/fotos/redbo/cb0005.jpg"
+  ]
+ },
+ {
+  "nombre": "Hidrolavadora inalámbrica Brushless 20 V 35 bar Redbo",
+  "sku": "RB-PL0001",
+  "precio": 70890,
+  "ilimitado": true,
+  "stock": 0,
+  "marca": "Redbo",
+  "categoria": "Equipamiento de taller",
+  "permalink": "hidrolavadora-inalambrica-brushless-20-v-35-bar-redbo",
+  "descripcion": "<p>Hidrolavadora inalámbrica Brushless 20 V 35 bar Redbo. Modelo RB-HL2OBL.</p><ul><li>Presión máxima 35 bar, caudal 4,09 L/min</li><li>Sin cable: lava donde no hay enchufe</li><li>Incluye batería de 4,0 Ah, cargador y accesorios</li></ul><p><b>Producto a pedido: despacho en 2 a 4 días hábiles.</b> Precio neto + IVA. Emitimos factura.</p>",
+  "imagenes": [
+   "https://senordelostarros.github.io/fotos/redbo/pl0001.jpg"
+  ]
+ },
+ {
+  "nombre": "Hidrolavadora eléctrica 1600 W 100 bar Redbo",
+  "sku": "RB-HR0002",
+  "precio": 60190,
+  "ilimitado": true,
+  "stock": 0,
+  "marca": "Redbo",
+  "categoria": "Equipamiento de taller",
+  "permalink": "hidrolavadora-electrica-1600-w-100-bar-redbo",
+  "descripcion": "<p>Hidrolavadora eléctrica 1600 W 100 bar Redbo. Modelo RB-HLAP1600.</p><ul><li>Potencia 1600 W</li><li>Presión máxima 100 bar, caudal 4,5 L/min</li><li>Ideal para lavado de vehículos y pisos de taller</li></ul><p><b>Producto a pedido: despacho en 2 a 4 días hábiles.</b> Precio neto + IVA. Emitimos factura.</p>",
+  "imagenes": [
+   "https://senordelostarros.github.io/fotos/redbo/hr0002.jpg"
+  ]
+ },
+ {
+  "nombre": "Hidrolavadora industrial 3000 W 160 bar Redbo",
+  "sku": "RB-HR0001",
+  "precio": 532890,
+  "ilimitado": true,
+  "stock": 0,
+  "marca": "Redbo",
+  "categoria": "Equipamiento de taller",
+  "permalink": "hidrolavadora-industrial-3000-w-160-bar-redbo",
+  "descripcion": "<p>Hidrolavadora industrial 3000 W 160 bar Redbo. Modelo RB-HILA-16/3000.</p><ul><li>Potencia 3000 W, uso industrial</li><li>Presión máxima 160 bar, caudal 18 L/min</li><li>Cubierta de acero inoxidable</li></ul><p><b>Producto a pedido: despacho en 2 a 4 días hábiles.</b> Precio neto + IVA. Emitimos factura.</p>",
+  "imagenes": [
+   "https://senordelostarros.github.io/fotos/redbo/hr0001.jpg"
   ]
  }
 ]
