@@ -11,6 +11,8 @@ def api(p, data=None, m='GET'):
     return json.loads(urllib.request.urlopen(r, timeout=60).read())
 b = open('banner.html', encoding='utf-8').read()
 F = {d: (n, pl, int(pr)) for d, n, pl, pr in re.findall(r"'(\d{4}-\d\d-\d\d)':\[\"(.*?)\",'(.*?)',(\d+),", b)}
+FIJO = set(re.findall(r"'(\d{4}-\d\d-\d\d)':\[[^\n]*'fijo'\]", b))  # destacado sin cambio de precio
+F = {d: v for d, v in F.items() if d not in FIJO}
 hoy = datetime.datetime.now(datetime.timezone(datetime.timedelta(hours=-3))).date()
 ayer = hoy - datetime.timedelta(days=1)
 H, A = F.get(str(hoy)), F.get(str(ayer))

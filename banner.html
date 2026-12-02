@@ -338,7 +338,7 @@ nav.cat a.cot svg{stroke:#1D2126}
     '2026-11-29':["Cubo para comprimir caliper de freno YATO",'cubo-para-comprimir-caliper-de-freno',8789,'ms5-cubo-para-comprimir-caliper-de-freno.jpg'],
     '2026-11-30':["Extractor de pernos cortados YATO (cola de chancho)",'juego-extractor-de-pernos-cola-de-chancho',6589,'ms5-juego-extractor-de-pernos-cola-de-chancho.jpg'],
     '2026-12-01':["Juego de 4 ganchos largos 240 mm YATO",'juego-de-4-ganchos-largos-240-mm',7689,'ms5-juego-de-4-ganchos-largos-240-mm.jpg'],
-    '2026-12-02':["Llave de impacto inalámbrica 20 V 800 Nm Redbo",'llave-de-impacto-inalambrica-brushless-20-v-800-nm-12-redbo',160590,'redbo/li0004.jpg']
+    '2026-12-02':["Llave de impacto inalámbrica 20 V 800 Nm Redbo",'llave-de-impacto-inalambrica-brushless-20-v-800-nm-12-redbo',160590,'redbo/li0004.jpg','fijo']
   };
   var INICIO='2026-10-21';
   var hoy=new Date().toLocaleDateString('en-CA',{timeZone:'America/Santiago'});
@@ -351,6 +351,7 @@ nav.cat a.cot svg{stroke:#1D2126}
   $('bo-img').src=img;$('bo-img2').src=img;$('bo-img').alt=$('bo-img2').alt=x[0];
   $('bo-n').textContent=x[0];$('bo-a').textContent=cl(x[2]);$('bo-p').textContent=cl(x[2]*0.8);
   $('bo-l').href='https://elsenordelostarros.cl/'+x[1];
+  if(x[4]==='fijo'){$('bo-a').style.display='none';$('bo-p').textContent=cl(x[2]);var o=el.querySelectorAll('.off');for(var k=0;k<o.length;k++)o[k].style.display='none';$('bo-tag').textContent='Destacado del día · precio especial';}
   if(hoy>='2026-11-27'&&hoy<='2026-11-30'){el.classList.add('bf');$('bo-tag').textContent=(hoy==='2026-11-30'?'Cyber Monday':'Black Friday')+' · bomba de hoy';$('bo-h2').innerHTML='Black Friday en <span>El Señor de los Tarros</span>';}
 })();
 (function(){
