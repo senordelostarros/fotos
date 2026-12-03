@@ -179,6 +179,15 @@ DATOS = {
     'adaptadores': ['ms5-juego-de-8-adaptadores-para-dados.jpg', (0.90, 0.24), 'Son adaptadores para dados',
                     'Juego de 8 adaptadores para dados YATO', 'YT04639',
                     ['Usa dados con el taladro', '1/4", 3/8" y 1/2"', 'Encaje hexagonal'], 7689, False],
+    'torque-angular': ['ms5-llave-de-torque-angular-12-361.jpg', (0.45, 0.30), 'Es un medidor de torque angular',
+                       'Llave de torque angular 1/2" YATO', 'YT0593',
+                       ['Mide los grados de apriete', 'Para pernos de culata', 'Escala de 0 a 360°'], 10989, True],
+    'flexible-engrasadora': ['ms5-flexible-para-engrasadora-500-mm.jpg', (0.10, 0.06), 'Es un flexible para engrasadora',
+                             'Flexible para engrasadora 500 mm YATO', 'YT0710',
+                             ['Llega a graseras difíciles', 'Largo de 500 mm', 'Resistente a alta presión'], 4389, False],
+    'filtro-faja': ['ms5-llave-de-filtro-tipo-faja-metalica-95-a-111-mm.jpg', (0.50, 0.40), 'Es una llave de filtro de faja',
+                    'Llave de filtro tipo faja 95-111 mm YATO', 'YT0823',
+                    ['Saca filtros de aceite apretados', 'Faja metálica resistente', 'Para filtros de 95 a 111 mm'], 8239, False],
 }
 CARD = {'fundas280': 'card-fundas-250.png'}
 PREG = {'adaptadores': ('¿Adivinas qué', 'son estos?'), 'abrazaderas': ('¿Adivinas qué', 'producto es?'), 'seeger-ext': ('¿Adivinas qué', 'producto es?'), 'embudo-filtro': ('¿Adivinas qué', 'producto es?'), 'jabon': ('¿Adivinas qué', 'producto es?'), 'orings': ('¿Adivinas qué', 'producto es?'), 'cable': ('¿Sabes qué', 'cable es este?'), 'williams': ('¿Adivinas qué', 'producto es?'), 'fundas280': ('¿Adivinas qué', 'producto es?')}
