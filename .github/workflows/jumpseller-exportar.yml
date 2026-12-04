@@ -1,0 +1,21 @@
+name: Exportar productos y actualizar cotizador
+on:
+  push:
+    paths: ['jumpseller/exportar.txt']
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  exportar:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 trabajo/scripts/js_exportar.py
+        env:
+          JS_LOGIN: ${{ secrets.JUMPSELLER_LOGIN }}
+          JS_TOKEN: ${{ secrets.JUMPSELLER_TOKEN }}
+      - run: python3 trabajo/scripts/cotizador_datos.py trabajo/datos/productos-api.csv
+      - run: |
+          git config user.name "fotos-bot"; git config user.email "fotos-bot@users.noreply.github.com"
+          git add trabajo/datos/productos-api.csv cotizador-datos.js; git commit -m "Cotizador actualizado desde la tienda (API)" || true
+          git pull --rebase origin ${GITHUB_REF_NAME}; git push origin HEAD:${GITHUB_REF_NAME}
