@@ -1,3 +1,9 @@
+2026-12-04 18:54 UTC · hoy 2026-12-04 · REAL
+vuelve a precio normal: Llave de torque angular 1/2" (id 37114228) precio 10989.0 -> 10989
+   OK ahora precio 10989.0 stock 0
+BOMBA -20%: Juego de dados Allen 1/4" y 3/8", 9 piezas (id 37114094) precio 8791.0 -> 8791
+   OK ahora precio 8791.0 stock 10
+
 2026-12-04 10:50 UTC · hoy 2026-12-04 · REAL
 vuelve a precio normal: Llave de torque angular 1/2" (id 37114228) precio 8791.0 -> 10989
    OK ahora precio 10989.0 stock 0
