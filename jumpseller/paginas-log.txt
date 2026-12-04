@@ -1,2 +1,2 @@
-CREADA id 2918768 /comparativa-launch-x431-pro3-vs-foxwell-i70bt status public
+CREADA id 2923261 /hilo-barrido-culata-helicoil status public
 ACTUALIZADA id 2316292 titulo Rincón del Mecánico status public /blog
