@@ -44,6 +44,10 @@ for p, r in rows.items():
                 img = f'{pre}{p}.jpg'; break
     sku = (r.get('SKU') or '').strip()
     if sku.endswith('.0') and sku[:-2].isdigit(): sku = sku[:-2]
+    # YATO: las fotos antiguas de Jumpseller se reemplazaron por las oficiales (repo yato/raw)
+    m = re.match(r'^YT-?(\d+[A-Z]?)$', sku.upper())
+    if m and os.path.exists(f'{R}/yato/raw/YT-{m.group(1)}-0.jpg'):
+        img = f'https://senordelostarros.github.io/fotos/yato/raw/YT-{m.group(1)}-0.jpg'
     out.append([sku, r['Name'].strip(), pr, p, img, (r.get('Brand') or '').strip(), CI.get(cats.get(p, ''), -1)])
 js = 'var CAT=' + json.dumps(out, ensure_ascii=False, separators=(',', ':')) + ';\nvar CATS=' + json.dumps(CATS, ensure_ascii=False) + ';\nvar IMGPRE=' + json.dumps(PRE) + ';\n'
 open(R + '/cotizador-datos.js', 'w').write(js)
