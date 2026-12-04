@@ -1,10 +1,1 @@
-1235397956 # Atornillador de impacto 20 V 230 Nm Redbo
-1235397957 # Taladro atornillador 20 V 50 Nm cabezales Redbo
-1235397958 # Taladro atornillador 12 V 30 Nm Redbo
-1235397959 # Combo taladro + atornillador de impacto Redbo
-1235397965 # Combo taladro + llave de impacto Redbo
-1235397966 # Combo llave de impacto + esmeril Redbo
-1235397967 # Combo taladro + llave + esmeril Redbo
-1235397968 # Hidrolavadora inalámbrica 20 V Redbo
-1235397970 # Hidrolavadora 1600 W Redbo
-1235397971 # Hidrolavadora industrial 3000 W Redbo
+1234976890 # Hidrolavadora inalámbrica 20 V con batería Redbo HL20BL
