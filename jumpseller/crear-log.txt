@@ -1,3 +1,16 @@
+CREADO Llave de torque angular 1/2" con imán 360° id 1235498008 precio 23089.0 permalink llave-de-torque-angular-12-con-iman-360 categoria Herramientas manuales / Llaves
+   foto OK
+   foto OK
+   foto OK
+CREADO Linterna frontal 800 lm recargable con sensor de movimiento id 1235498009 precio 65989.0 permalink linterna-frontal-800-lm-recargable-con-sensor-de-movimiento categoria Equipamiento de taller / Iluminación
+   foto OK
+   foto OK
+   foto OK
+CREADO Pulidora roto-orbital inalámbrica 18 V 6" con batería 4 Ah id 1235498010 precio 219989.0 permalink pulidora-roto-orbital-inalambrica-18-v-6-con-bateria-4-ah categoria Herramientas eléctricas y neumáticas / Eléctricas e Inalámbricas
+   foto OK
+   foto OK
+   foto OK
+
 CREADO Llave de impacto inalámbrica Brushless 20 V 300 Nm 1/2" Redbo id 1235397954 precio 107090.0 permalink llave-de-impacto-inalambrica-brushless-20-v-300-nm-12-redbo categoria Herramientas eléctricas y neumáticas
    foto OK
 CREADO Llave de impacto inalámbrica Brushless 20 V 800 Nm 1/2" Redbo id 1235397955 precio 160590.0 permalink llave-de-impacto-inalambrica-brushless-20-v-800-nm-12-redbo categoria Herramientas eléctricas y neumáticas
