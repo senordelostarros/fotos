@@ -1,0 +1,5 @@
+HKSPAR1082	OK	1	https://ingco.cl/producto/set-llaves-punta-chicharra-industrial-8-piezas-8-19-mm-ingco-hkspar1082-16628
+HKSD0818	OK	1	https://ingco.cl/producto/set-destornillador-precision-industrial-sl-ph-t-8-piezas-ingco-hksd0818-36169
+HTCS221321	SIN_PRODUCTO
+HRRTB2015	SIN_PRODUCTO
+HCSPA081	OK	1	https://ingco.cl/producto/llave-industrial-punta-corona-8x120mm-ingco-hcspa081-35528
