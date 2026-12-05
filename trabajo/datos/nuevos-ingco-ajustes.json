@@ -1,0 +1,30 @@
+{"nombres": {
+"HKSPAR1082": "Juego de 8 llaves punta y corona con chicharra 8-19 mm",
+"HMFK8158": "Cortapluma multifunción 15 aplicaciones",
+"HKISPA0701": "Juego de 7 llaves punta aisladas 1000 V",
+"HKISPA0603": "Juego de 6 llaves corona con chicharra aisladas 1000 V",
+"HSTH81000": "Combo mango de fibra de vidrio 1.000 g (2,2 lb)",
+"HSTH81500": "Combo mango de fibra de vidrio 1.500 g (3,3 lb)",
+"HSLH8104": "Combo mango de fibra de vidrio 1.800 g (4 lb)",
+"HSTH82000": "Combo mango de fibra de vidrio 2.000 g (4,4 lb)",
+"HKTWC0401": "Juego de 4 formones Cr-V",
+"HSR530255": "Escuadra combinada magnética 12\"",
+"HIT0155028": "Termómetro infrarrojo digital -50 °C a 450 °C",
+"DCM610001": "Multitester digital con pinza amperimétrica 1200 A",
+"MCD161801": "Disco de corte para metal e inox 7\" (180 x 1,6 x 22 mm)",
+"MGD601151": "Disco de desbaste para metal 4 1/2\" x 6 mm",
+"AKMG4208": "Juego de accesorios para mini taladro 420 piezas",
+"PTWT215002": "Kit termofusión para tubería PPR",
+"CDRLI2060151": "Chicharra inalámbrica 3/8\" 20 V 65 Nm",
+"AB8038": "Soplador aspirador eléctrico 220 V 800 W",
+"HCG0115": "Pistola calafatera industrial 15\" (380 mm)"
+},
+"categorias": {
+"HKSPAR1082": "Herramientas manuales / Llaves", "HKSPAR1061": "Herramientas manuales / Llaves",
+"HKISPA0701": "Herramientas manuales / Herramientas Aisladas 1000 V", "HKISPA0603": "Herramientas manuales / Herramientas Aisladas 1000 V",
+"HKTWC0401": "Herramientas manuales / Corte y Medición",
+"HIT0155028": "Diagnóstico y herramienta especial / Diagnóstico y Medición",
+"AKMG4208": "Herramientas eléctricas y neumáticas / Otros",
+"PTWT215002": "Herramientas eléctricas y neumáticas / Eléctricas e Inalámbricas",
+"AB8038": "Herramientas eléctricas y neumáticas / Eléctricas e Inalámbricas"
+}}
