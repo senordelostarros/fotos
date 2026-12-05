@@ -1,5 +1,97 @@
-HKSPAR1082	OK	1	https://ingco.cl/producto/set-llaves-punta-chicharra-industrial-8-piezas-8-19-mm-ingco-hkspar1082-16628
-HKSD0818	OK	1	https://ingco.cl/producto/set-destornillador-precision-industrial-sl-ph-t-8-piezas-ingco-hksd0818-36169
-HTCS221321	SIN_PRODUCTO
 HRRTB2015	SIN_PRODUCTO
+HTCS221321	SIN_PRODUCTO
 HCSPA081	OK	1	https://ingco.cl/producto/llave-industrial-punta-corona-8x120mm-ingco-hcspa081-35528
+HCSPA191	SIN_PRODUCTO
+HKSPAR1082	OK	1	https://ingco.cl/producto/set-llaves-punta-chicharra-industrial-8-piezas-8-19-mm-ingco-hkspar1082-16628
+HKSPAR1061	OK	1	https://ingco.cl/producto/set-llaves-punta-chicharra-industrial-6-piezas-19-32mm-ingco-hkspar1061-7776
+HKSD0818	OK	1	https://ingco.cl/producto/set-destornillador-precision-industrial-sl-ph-t-8-piezas-ingco-hksd0818-36169
+HKNS28035	SIN_PRODUCTO
+HKNS16618	SIN_PRODUCTO
+HKNSB112	SIN_PRODUCTO
+HMFK8158	OK	1	https://ingco.cl/producto/navaja-multiherramienta-15-funciones-ingco-hmfk8158-26219
+HKIST3061	SIN_PRODUCTO
+HKISPA0701	OK	1	https://ingco.cl/producto/set-llaves-punta-industrial-aisladas-vde-8-19mm-7-piezas-ingco-hkispa0701-34213
+HKISPA0603	OK	1	https://ingco.cl/producto/set-llaves-corona-chicharra-industrial-aislada-vde-10-19mm-6pza-ingco-hkispa0603-35526
+HWSP101	SIN_PRODUCTO
+HCCB0136	SIN_PRODUCTO
+HCCPS26180	OK	1	https://ingco.cl/producto/set-alicates-seguro-seeger-industrial-externo-interno-180mm-7-ingco-hccps26180-36445
+WAH8008	SIN_PRODUCTO
+WAH10008	SIN_PRODUCTO
+HGS3088	SIN_PRODUCTO
+HGS3201	SIN_PRODUCTO
+HBC0836	OK	1	https://ingco.cl/producto/napoleon-industrial-900mm-36-ingco-hbc0836-3115
+HBC0842	SIN_PRODUCTO
+FCLI20017	SIN_PRODUCTO
+HSTH81000	OK	1	https://ingco.cl/producto/mazo-mango-fv-1000gr-ingco-hsth81000-35523
+HSTH81500	OK	1	https://ingco.cl/producto/mazo-mango-fv-1500gr-ingco-hsth81500-34979
+HSLH8104	OK	1	https://ingco.cl/producto/combo-mango-fv-4lb-ingco-hslh8104-35059
+HSTH82000	OK	1	https://ingco.cl/producto/mazo-mango-fv-2000gr-ingco-hsth82000-34980
+HSTH03598	SIN_PRODUCTO
+HSM01598	SIN_PRODUCTO
+CHPTB8701	SIN_PRODUCTO
+CHPTB8715	SIN_PRODUCTO
+CHPTB8702	SIN_PRODUCTO
+CHPTB8725	SIN_PRODUCTO
+CHPTB8703	SIN_PRODUCTO
+CHPTB8704	SIN_PRODUCTO
+HKTWC0401	OK	1	https://ingco.cl/producto/set-formones-para-madera-industrial-4-piezas-ingco-hktwc0401-7844
+HKTWC0401	OK	1	https://ingco.cl/producto/set-formones-para-madera-industrial-4-piezas-ingco-hktwc0401-7844
+AKTGS2061	SIN_PRODUCTO
+AKTGS3011	SIN_PRODUCTO
+HSR530255	OK	1	https://ingco.cl/producto/escuadra-de-combinacion-magnetica-300mm-12-ingco-hsr530255-27258
+HDCD28200	SIN_PRODUCTO
+HIT0155028	OK	1	https://ingco.cl/producto/termometro-infrarrojo-50-a-450-c-ingco-ss-hit0155028-33463
+HFMT18100	SIN_PRODUCTO
+HDMW23	SIN_PRODUCTO
+VD210003	SIN_PRODUCTO
+HTL31001	SIN_PRODUCTO
+DM360011	OK	1	https://ingco.cl/producto/multimetro-industrial-digital-2000-cuentas-600v-ingco-dm360011-36253
+DCM610001	OK	1	https://ingco.cl/producto/amperimetro-tenaza-digital-6000-cuentas-1000a-ingco-dcm610001-35542
+HWB02250	SIN_PRODUCTO
+HHWB61001	SIN_PRODUCTO
+HJS0201	SIN_PRODUCTO
+HJS0301	SIN_PRODUCTO
+HBJ202	SIN_PRODUCTO
+HBJ402	SIN_PRODUCTO
+HBJ602	SIN_PRODUCTO
+HBJ1002	SIN_PRODUCTO
+HBJ1202	SIN_PRODUCTO
+HBJ2002	SIN_PRODUCTO
+HBJ3002	SIN_PRODUCTO
+HBJ5002	SIN_PRODUCTO
+HSLB0015	SIN_PRODUCTO
+HCBK0201	SIN_PRODUCTO
+HCBK0202	SIN_PRODUCTO
+HCBK0203	SIN_PRODUCTO
+HCBK0205	SIN_PRODUCTO
+HGCG02-XL	SIN_PRODUCTO
+HGVC01	SIN_PRODUCTO
+HGVW04	SIN_PRODUCTO
+HSH206	SIN_PRODUCTO
+HSH207	SIN_PRODUCTO
+HSH209	SIN_PRODUCTO
+HSH210	SIN_PRODUCTO
+MCD161801	OK	1	https://ingco.cl/producto/disco-de-corte-plano-para-metal-e-inox-180x1-6x22mm-7-ingco-ss-mcd161801-33455
+MGD601151	OK	1	https://ingco.cl/producto/disco-desbaste-para-metal-115x6x22mm-4-1-2-ingco-mgd601151-9631
+FD1151	SIN_PRODUCTO
+FD1152	SIN_PRODUCTO
+FD1153	SIN_PRODUCTO
+FDZ1151	OK	1	https://ingco.cl/producto/disco-traslapado-zirconio-115x22mm-4-1-2-p40-ingco-fdz1151-30510
+FDZ1152	OK	1	https://ingco.cl/producto/disco-traslapado-zirconio-115x22mm-4-1-2-p60-ingco-fdz1152-30511
+FDZ1153	OK	1	https://ingco.cl/producto/disco-traslapado-zirconio-115x22mm-4-1-2-p80-ingco-fdz1153-30512
+AKMG4208	OK	1	https://ingco.cl/producto/set-accesorios-mini-torno-420-piezas-ingco-akmg4208-34457
+PTWT215002	OK	1	https://ingco.cl/producto/termofusora-electrica-industrial-1500w-ingco-ptwt215002-25948
+CDRLI2060151	OK	1	https://ingco.cl/producto/llave-chicharra-inalambrica-3-8-20v-65nm-ingco-cdrli2060151-35365
+COSLI240789	SIN_PRODUCTO
+CAGLI2211532	SIN_PRODUCTO
+CIDLI1232	SIN_PRODUCTO
+ID8508	SIN_PRODUCTO
+AB8038	OK	1	https://ingco.cl/producto/soplador-aspirador-industrial-electrico-vel-reg-800w-4-5m-min-ingco-ab8038-36214
+CABLI20682	SIN_PRODUCTO
+HCG0115	OK	1	https://ingco.cl/producto/pistola-calafatera-industrial-380mm-15-ingco-hcg0115-7810
+CPWLI20362	SIN_PRODUCTO
+HHWB61201	SIN_PRODUCTO
+HLAD09021	SIN_PRODUCTO
+HLAD09031	SIN_PRODUCTO
+HLAD09041	SIN_PRODUCTO
+HLAD09061	SIN_PRODUCTO
