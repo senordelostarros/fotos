@@ -200,6 +200,9 @@ DATOS = {
     'torx-perforados': ['ms5-juego-de-7-dados-estrella-perforados-14.jpg', (0.50, 0.40), 'Son dados torx de seguridad',
                         'Juego de 7 dados torx perforados 1/4" YATO', 'YT0461',
                         ['Para torx con pasador', '7 medidas en riel', 'Acero S2 resistente'], 10989, False],
+    'pie-de-metro': ['yato/raw/YT-7201-0.jpg', (0.04, 0.66), 'Es un pie de metro digital',
+                     'Pie de metro digital 150 mm YATO', 'YT7201',
+                     ['Lectura digital en mm y pulgadas', 'Mide exterior, interior y profundidad', 'Acero inoxidable templado'], 43989, False],
 }
 CARD = {'fundas280': 'card-fundas-250.png'}
 PREG = {'adaptadores': ('¿Adivinas qué', 'son estos?'), 'abrazaderas': ('¿Adivinas qué', 'producto es?'), 'seeger-ext': ('¿Adivinas qué', 'producto es?'), 'embudo-filtro': ('¿Adivinas qué', 'producto es?'), 'jabon': ('¿Adivinas qué', 'producto es?'), 'orings': ('¿Adivinas qué', 'producto es?'), 'cable': ('¿Sabes qué', 'cable es este?'), 'williams': ('¿Adivinas qué', 'producto es?'), 'fundas280': ('¿Adivinas qué', 'producto es?')}
