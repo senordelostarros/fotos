@@ -66,9 +66,9 @@ def esc2(t):
         d.polygon([rot(-300, -38), rot(-80, -38), rot(-80, 38), rot(-300, 38)], fill=(200, 40, 50))
         d.polygon([rot(-80, -12), rot(200, -12), rot(200, 12), rot(-80, 12)], fill=(176, 182, 190))
         d.polygon([rot(200, -18), rot(240, -6), rot(240, 6), rot(200, 18)], fill=(150, 156, 164))
-    else:
+    elif cfg.get('dibujo') != 'ninguno':
         d.line([rot(-260, -40), rot(180, -40), rot(180, 160)], fill=(160, 166, 174), width=46, joint='curve')
-    tx, ty = W // 2 + 250, 1230
+    tx, ty = (W // 2, 1230) if cfg.get('dibujo') == 'ninguno' else (W // 2 + 250, 1230)
     d.polygon([(tx, ty - 110), (tx + 120, ty + 100), (tx - 120, ty + 100)], fill=AMAR)
     d.text((tx, ty + 30), '!', font=f(FB, 130), fill=CARBON, anchor='mm')
     pie(d); return c
