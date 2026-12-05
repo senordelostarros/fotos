@@ -1,3 +1,692 @@
+CREADO Caja porta herramientas plástica 460 x 265 x 158 mm, carga 30 kg id 1235498019 precio 50589.0 permalink caja-porta-herramientas-plastica-460-x-265-x-158-mm-carga-30-kg categoria Equipamiento de taller / Carros y Almacenaje
+   foto OK
+   foto OK
+   foto OK
+CREADO Tablero porta herramientas id 1235498020 precio 43989.0 permalink tablero-porta-herramientas categoria Equipamiento de taller / Carros y Almacenaje
+   foto OK
+   foto OK
+   foto OK
+CREADO Mesón de trabajo 1500 x 780 x 830 mm, carga 1000 kg id 1235498021 precio 753390.0 permalink meson-de-trabajo-1500-x-780-x-830-mm-carga-1000-kg categoria Equipamiento de taller / Carros y Almacenaje
+   foto OK
+CREADO Carro de herramientas 6 cajones con 177 piezas id 1235498022 precio 1259390.0 permalink carro-de-herramientas-6-cajones-con-177-piezas categoria Equipamiento de taller / Carros y Almacenaje
+   foto OK
+   foto OK
+   foto OK
+CREADO Juego de dados cortos 1/4" con chicharra 72 dientes, 12 piezas (4 a 13 mm) id 1235498023 precio 19789.0 permalink juego-de-dados-cortos-14-con-chicharra-72-dientes-12-piezas-4-a-13-mm categoria Herramientas manuales / Dados y Chicharras
+   foto OK
+   foto OK
+   foto OK
+CREADO Juego de 30 dados Allen cuadrante de 1/2" 5 a 19 mm id 1235498024 precio 93489.0 permalink juego-de-30-dados-allen-cuadrante-de-12-5-a-19-mm categoria Herramientas manuales / Dados y Chicharras
+   foto OK
+   foto OK
+CREADO Juego de dados hexagonales 3/4" 15 piezas id 1235498025 precio 291489.0 permalink juego-de-dados-hexagonales-34-15-piezas categoria Herramientas manuales / Dados y Chicharras
+   foto OK
+   foto OK
+CREADO Set 10 puntas PH1 1/4" largo 25 mm id 1235498026 precio 4939.0 permalink set-10-puntas-ph1-14-largo-25-mm categoria Herramientas manuales / Destornilladores y Puntas
+   foto OK
+   foto OK
+CREADO Destornillador inalámbrico 3,6 V con 39 piezas id 1235498028 precio 69289.0 permalink destornillador-inalambrico-36-v-con-39-piezas categoria Herramientas eléctricas y neumáticas / Eléctricas e Inalámbricas
+   foto OK
+   foto OK
+   foto OK
+CREADO Dado Torx hembra 1/2" E24 id 1235498029 precio 3289.0 permalink dado-torx-hembra-12-e24 categoria Herramientas manuales / Dados y Chicharras
+   foto OK
+CREADO Dado imbus de 1/2" corto M6 50 mmL id 1235498030 precio 5489.0 permalink dado-imbus-de-12-corto-m6-50-mml-1 categoria Herramientas manuales / Dados y Chicharras
+   foto OK
+   foto OK
+CREADO Dado Allen de 1/2" corto 5 mm id 1235498032 precio 2739.0 permalink dado-allen-de-12-corto-5-mm-1 categoria Herramientas manuales / Dados y Chicharras
+   foto OK
+   foto OK
+CREADO Dado Allen de 1/2" corto 6 mm id 1235498033 precio 2739.0 permalink dado-allen-de-12-corto-6-mm-1 categoria Herramientas manuales / Dados y Chicharras
+   foto OK
+   foto OK
+CREADO Dado Allen de 1/2" corto 7 mm id 1235498034 precio 2739.0 permalink dado-allen-de-12-corto-7-mm-1 categoria Herramientas manuales / Dados y Chicharras
+   foto OK
+   foto OK
+CREADO Dado Allen de 1/2" corto 8 mm id 1235498035 precio 2739.0 permalink dado-allen-de-12-corto-8-mm-1 categoria Herramientas manuales / Dados y Chicharras
+   foto OK
+   foto OK
+   foto OK
+CREADO Dado Allen de 1/2" corto 10 mm id 1235498036 precio 2739.0 permalink dado-allen-de-12-corto-10-mm-1 categoria Herramientas manuales / Dados y Chicharras
+   foto OK
+   foto OK
+CREADO Dado Allen de 1/2" corto 12 mm id 1235498038 precio 2739.0 permalink dado-allen-de-12-corto-12-mm-1 categoria Herramientas manuales / Dados y Chicharras
+   foto OK
+   foto OK
+CREADO Dado Allen de 1/2" corto 14 mm id 1235498039 precio 3289.0 permalink dado-allen-de-12-corto-14-mm-1 categoria Herramientas manuales / Dados y Chicharras
+   foto OK
+   foto OK
+CREADO Dado Allen de 1/2" corto 17 mm id 1235498040 precio 5489.0 permalink dado-allen-de-12-corto-17-mm-1 categoria Herramientas manuales / Dados y Chicharras
+   foto OK
+   foto OK
+CREADO Dado Allen de 1/2" largo 4 mm id 1235498041 precio 3289.0 permalink dado-allen-de-12-largo-4-mm categoria Herramientas manuales / Dados y Chicharras
+   foto OK
+CREADO Dado Allen de 1/2" largo 5 mm id 1235498042 precio 3289.0 permalink dado-allen-de-12-largo-5-mm-1 categoria Herramientas manuales / Dados y Chicharras
+   foto OK
+   foto OK
+CREADO Dado Allen de 1/2" largo 6 mm id 1235498043 precio 3289.0 permalink dado-allen-de-12-largo-6-mm-1 categoria Herramientas manuales / Dados y Chicharras
+   foto OK
+   foto OK
+CREADO Dado Allen de 1/2" largo 7 mm id 1235498045 precio 3289.0 permalink dado-allen-de-12-largo-7-mm-1 categoria Herramientas manuales / Dados y Chicharras
+   foto OK
+   foto OK
+CREADO Dado Allen de 1/2" largo 8 mm id 1235498047 precio 3289.0 permalink dado-allen-de-12-largo-8-mm-1 categoria Herramientas manuales / Dados y Chicharras
+   foto OK
+   foto OK
+CREADO Dado Allen de 1/2" largo 10 mm id 1235498048 precio 3289.0 permalink dado-allen-de-12-largo-10-mm-1 categoria Herramientas manuales / Dados y Chicharras
+   foto OK
+   foto OK
+CREADO Dado Allen de 1/2" largo 12 mm id 1235498049 precio 3839.0 permalink dado-allen-de-12-largo-12-mm-1 categoria Herramientas manuales / Dados y Chicharras
+   foto OK
+   foto OK
+CREADO Dado Allen de 1/2" largo 14 mm id 1235498050 precio 4389.0 permalink dado-allen-de-12-largo-14-mm-1 categoria Herramientas manuales / Dados y Chicharras
+   foto OK
+   foto OK
+CREADO Dado Allen de 1/2" largo 17 mm id 1235498052 precio 6589.0 permalink dado-allen-de-12-largo-17-mm-1 categoria Herramientas manuales / Dados y Chicharras
+   foto OK
+   foto OK
+CREADO Juego de 6 dados largos para bujías incandescentes 3/8" id 1235498053 precio 49489.0 permalink juego-de-6-dados-largos-para-bujias-incandescentes-38 categoria Herramientas manuales / Dados y Chicharras
+   foto OK
+   foto OK
+   foto OK
+CREADO Extensión 1/4" largo 4" id 1235498054 precio 1309.0 permalink extension-14-largo-4 categoria Herramientas manuales / Dados y Chicharras
+   foto OK
+CREADO Llave punta corona articulada con chicharra (72 dientes) 13 mm id 1235498055 precio 18689.0 permalink llave-punta-corona-articulada-con-chicharra-72-dientes-13-mm categoria Herramientas manuales / Llaves
+   foto OK
+   foto OK
+   foto OK
+CREADO Llave punta corona articulada con chicharra (72 dientes) 14 mm id 1235498056 precio 18689.0 permalink llave-punta-corona-articulada-con-chicharra-72-dientes-14-mm categoria Herramientas manuales / Llaves
+   foto OK
+   foto OK
+   foto OK
+CREADO Llave punta corona articulada con chicharra (72 dientes) 17 mm id 1235498057 precio 18689.0 permalink llave-punta-corona-articulada-con-chicharra-72-dientes-17-mm categoria Herramientas manuales / Llaves
+   foto OK
+   foto OK
+   foto OK
+CREADO Llave punta corona articulada con chicharra (72 dientes) 19 mm id 1235498058 precio 21989.0 permalink llave-punta-corona-articulada-con-chicharra-72-dientes-19-mm categoria Herramientas manuales / Llaves
+   foto OK
+   foto OK
+   foto OK
+CREADO Llave Allen en "T" 2,5 mm id 1235498059 precio 2739.0 permalink llave-allen-en-t-25-mm categoria Herramientas manuales / Llaves
+   foto OK
+CREADO Llave Allen en "T" 5 mm id 1235498060 precio 3289.0 permalink llave-allen-en-t-5-mm categoria Herramientas manuales / Llaves
+   foto OK
+CREADO Llave Allen en "T" 6 mm id 1235498061 precio 3839.0 permalink llave-allen-en-t-6-mm categoria Herramientas manuales / Llaves
+   foto OK
+CREADO Llave Allen en "T" 7 mm id 1235498062 precio 4389.0 permalink llave-allen-en-t-7-mm categoria Herramientas manuales / Llaves
+   foto OK
+CREADO Llave Allen en "T" 8 mm id 1235498063 precio 5489.0 permalink llave-allen-en-t-8-mm categoria Herramientas manuales / Llaves
+   foto OK
+CREADO Llave Allen en "T" 10 mm id 1235498064 precio 6039.0 permalink llave-allen-en-t-10-mm categoria Herramientas manuales / Llaves
+   foto OK
+   foto OK
+CREADO Juego de llaves Allen largas en pulgadas, 12 piezas (1/16" a 3/8") id 1235498066 precio 13739.0 permalink juego-de-llaves-allen-largas-en-pulgadas-12-piezas-116-a-38 categoria Herramientas manuales / Llaves
+   foto OK
+CREADO Llave Torx en "T" T8 id 1235498067 precio 2849.0 permalink llave-torx-en-t-t8 categoria Herramientas manuales / Llaves
+   foto OK
+   foto OK
+CREADO Llave Torx en "T" T9 id 1235498068 precio 2849.0 permalink llave-torx-en-t-t9 categoria Herramientas manuales / Llaves
+   foto OK
+CREADO Llave Torx en "T" T10 id 1235498069 precio 3289.0 permalink llave-torx-en-t-t10 categoria Herramientas manuales / Llaves
+   foto OK
+CREADO Llave Torx en "T" T25 id 1235498070 precio 3289.0 permalink llave-torx-en-t-t25 categoria Herramientas manuales / Llaves
+   foto OK
+CREADO Llave Torx en "T" T27 id 1235498071 precio 3839.0 permalink llave-torx-en-t-t27 categoria Herramientas manuales / Llaves
+   foto OK
+CREADO Llave Torx en "T" T30 id 1235498072 precio 4389.0 permalink llave-torx-en-t-t30 categoria Herramientas manuales / Llaves
+   foto OK
+CREADO Llave Torx en "T" T40 id 1235498073 precio 4939.0 permalink llave-torx-en-t-t40 categoria Herramientas manuales / Llaves
+   foto OK
+CREADO Llave Torx en "T" T50 id 1235498074 precio 7689.0 permalink llave-torx-en-t-t50 categoria Herramientas manuales / Llaves
+   foto OK
+CREADO Destornillador paleta de golpe 6 x 100 mm id 1235498075 precio 5599.0 permalink destornillador-paleta-de-golpe-6-x-100-mm categoria Herramientas manuales / Destornilladores y Puntas
+   foto OK
+CREADO Destornillador cruz barra hexagonal de golpe PH2 x 100 mm id 1235498076 precio 4389.0 permalink destornillador-cruz-barra-hexagonal-de-golpe-ph2-x-100-mm categoria Herramientas manuales / Destornilladores y Puntas
+   foto OK
+   foto OK
+   foto OK
+CREADO Destornillador cruz barra hexagonal de golpe PH2 x 150 mm id 1235498077 precio 5489.0 permalink destornillador-cruz-barra-hexagonal-de-golpe-ph2-x-150-mm categoria Herramientas manuales / Destornilladores y Puntas
+   foto OK
+   foto OK
+   foto OK
+CREADO Destornillador cruz barra hexagonal de golpe PH3 x 200 mm id 1235498078 precio 7139.0 permalink destornillador-cruz-barra-hexagonal-de-golpe-ph3-x-200-mm categoria Herramientas manuales / Destornilladores y Puntas
+   foto OK
+   foto OK
+   foto OK
+CREADO Destornillador cruz barra hexagonal de golpe PH3 x 250 mm id 1235498079 precio 7689.0 permalink destornillador-cruz-barra-hexagonal-de-golpe-ph3-x-250-mm categoria Herramientas manuales / Destornilladores y Puntas
+   foto OK
+   foto OK
+   foto OK
+CREADO Destornillador Torx de seguridad T40 id 1235498080 precio 5489.0 permalink destornillador-torx-de-seguridad-t40 categoria Herramientas manuales / Destornilladores y Puntas
+   foto OK
+CREADO Juego de 10 cuchillas para corta cartón 9 mm id 1235498081 precio 4389.0 permalink juego-de-10-cuchillas-para-corta-carton-9-mm categoria Herramientas manuales / Corte y Medición
+   foto OK
+   foto OK
+   foto OK
+CREADO Juego de 10 cuchillas para corta cartón 18 mm id 1235498083 precio 5269.0 permalink juego-de-10-cuchillas-para-corta-carton-18-mm categoria Herramientas manuales / Corte y Medición
+   foto OK
+   foto OK
+CREADO Juego de 10 cuchillas para corta cartón 25 mm id 1235498084 precio 7469.0 permalink juego-de-10-cuchillas-para-corta-carton-25-mm categoria Herramientas manuales / Corte y Medición
+   foto OK
+CREADO Corta cartón retráctil 25 mm con seguro id 1235498086 precio 3839.0 permalink corta-carton-retractil-25-mm-con-seguro categoria Herramientas manuales / Corte y Medición
+   foto OK
+   foto OK
+CREADO Herramienta multiusos 9 en 1 con mango de aluminio id 1235498087 precio 18689.0 permalink herramienta-multiusos-9-en-1-con-mango-de-aluminio categoria Herramientas manuales / Otras herramientas
+   foto OK
+   foto OK
+   foto OK
+CREADO Alicate con piola flexible de 690 mm id 1235498088 precio 21989.0 permalink alicate-con-piola-flexible-de-690-mm categoria Herramientas manuales / Alicates y Tenazas
+   foto OK
+   foto OK
+CREADO Juego de herramientas para anillos de pistón (10 piezas) id 1235498090 precio 87989.0 permalink juego-de-herramientas-para-anillos-de-piston-10-piezas categoria Diagnóstico y herramienta especial / Motor y Distribución
+   foto OK
+   foto OK
+   foto OK
+CREADO Juego para desmontar radios de automóvil 52 piezas id 1235498092 precio 120989.0 permalink juego-para-desmontar-radios-de-automovil-52-piezas categoria Herramientas manuales / Otras herramientas
+   foto OK
+   foto OK
+   foto OK
+CREADO Set de 25 herramientas para montaje y mantenimiento de frenos id 1235498094 precio 175989.0 permalink set-de-25-herramientas-para-montaje-y-mantenimiento-de-frenos categoria Diagnóstico y herramienta especial / Frenos
+   foto OK
+   foto OK
+   foto OK
+CREADO Comprobador de liquido de frenos id 1235498095 precio 17039.0 permalink comprobador-de-liquido-de-frenos categoria Diagnóstico y herramienta especial / Diagnóstico y Medición
+   foto OK
+   foto OK
+   foto OK
+CREADO Comprobador de líquido de frenos con pantalla electrónica y sonda flexible id 1235498096 precio 69289.0 permalink comprobador-de-liquido-de-frenos-con-pantalla-electronica-y-sonda-flexible categoria Diagnóstico y herramienta especial / Diagnóstico y Medición
+   foto OK
+   foto OK
+   foto OK
+CREADO Extractor de axial 40 - 47 mm id 1235498097 precio 32989.0 permalink extractor-de-axial-40-47-mm categoria Diagnóstico y herramienta especial / Suspensión y Dirección
+   foto OK
+   foto OK
+   foto OK
+CREADO Extractor de axial 27 - 42 mm id 1235498098 precio 32989.0 permalink extractor-de-axial-27-42-mm categoria Diagnóstico y herramienta especial / Suspensión y Dirección
+   foto OK
+   foto OK
+CREADO Extractor de tapa de estanque de combustible ajustable 75 - 160 mm id 1235498099 precio 16489.0 permalink extractor-de-tapa-de-estanque-de-combustible-ajustable-75-160-mm categoria Diagnóstico y herramienta especial / Extractores y Prensas
+   foto OK
+   foto OK
+   foto OK
+CREADO Alicate para líneas de combustible id 1235498100 precio 16489.0 permalink alicate-para-lineas-de-combustible categoria Herramientas manuales / Alicates y Tenazas
+   foto OK
+   foto OK
+   foto OK
+CREADO Tester de retorno de combustible common rail id 1235498101 precio 69289.0 permalink tester-de-retorno-de-combustible-common-rail categoria Diagnóstico y herramienta especial / Diagnóstico y Medición
+   foto OK
+   foto OK
+   foto OK
+CREADO Medidor de presión de inyección de combustible (diésel / gasolina) 20 piezas id 1235498102 precio 76989.0 permalink medidor-de-presion-de-inyeccion-de-combustible-diesel-gasolina-20-piezas categoria Diagnóstico y herramienta especial / Diagnóstico y Medición
+   foto OK
+CREADO Medidor de presión bomba combustible (9 piezas) id 1235498103 precio 43989.0 permalink medidor-de-presion-bomba-combustible-9-piezas categoria Diagnóstico y herramienta especial / Diagnóstico y Medición
+   foto OK
+   foto OK
+CREADO Probador de presión de aceite id 1235498104 precio 40139.0 permalink probador-de-presion-de-aceite categoria Diagnóstico y herramienta especial / Diagnóstico y Medición
+   foto OK
+   foto OK
+   foto OK
+CREADO Set probador de presión de aceite profesional id 1235498105 precio 52239.0 permalink set-probador-de-presion-de-aceite-profesional categoria Diagnóstico y herramienta especial / Diagnóstico y Medición
+   foto OK
+   foto OK
+   foto OK
+CREADO Probador de fugas de cilindros de motores de gasolina id 1235498106 precio 69289.0 permalink probador-de-fugas-de-cilindros-de-motores-de-gasolina categoria Diagnóstico y herramienta especial / Diagnóstico y Medición
+   foto OK
+   foto OK
+   foto OK
+CREADO Set de alivio y purga de vacío del sistema de refrigeración id 1235498108 precio 71489.0 permalink set-de-alivio-y-purga-de-vacio-del-sistema-de-refrigeracion categoria Diagnóstico y herramienta especial / Diagnóstico y Medición
+   foto OK
+   foto OK
+CREADO Set de llenado por vacío del sistema de refrigeración 6 piezas id 1235498109 precio 69289.0 permalink set-de-llenado-por-vacio-del-sistema-de-refrigeracion-6-piezas categoria Diagnóstico y herramienta especial / Diagnóstico y Medición
+   foto OK
+   foto OK
+   foto OK
+CREADO Juego de inspección y carga de aire acondicionado automotriz id 1235498110 precio 159489.0 permalink juego-de-inspeccion-y-carga-de-aire-acondicionado-automotriz categoria Diagnóstico y herramienta especial / Diagnóstico y Medición
+   foto OK
+   foto OK
+CREADO Lámpara recargable UV para detectar fugas de aire acondicionado id 1235498111 precio 87989.0 permalink lampara-recargable-uv-para-detectar-fugas-de-aire-acondicionado categoria Diagnóstico y herramienta especial / Diagnóstico y Medición
+   foto OK
+   foto OK
+   foto OK
+CREADO Kit limpieza asiento inyector 19 elementos id 1235498112 precio 49489.0 permalink kit-limpieza-asiento-inyector-19-elementos categoria Diagnóstico y herramienta especial / Motor y Distribución
+   foto OK
+   foto OK
+   foto OK
+CREADO Juego de 6 llaves articuladas abiertas 3/8" (12 a 19 mm) id 1235498113 precio 109989.0 permalink juego-de-6-llaves-articuladas-abiertas-38-12-a-19-mm categoria Herramientas manuales / Llaves
+   foto OK
+   foto OK
+   foto OK
+CREADO Calentador por inducción 1,0 kW id 1235498114 precio 659989.0 permalink calentador-por-induccion-10-kw categoria Diagnóstico y herramienta especial / Motor y Distribución
+   foto OK
+   foto OK
+   foto OK
+CREADO Lápiz con punta de trazar para vidrio cerámica y metal 140 mm id 1235498115 precio 2959.0 permalink lapiz-con-punta-de-trazar-para-vidrio-ceramica-y-metal-140-mm categoria Herramientas manuales / Corte y Medición
+   foto OK
+   foto OK
+   foto OK
+CREADO Acople rápido 1/4" hilo exterior id 1235498116 precio 3509.0 permalink acople-rapido-14-hilo-exterior categoria Herramientas eléctricas y neumáticas / Neumáticas y Aire
+   foto OK
+CREADO Acople macho 3/8" id 1235498117 precio 1199.0 permalink acople-macho-38 categoria Herramientas eléctricas y neumáticas / Neumáticas y Aire
+   foto OK
+CREADO Manguera retráctil de poliuretano tipo espiral con conectores de 1/4" macho roscado y conector hembra id 1235498119 precio 38489.0 permalink manguera-retractil-de-poliuretano-tipo-espiral-con-conectores-de-14-macho-roscado-y-conector-hembra categoria Herramientas eléctricas y neumáticas / Neumáticas y Aire
+   foto OK
+   foto OK
+   foto OK
+CREADO Carrete retráctil neumático abierto con manguera de 15 mts y 9,5 mm id 1235498120 precio 186989.0 permalink carrete-retractil-neumatico-abierto-con-manguera-de-15-mts-y-95-mm categoria Herramientas eléctricas y neumáticas / Neumáticas y Aire
+   foto OK
+   foto OK
+   foto OK
+CREADO Inflador de neumáticos inalámbrico 18 V con batería 2 Ah y cargador id 1235498121 precio 74789.0 permalink inflador-de-neumaticos-inalambrico-18-v-con-bateria-2-ah-y-cargador categoria Herramientas eléctricas y neumáticas / Eléctricas e Inalámbricas
+   foto OK
+   foto OK
+   foto OK
+CREADO Compresor compacto inalámbrico de 18 V id 1235498122 precio 203489.0 permalink compresor-compacto-inalambrico-de-18-v categoria Herramientas eléctricas y neumáticas / Eléctricas e Inalámbricas
+   foto OK
+   foto OK
+   foto OK
+CREADO Barretilla reforzada 350 mm id 1235498123 precio 7689.0 permalink barretilla-reforzada-350-mm categoria Herramientas manuales / Otras herramientas
+   foto OK
+CREADO Barretilla reforzada 450 mm id 1235498124 precio 10989.0 permalink barretilla-reforzada-450-mm categoria Herramientas manuales / Otras herramientas
+   foto OK
+CREADO Barretilla reforzada 600 mm id 1235498125 precio 14289.0 permalink barretilla-reforzada-600-mm categoria Herramientas manuales / Otras herramientas
+   foto OK
+CREADO Barretilla reforzada 750 mm id 1235498126 precio 15389.0 permalink barretilla-reforzada-750-mm categoria Herramientas manuales / Otras herramientas
+   foto OK
+CREADO Barretilla reforzada 900 mm id 1235498127 precio 19789.0 permalink barretilla-reforzada-900-mm categoria Herramientas manuales / Otras herramientas
+   foto OK
+CREADO Napoleón 14" id 1235498128 precio 24739.0 permalink napoleon-14 categoria Herramientas manuales / Alicates y Tenazas
+   foto OK
+   foto OK
+   foto OK
+CREADO Llave de impacto inalámbrica 18 V 850 Nm 1/2" sin carbones, con batería 4 Ah id 1235498130 precio 285989.0 permalink llave-de-impacto-inalambrica-18-v-850-nm-12-sin-carbones-con-bateria-4-ah categoria Herramientas eléctricas y neumáticas / Eléctricas e Inalámbricas
+   foto OK
+   foto OK
+   foto OK
+CREADO Batería de litio YATO 18 V 4 Ah id 1235498131 precio 76989.0 permalink bateria-de-litio-yato-18-v-4-ah categoria Herramientas eléctricas y neumáticas / Eléctricas e Inalámbricas
+   foto OK
+   foto OK
+   foto OK
+CREADO Batería de litio YATO 18 V 6 Ah id 1235498133 precio 87989.0 permalink bateria-de-litio-yato-18-v-6-ah categoria Herramientas eléctricas y neumáticas / Eléctricas e Inalámbricas
+   foto OK
+   foto OK
+   foto OK
+CREADO Cargador de baterías YATO 18 V id 1235498134 precio 21989.0 permalink cargador-de-baterias-yato-18-v categoria Herramientas eléctricas y neumáticas / Eléctricas e Inalámbricas
+   foto OK
+   foto OK
+   foto OK
+CREADO Dado de impacto largo 1/2" x 10 mm id 1235498135 precio 5819.0 permalink dado-de-impacto-largo-12-x-10-mm categoria Herramientas manuales / Dados y Chicharras
+   foto OK
+   foto OK
+   foto OK
+CREADO Dado de impacto largo 1/2" x 11 mm id 1235498136 precio 5819.0 permalink dado-de-impacto-largo-12-x-11-mm categoria Herramientas manuales / Dados y Chicharras
+   foto OK
+   foto OK
+   foto OK
+CREADO Dado de impacto largo 1/2" x 12 mm id 1235498137 precio 5819.0 permalink dado-de-impacto-largo-12-x-12-mm categoria Herramientas manuales / Dados y Chicharras
+   foto OK
+   foto OK
+   foto OK
+CREADO Dado de impacto largo 1/2" x 13 mm id 1235498143 precio 5819.0 permalink dado-de-impacto-largo-12-x-13-mm categoria Herramientas manuales / Dados y Chicharras
+   foto OK
+   foto OK
+   foto OK
+CREADO Dado de impacto largo 1/2" x 14 mm id 1235498144 precio 5819.0 permalink dado-de-impacto-largo-12-x-14-mm categoria Herramientas manuales / Dados y Chicharras
+   foto OK
+   foto OK
+   foto OK
+CREADO Dado de impacto largo 1/2" x 15 mm id 1235498145 precio 5819.0 permalink dado-de-impacto-largo-12-x-15-mm categoria Herramientas manuales / Dados y Chicharras
+   foto OK
+   foto OK
+   foto OK
+CREADO Dado de impacto largo 1/2" x 16 mm id 1235498146 precio 5819.0 permalink dado-de-impacto-largo-12-x-16-mm categoria Herramientas manuales / Dados y Chicharras
+   foto OK
+   foto OK
+   foto OK
+CREADO Dado de impacto largo 1/2" x 18 mm id 1235498147 precio 6919.0 permalink dado-de-impacto-largo-12-x-18-mm categoria Herramientas manuales / Dados y Chicharras
+   foto OK
+   foto OK
+   foto OK
+CREADO Dado de impacto largo 1/2" x 20 mm id 1235498148 precio 8239.0 permalink dado-de-impacto-largo-12-x-20-mm categoria Herramientas manuales / Dados y Chicharras
+   foto OK
+   foto OK
+   foto OK
+CREADO Dado de impacto largo 1/2" x 23 mm id 1235498149 precio 8789.0 permalink dado-de-impacto-largo-12-x-23-mm categoria Herramientas manuales / Dados y Chicharras
+   foto OK
+   foto OK
+   foto OK
+CREADO Dado de impacto largo 1/2" x 24 mm id 1235498150 precio 8789.0 permalink dado-de-impacto-largo-12-x-24-mm categoria Herramientas manuales / Dados y Chicharras
+   foto OK
+   foto OK
+   foto OK
+CREADO Dado de impacto largo 1/2" x 25 mm id 1235498151 precio 10989.0 permalink dado-de-impacto-largo-12-x-25-mm categoria Herramientas manuales / Dados y Chicharras
+   foto OK
+   foto OK
+   foto OK
+CREADO Dado de impacto largo 1/2" x 26 mm id 1235498152 precio 10989.0 permalink dado-de-impacto-largo-12-x-26-mm categoria Herramientas manuales / Dados y Chicharras
+   foto OK
+CREADO Dado de impacto largo 1/2" x 27 mm id 1235498153 precio 10989.0 permalink dado-de-impacto-largo-12-x-27-mm categoria Herramientas manuales / Dados y Chicharras
+   foto OK
+   foto OK
+   foto OK
+CREADO Dado de impacto largo 1/2" x 28 mm id 1235498156 precio 11539.0 permalink dado-de-impacto-largo-12-x-28-mm categoria Herramientas manuales / Dados y Chicharras
+   foto OK
+   foto OK
+   foto OK
+CREADO Dado de impacto largo 1/2" x 29 mm id 1235498158 precio 11539.0 permalink dado-de-impacto-largo-12-x-29-mm categoria Herramientas manuales / Dados y Chicharras
+   foto OK
+   foto OK
+   foto OK
+CREADO Dado de impacto largo 1/2" x 30 mm id 1235498159 precio 11539.0 permalink dado-de-impacto-largo-12-x-30-mm categoria Herramientas manuales / Dados y Chicharras
+   foto OK
+   foto OK
+   foto OK
+CREADO Dado de impacto largo 1/2" x 32 mm id 1235498160 precio 11539.0 permalink dado-de-impacto-largo-12-x-32-mm categoria Herramientas manuales / Dados y Chicharras
+   foto OK
+   foto OK
+   foto OK
+CREADO Set 10 dados de impacto largos 1/2" con funda, para llantas de aleación id 1235498161 precio 93489.0 permalink set-10-dados-de-impacto-largos-12-con-funda-para-llantas-de-aleacion categoria Herramientas manuales / Dados y Chicharras
+   foto OK
+   foto OK
+   foto OK
+CREADO Set 3 dados extra largos 1/2" para llantas de aleación 17/19/21 mm id 1235498167 precio 54989.0 permalink set-3-dados-extra-largos-12-para-llantas-de-aleacion-171921-mm categoria Herramientas manuales / Dados y Chicharras
+   foto OK
+   foto OK
+   foto OK
+CREADO Dado de impacto largo 3/4" x 34 mm id 1235498168 precio 30789.0 permalink dado-de-impacto-largo-34-x-34-mm categoria Herramientas manuales / Dados y Chicharras
+   foto OK
+CREADO Dado de impacto largo 1" x 36 mm id 1235498169 precio 43989.0 permalink dado-de-impacto-largo-1-x-36-mm categoria Herramientas manuales / Dados y Chicharras
+   foto OK
+CREADO Dado adaptador reductor de impacto 3/4"F - 1/2" M id 1235498170 precio 10989.0 permalink dado-adaptador-reductor-de-impacto-34f-12-m-1 categoria Herramientas manuales / Dados y Chicharras
+   foto OK
+   foto OK
+   foto OK
+CREADO Llave de impacto neumática 1" 5800 Nm id 1235498171 precio 548900.0 permalink llave-de-impacto-neumatica-1-5800-nm categoria Herramientas eléctricas y neumáticas / Neumáticas y Aire
+   foto OK
+   foto OK
+   foto OK
+CREADO Porta herramientas magnético id 1235498173 precio 23089.0 permalink porta-herramientas-magnetico categoria Equipamiento de taller / Carros y Almacenaje
+   foto OK
+   foto OK
+   foto OK
+CREADO Lijadora neumática excéntrica 5 mm id 1235498174 precio 76890.0 permalink lijadora-neumatica-excentrica-5-mm categoria Herramientas eléctricas y neumáticas / Neumáticas y Aire
+   foto OK
+   foto OK
+   foto OK
+CREADO Escofina media caña para madera 250 mm id 1235498175 precio 10989.0 permalink escofina-media-cana-para-madera-250-mm categoria Herramientas manuales / Corte y Medición
+   foto OK
+CREADO Juego de saca filtros tipo copa 13 piezas (65 a 120 mm) id 1235498176 precio 76989.0 permalink juego-de-saca-filtros-tipo-copa-13-piezas-65-a-120-mm categoria Equipamiento de taller / Lubricación y Fluidos
+   foto OK
+   foto OK
+   foto OK
+CREADO Juego de saca filtros tipo copa 30 piezas id 1235498177 precio 131989.0 permalink juego-de-saca-filtros-tipo-copa-30-piezas categoria Equipamiento de taller / Lubricación y Fluidos
+   foto OK
+   foto OK
+   foto OK
+CREADO Llave para filtro de aceite cuadrante de 1/2" id 1235498178 precio 27489.0 permalink llave-para-filtro-de-aceite-cuadrante-de-12 categoria Equipamiento de taller / Lubricación y Fluidos
+   foto OK
+   foto OK
+CREADO Jarro para fluidos 10 litros id 1235498179 precio 40689.0 permalink jarro-para-fluidos-10-litros categoria Equipamiento de taller / Lubricación y Fluidos
+   foto OK
+   foto OK
+   foto OK
+CREADO Pistola de silicona inalámbrica de 18 V id 1235498180 precio 120989.0 permalink pistola-de-silicona-inalambrica-de-18-v categoria Herramientas eléctricas y neumáticas / Eléctricas e Inalámbricas
+   foto OK
+   foto OK
+   foto OK
+CREADO Refractómetro +-5% id 1235498182 precio 65989.0 permalink refractometro-5 categoria Diagnóstico y herramienta especial / Diagnóstico y Medición
+   foto OK
+   foto OK
+   foto OK
+CREADO Bomba de transferencia a mano para aceite 500 ml id 1235498183 precio 29689.0 permalink bomba-de-transferencia-a-mano-para-aceite-500-ml categoria Equipamiento de taller / Lubricación y Fluidos
+   foto OK
+   foto OK
+   foto OK
+CREADO Bomba de extracción y llenado 200ml id 1235498184 precio 15389.0 permalink bomba-de-extraccion-y-llenado-200ml categoria Equipamiento de taller / Lubricación y Fluidos
+   foto OK
+   foto OK
+CREADO Juego de adaptadores para pistola de grasa (7 piezas) id 1235498185 precio 62689.0 permalink juego-de-adaptadores-para-pistola-de-grasa-7-piezas categoria Equipamiento de taller / Lubricación y Fluidos
+   foto OK
+   foto OK
+   foto OK
+CREADO Recogedor móvil de aceite de bajo perfil 65 litros id 1235498186 precio 296989.0 permalink recogedor-movil-de-aceite-de-bajo-perfil-65-litros categoria Equipamiento de taller / Lubricación y Fluidos
+   foto OK
+   foto OK
+   foto OK
+CREADO Recogedor de aceite 20 litros id 1235498187 precio 150689.0 permalink recogedor-de-aceite-20-litros categoria Equipamiento de taller / Lubricación y Fluidos
+   foto OK
+   foto OK
+CREADO Extractor de espárragos, pasadores y tornillos 8,5 - 19 mm id 1235498188 precio 16489.0 permalink extractor-de-esparragos-pasadores-y-tornillos-85-19-mm categoria Diagnóstico y herramienta especial / Extractores y Prensas
+   foto OK
+   foto OK
+CREADO Juego extractor de pernos, tuercas y espárragos 26 piezas id 1235498189 precio 76989.0 permalink juego-extractor-de-pernos-tuercas-y-esparragos-26-piezas categoria Diagnóstico y herramienta especial / Extractores y Prensas
+   foto OK
+   foto OK
+   foto OK
+CREADO Set de 25 puntas extractoras de pernos. Medidas: 3 - 23 mm id 1235498190 precio 80839.0 permalink set-de-25-puntas-extractoras-de-pernos-medidas-3-23-mm categoria Diagnóstico y herramienta especial / Extractores y Prensas
+   foto OK
+   foto OK
+   foto OK
+CREADO Juego de extractor de tornillos y brocas HSS 12 piezas id 1235498191 precio 23089.0 permalink juego-de-extractor-de-tornillos-y-brocas-hss-12-piezas categoria Diagnóstico y herramienta especial / Extractores y Prensas
+   foto OK
+   foto OK
+CREADO Porta machos con chicharra M3-M10, 250 mm id 1235498192 precio 19789.0 permalink porta-machos-con-chicharra-m3-m10-250-mm categoria Herramientas manuales / Otras herramientas
+   foto OK
+CREADO Juego de 7 ganchos de precisión id 1235498193 precio 16489.0 permalink juego-de-7-ganchos-de-precision categoria Herramientas manuales / Otras herramientas
+   foto OK
+   foto OK
+CREADO Lámpara de taller 3 en 1 en estuche 380 lm recargable IP54 id 1235498194 precio 109989.0 permalink lampara-de-taller-3-en-1-en-estuche-380-lm-recargable-ip54 categoria Equipamiento de taller / Iluminación
+   foto OK
+   foto OK
+   foto OK
+CREADO Foco LED inalámbrico 18 V 1600 lm 20 W con batería 2 Ah y cargador id 1235498195 precio 115489.0 permalink foco-led-inalambrico-18-v-1600-lm-20-w-con-bateria-2-ah-y-cargador categoria Equipamiento de taller / Iluminación
+   foto OK
+   foto OK
+   foto OK
+CREADO Set de 2 platos magnéticos 108 y 150 mm id 1235498197 precio 10989.0 permalink set-de-2-platos-magneticos-108-y-150-mm categoria Equipamiento de taller / Carros y Almacenaje
+   foto OK
+   foto OK
+CREADO Probador digital universal de voltaje id 1235498198 precio 8239.0 permalink probador-digital-universal-de-voltaje categoria Diagnóstico y herramienta especial / Electricidad Automotriz
+   foto OK
+   foto OK
+   foto OK
+CREADO Comprobador de tensión inductivo con pantalla digital 12 – 1000 V id 1235498199 precio 19789.0 permalink comprobador-de-tension-inductivo-con-pantalla-digital-12-1000-v categoria Diagnóstico y herramienta especial / Electricidad Automotriz
+   foto OK
+   foto OK
+   foto OK
+CREADO Scanner automotriz lector de códigos OBD/EOBD id 1235498201 precio 54989.0 permalink scanner-automotriz-lector-de-codigos-obdeobd categoria Diagnóstico y herramienta especial / Diagnóstico y Medición
+   foto OK
+   foto OK
+   foto OK
+CREADO Cargador rectificador electrónico de baterías 12 V 2/6/10/15/20 A id 1235498202 precio 126390.0 permalink cargador-rectificador-electronico-de-baterias-12-v-26101520-a categoria Diagnóstico y herramienta especial / Electricidad Automotriz
+   foto OK
+   foto OK
+   foto OK
+CREADO Partidor de batería / power bank 16000 mAh con pantalla LCD id 1235498203 precio 197890.0 permalink partidor-de-bateria-power-bank-16000-mah-con-pantalla-lcd categoria Diagnóstico y herramienta especial / Electricidad Automotriz
+   foto OK
+   foto OK
+   foto OK
+CREADO Cargador de baterías con arranque 20-800 Ah id 1235498204 precio 494989.0 permalink cargador-de-baterias-con-arranque-20-800-ah categoria Diagnóstico y herramienta especial / Electricidad Automotriz
+   foto OK
+   foto OK
+CREADO Inversor de corriente 12 V a 230 V 1000 W id 1235498205 precio 351989.0 permalink inversor-de-corriente-12-v-a-230-v-1000-w categoria Diagnóstico y herramienta especial / Electricidad Automotriz
+   foto OK
+   foto OK
+   foto OK
+CREADO Piso de taller con 1 bandeja id 1235498206 precio 93489.0 permalink piso-de-taller-con-1-bandeja categoria Equipamiento de taller / Carros y Almacenaje
+   foto OK
+   foto OK
+   foto OK
+CREADO Asiento de taller telescópico id 1235498207 precio 96789.0 permalink asiento-de-taller-telescopico categoria Equipamiento de taller / Carros y Almacenaje
+   foto OK
+   foto OK
+   foto OK
+CREADO Gata agrícola y todo terreno 3 toneladas id 1235498208 precio 131989.0 permalink gata-agricola-y-todo-terreno-3-toneladas categoria Equipamiento de taller / Levante
+   foto OK
+   foto OK
+   foto OK
+CREADO Guantes de trabajo nylon/PU talla 9 (par) id 1235498209 precio 2189.0 permalink guantes-de-trabajo-nylonpu-talla-9-par categoria Seguridad e higiene / Guantes
+   foto OK
+   foto OK
+   foto OK
+CREADO Pantalón de trabajo talla L id 1235498210 precio 32989.0 permalink pantalon-de-trabajo-talla-l-1 categoria Seguridad e higiene / Ropa y Calzado de Trabajo
+   foto OK
+   foto OK
+   foto OK
+CREADO Pantalón de trabajo talla L/XL id 1235498211 precio 32989.0 permalink pantalon-de-trabajo-talla-lxl-1 categoria Seguridad e higiene / Ropa y Calzado de Trabajo
+   foto OK
+   foto OK
+   foto OK
+CREADO Pantalón de trabajo talla 2XL id 1235498212 precio 32989.0 permalink pantalon-de-trabajo-talla-2xl-1 categoria Seguridad e higiene / Ropa y Calzado de Trabajo
+   foto OK
+   foto OK
+   foto OK
+CREADO Kit 5 discos de corte 3" para metal (75 x 9,5 x 2 mm) id 1235498213 precio 2739.0 permalink kit-5-discos-de-corte-3-para-metal-75-x-95-x-2-mm categoria Insumos de taller / Abrasivos
+   foto OK
+CREADO Display 120 fusibles estándar id 1235498214 precio 13189.0 permalink display-120-fusibles-estandar categoria Diagnóstico y herramienta especial / Electricidad Automotriz
+   foto OK
+CREADO Display 120 fusibles mini id 1235498215 precio 12089.0 permalink display-120-fusibles-mini categoria Diagnóstico y herramienta especial / Electricidad Automotriz
+   foto OK
+CREADO Display 88 fusibles maxi, mini y estándar id 1235498216 precio 12089.0 permalink display-88-fusibles-maxi-mini-y-estandar categoria Diagnóstico y herramienta especial / Electricidad Automotriz
+   foto OK
+   foto OK
+CREADO Display 600 conectores eléctricos id 1235498217 precio 29139.0 permalink display-600-conectores-electricos categoria Diagnóstico y herramienta especial / Electricidad Automotriz
+   foto OK
+   foto OK
+CREADO Display 300 golillas planas de cobre id 1235498219 precio 60489.0 permalink display-300-golillas-planas-de-cobre categoria Insumos de taller / Fijación y Sujeción
+   foto OK
+   foto OK
+CREADO Broca acero Co-HSS 3 mm id 1235498220 precio 2189.0 permalink broca-acero-co-hss-3-mm categoria Herramientas manuales / Otras herramientas
+   foto OK
+CREADO Broca acero Co-HSS 4 mm id 1235498225 precio 3289.0 permalink broca-acero-co-hss-4-mm categoria Herramientas manuales / Otras herramientas
+   foto OK
+CREADO Broca acero Co-HSS 6 mm id 1235498226 precio 3839.0 permalink broca-acero-co-hss-6-mm categoria Herramientas manuales / Otras herramientas
+   foto OK
+CREADO Broca acero Co-HSS 8 mm id 1235498227 precio 10439.0 permalink broca-acero-co-hss-8-mm categoria Herramientas manuales / Otras herramientas
+   foto OK
+CREADO Broca acero Co-HSS 10 mm id 1235498228 precio 10989.0 permalink broca-acero-co-hss-10-mm categoria Herramientas manuales / Otras herramientas
+   foto OK
+CREADO Juego de machos punta broca (7 piezas) id 1235498229 precio 47289.0 permalink juego-de-machos-punta-broca-7-piezas categoria Herramientas manuales / Juegos y Maletas
+   foto OK
+   foto OK
+   foto OK
+CREADO Juego de 8 brocas planas para madera (8 piezas, 12-16-18-20-22-25-28-32 mm) id 1235498234 precio 21989.0 permalink juego-de-8-brocas-planas-para-madera-8-piezas-12-16-18-20-22-25-28-32-mm categoria Herramientas manuales / Juegos y Maletas
+   foto OK
+   foto OK
+CREADO Juego de brocas HSS-TiN 190 piezas, 1 a 13 mm id 1235498235 precio 126390.0 permalink juego-de-brocas-hss-tin-190-piezas-1-a-13-mm categoria Herramientas manuales / Juegos y Maletas
+   foto OK
+   foto OK
+CREADO Mini esmeril rotativo 130 W con 83 piezas id 1235498236 precio 76989.0 permalink mini-esmeril-rotativo-130-w-con-83-piezas categoria Herramientas eléctricas y neumáticas / Eléctricas e Inalámbricas
+   foto OK
+   foto OK
+   foto OK
+CREADO Chicharra inalámbrica 12 V 3/8" 45 Nm con batería 2 Ah id 1235498242 precio 142989.0 permalink chicharra-inalambrica-12-v-38-45-nm-con-bateria-2-ah categoria Herramientas eléctricas y neumáticas / Eléctricas e Inalámbricas
+   foto OK
+   foto OK
+   foto OK
+CREADO Remachadora inalámbrica 18 V para remaches 2,4 a 5 mm, con batería y cargador id 1235498243 precio 538989.0 permalink remachadora-inalambrica-18-v-para-remaches-24-a-5-mm-con-bateria-y-cargador categoria Herramientas eléctricas y neumáticas / Eléctricas e Inalámbricas
+   foto OK
+   foto OK
+   foto OK
+CREADO Oscilador multipropósito inalámbrico de 18 V con 1 batería de 4 Ah y cargador id 1235498244 precio 181489.0 permalink oscilador-multiproposito-inalambrico-de-18-v-con-1-bateria-de-4-ah-y-cargador categoria Herramientas eléctricas y neumáticas / Eléctricas e Inalámbricas
+   foto OK
+   foto OK
+   foto OK
+CREADO Destornillador inalámbrico USB LED recargable de 1,3 Ah y 3,6 V id 1235498245 precio 26389.0 permalink destornillador-inalambrico-usb-led-recargable-de-13-ah-y-36-v categoria Herramientas eléctricas y neumáticas / Eléctricas e Inalámbricas
+   foto OK
+   foto OK
+   foto OK
+CREADO Destornillador de impacto 18 V 230 Nm, hexagonal 6,35 mm con 1 bateria de 4 Ah y cargador id 1235498246 precio 258489.0 permalink destornillador-de-impacto-18-v-230-nm-hexagonal-635-mm-con-1-bateria-de-4-ah-y-cargador categoria Herramientas eléctricas y neumáticas / Eléctricas e Inalámbricas
+   foto OK
+   foto OK
+   foto OK
+CREADO Sierra de calar de 18 V con 1 batería de 2 Ah y cargador id 1235498247 precio 131989.0 permalink sierra-de-calar-de-18-v-con-1-bateria-de-2-ah-y-cargador categoria Herramientas eléctricas y neumáticas / Eléctricas e Inalámbricas
+   foto OK
+   foto OK
+   foto OK
+CREADO Mandril para brocas delgadas 0,5 a 3 mm, encaje 1/4" id 1235498248 precio 8789.0 permalink mandril-para-brocas-delgadas-05-a-3-mm-encaje-14 categoria Herramientas manuales / Otras herramientas
+   foto OK
+   foto OK
+   foto OK
+CREADO Soplador inalámbrico 18 V con batería 4 Ah y cargador id 1235498249 precio 153989.0 permalink soplador-inalambrico-18-v-con-bateria-4-ah-y-cargador categoria Herramientas eléctricas y neumáticas / Eléctricas e Inalámbricas
+   foto OK
+   foto OK
+   foto OK
+CREADO Pistola de pintar inalámbrica 18 V 1 L con batería 4 Ah y cargador id 1235498250 precio 173789.0 permalink pistola-de-pintar-inalambrica-18-v-1-l-con-bateria-4-ah-y-cargador categoria Herramientas eléctricas y neumáticas / Eléctricas e Inalámbricas
+   foto OK
+   foto OK
+CREADO Pistola calafatera inalámbrica de 18 V id 1235498251 precio 186989.0 permalink pistola-calafatera-inalambrica-de-18-v categoria Herramientas eléctricas y neumáticas / Eléctricas e Inalámbricas
+   foto OK
+   foto OK
+   foto OK
+CREADO Limpiador a vapor manual id 1235498252 precio 82489.0 permalink limpiador-a-vapor-manual categoria Herramientas eléctricas y neumáticas / Otros
+   foto OK
+   foto OK
+   foto OK
+CREADO Hidrolavadora inalámbrica 18 V 23 bar con batería 4 Ah y cargador id 1235498253 precio 164989.0 permalink hidrolavadora-inalambrica-18-v-23-bar-con-bateria-4-ah-y-cargador categoria Herramientas eléctricas y neumáticas / Eléctricas e Inalámbricas
+   foto OK
+   foto OK
+   foto OK
+CREADO Aspiradora inalámbrica 18 V con batería 4 Ah y cargador id 1235498257 precio 153989.0 permalink aspiradora-inalambrica-18-v-con-bateria-4-ah-y-cargador categoria Herramientas eléctricas y neumáticas / Eléctricas e Inalámbricas
+   foto OK
+   foto OK
+   foto OK
+CREADO Llave punta corona 8 mm id 1235498258 precio 1639.0 permalink llave-punta-corona-8-mm-2 categoria Herramientas manuales / Llaves
+   foto OK
+CREADO Juego de 8 llaves punta y corona con chicharra 8-19 mm id 1235498259 precio 54989.0 permalink juego-de-8-llaves-punta-y-corona-con-chicharra-8-19-mm categoria Herramientas manuales / Llaves
+   foto OK
+CREADO Juego de 6 llaves punta y corona con chicharra 19-32 mm id 1235498260 precio 115489.0 permalink juego-de-6-llaves-punta-y-corona-con-chicharra-19-32-mm categoria Herramientas manuales / Llaves
+   foto OK
+CREADO Set de 8 destornilladores de precisión SL/PH/T id 1235498261 precio 10989.0 permalink set-de-8-destornilladores-de-precision-slpht categoria Herramientas manuales / Destornilladores y Puntas
+   foto OK
+CREADO Cortapluma multifunción 15 aplicaciones id 1235498262 precio 11539.0 permalink cortapluma-multifuncion-15-aplicaciones categoria Herramientas manuales / Otras herramientas
+   foto OK
+CREADO Juego de 7 llaves punta aisladas 1000 V id 1235498263 precio 96789.0 permalink juego-de-7-llaves-punta-aisladas-1000-v categoria Herramientas manuales / Herramientas Aisladas 1000 V
+   foto OK
+CREADO Juego de 6 llaves corona con chicharra aisladas 1000 V id 1235498264 precio 181489.0 permalink juego-de-6-llaves-corona-con-chicharra-aisladas-1000-v categoria Herramientas manuales / Herramientas Aisladas 1000 V
+   foto OK
+CREADO Juego de 4 alicates para seguros 7" id 1235498265 precio 29689.0 permalink juego-de-4-alicates-para-seguros-7-2 categoria Herramientas manuales / Alicates y Tenazas
+   foto OK
+CREADO Napoleón 36" id 1235498266 precio 70389.0 permalink napoleon-36 categoria Herramientas manuales / Alicates y Tenazas
+   foto OK
+CREADO Combo mango de fibra de vidrio 1.000 g (2,2 lb) id 1235498268 precio 12089.0 permalink combo-mango-de-fibra-de-vidrio-1000-g-22-lb categoria Herramientas manuales / Martillos y Combos
+   foto OK
+CREADO Combo mango de fibra de vidrio 1.500 g (3,3 lb) id 1235498269 precio 14509.0 permalink combo-mango-de-fibra-de-vidrio-1500-g-33-lb categoria Herramientas manuales / Martillos y Combos
+   foto OK
+CREADO Combo mango de fibra de vidrio 1.800 g (4 lb) id 1235498270 precio 18139.0 permalink combo-mango-de-fibra-de-vidrio-1800-g-4-lb categoria Herramientas manuales / Martillos y Combos
+   foto OK
+CREADO Combo mango de fibra de vidrio 2.000 g (4,4 lb) id 1235498271 precio 19239.0 permalink combo-mango-de-fibra-de-vidrio-2000-g-44-lb categoria Herramientas manuales / Martillos y Combos
+   foto OK
+CREADO Juego de 4 formones Cr-V id 1235498272 precio 23089.0 permalink juego-de-4-formones-cr-v categoria Herramientas manuales / Corte y Medición
+   foto OK
+CREADO Escuadra combinada magnética 12" id 1235498273 precio 49489.0 permalink escuadra-combinada-magnetica-12 categoria Herramientas manuales / Corte y Medición
+   foto OK
+CREADO Termómetro infrarrojo digital -50 °C a 450 °C id 1235498274 precio 21989.0 permalink termometro-infrarrojo-digital-50-c-a-450-c categoria Diagnóstico y herramienta especial / Diagnóstico y Medición
+   foto OK
+CREADO Multitester digital id 1235498275 precio 19239.0 permalink multitester-digital-1 categoria Diagnóstico y herramienta especial / Electricidad Automotriz
+   foto OK
+CREADO Multitester digital con pinza amperimétrica 1200 A id 1235498277 precio 93489.0 permalink multitester-digital-con-pinza-amperimetrica-1200-a categoria Diagnóstico y herramienta especial / Electricidad Automotriz
+   foto OK
+CREADO Disco de corte para metal e inox 7" (180 x 1,6 x 22 mm) id 1235498278 precio 1859.0 permalink disco-de-corte-para-metal-e-inox-7-180-x-16-x-22-mm categoria Insumos de taller / Abrasivos
+   foto OK
+CREADO Disco de desbaste para metal 4 1/2" x 6 mm id 1235498279 precio 1859.0 permalink disco-de-desbaste-para-metal-4-12-x-6-mm categoria Insumos de taller / Abrasivos
+   foto OK
+CREADO Disco circonio traslapado grano 40 115 mm id 1235498280 precio 3069.0 permalink disco-circonio-traslapado-grano-40-115-mm categoria Insumos de taller / Abrasivos
+   foto OK
+CREADO Disco circonio traslapado grano 60 115 mm id 1235498281 precio 3069.0 permalink disco-circonio-traslapado-grano-60-115-mm categoria Insumos de taller / Abrasivos
+   foto OK
+CREADO Disco circonio traslapado grano 80 115 mm id 1235498282 precio 3069.0 permalink disco-circonio-traslapado-grano-80-115-mm categoria Insumos de taller / Abrasivos
+   foto OK
+CREADO Juego de accesorios para mini taladro 420 piezas id 1235498283 precio 30239.0 permalink juego-de-accesorios-para-mini-taladro-420-piezas categoria Herramientas eléctricas y neumáticas / Otros
+   foto OK
+CREADO Kit termofusión para tubería PPR id 1235498284 precio 131989.0 permalink kit-termofusion-para-tuberia-ppr categoria Herramientas eléctricas y neumáticas / Eléctricas e Inalámbricas
+   foto OK
+CREADO Chicharra inalámbrica 3/8" 20 V 65 Nm id 1235498285 precio 99539.0 permalink chicharra-inalambrica-38-20-v-65-nm categoria Herramientas eléctricas y neumáticas / Eléctricas e Inalámbricas
+   foto OK
+CREADO Soplador aspirador eléctrico 220 V 800 W id 1235498286 precio 84689.0 permalink soplador-aspirador-electrico-220-v-800-w categoria Herramientas eléctricas y neumáticas / Eléctricas e Inalámbricas
+   foto OK
+CREADO Pistola calafatera industrial 15" (380 mm) id 1235498287 precio 17039.0 permalink pistola-calafatera-industrial-15-380-mm categoria Herramientas manuales / Otras herramientas
+   foto OK
+
 CREADO Llave de torque angular 1/2" con imán 360° id 1235498008 precio 23089.0 permalink llave-de-torque-angular-12-con-iman-360 categoria Herramientas manuales / Llaves
    foto OK
    foto OK
