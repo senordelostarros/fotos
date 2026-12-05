@@ -62,7 +62,12 @@ def esc2(t):
     # llave L dibujada + triángulo de advertencia
     a = math.radians(-18 + 10 * math.sin(t * 5)); cx, cy = W // 2 - 60, 1330
     def rot(x, y): return (cx + x * math.cos(a) - y * math.sin(a), cy + x * math.sin(a) + y * math.cos(a))
-    d.line([rot(-260, -40), rot(180, -40), rot(180, 160)], fill=(160, 166, 174), width=46, joint='curve')
+    if cfg.get('dibujo') == 'destornillador':
+        d.polygon([rot(-300, -38), rot(-80, -38), rot(-80, 38), rot(-300, 38)], fill=(200, 40, 50))
+        d.polygon([rot(-80, -12), rot(200, -12), rot(200, 12), rot(-80, 12)], fill=(176, 182, 190))
+        d.polygon([rot(200, -18), rot(240, -6), rot(240, 6), rot(200, 18)], fill=(150, 156, 164))
+    else:
+        d.line([rot(-260, -40), rot(180, -40), rot(180, 160)], fill=(160, 166, 174), width=46, joint='curve')
     tx, ty = W // 2 + 250, 1230
     d.polygon([(tx, ty - 110), (tx + 120, ty + 100), (tx - 120, ty + 100)], fill=AMAR)
     d.text((tx, ty + 30), '!', font=f(FB, 130), fill=CARBON, anchor='mm')

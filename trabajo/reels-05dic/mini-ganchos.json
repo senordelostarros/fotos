@@ -1,0 +1,16 @@
+{
+ "foto": "ms5-juego-de-4-mini-ganchos.jpg",
+ "problema": "¿Rayaste el alojamiento sacando un o-ring?",
+ "consecuencia": "Un rayón y el sello nuevo empieza a botar aceite.",
+ "error": "Sacar sellos con destornillador",
+ "por_que": "La punta plana resbala, marca el metal y rompe el o-ring a medio sacar.",
+ "solucion": "Usa ganchos: enganchan el sello y lo sacan sin tocar el metal",
+ "nombre": "Juego de 4 mini ganchos YATO",
+ "beneficios": [
+  "Puntas recta, curva y en ángulo",
+  "Sacan o-rings, retenes y clips",
+  "Mango firme, no resbala"
+ ],
+ "precio": 5489,
+ "dibujo": "destornillador"
+}
