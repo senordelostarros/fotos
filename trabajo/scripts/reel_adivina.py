@@ -188,6 +188,12 @@ DATOS = {
     'filtro-faja': ['ms5-llave-de-filtro-tipo-faja-metalica-95-a-111-mm.jpg', (0.50, 0.40), 'Es una llave de filtro de faja',
                     'Llave de filtro tipo faja 95-111 mm YATO', 'YT0823',
                     ['Saca filtros de aceite apretados', 'Faja metálica resistente', 'Para filtros de 95 a 111 mm'], 8239, False],
+    'sopletear': ['ms5-pistola-de-sopletear-con-extension-320-mm.jpg', (0.80, 0.45), 'Es una pistola de sopletear',
+                  'Pistola de sopletear 320 mm YATO', 'YT23732',
+                  ['Extensión larga de 320 mm', 'Limpia rincones de motor', 'Gatillo regulable'], 14839, False],
+    'destornillador-flexible': ['ms5-destornillador-flexible-con-dados-y-puntas.jpg', (0.88, 0.57), 'Es un destornillador flexible',
+                                'Destornillador flexible con puntas YATO', 'YT2780',
+                                ['Eje flexible para llegar lejos', 'Incluye puntas y dados', 'Mango antideslizante'], 17589, False],
 }
 CARD = {'fundas280': 'card-fundas-250.png'}
 PREG = {'adaptadores': ('¿Adivinas qué', 'son estos?'), 'abrazaderas': ('¿Adivinas qué', 'producto es?'), 'seeger-ext': ('¿Adivinas qué', 'producto es?'), 'embudo-filtro': ('¿Adivinas qué', 'producto es?'), 'jabon': ('¿Adivinas qué', 'producto es?'), 'orings': ('¿Adivinas qué', 'producto es?'), 'cable': ('¿Sabes qué', 'cable es este?'), 'williams': ('¿Adivinas qué', 'producto es?'), 'fundas280': ('¿Adivinas qué', 'producto es?')}
