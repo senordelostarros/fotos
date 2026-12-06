@@ -1,3 +1,9 @@
+2026-12-06 10:26 UTC · hoy 2026-12-06 · REAL
+vuelve a precio normal: Juego de 4 mini ganchos (id 37114194) precio 4391.0 -> 5489
+   OK ahora precio 5489.0 stock 0
+BOMBA -20%: Boquilla hidráulica engrasadora 15 mm (id 37114300) precio 3619.0 -> 2895
+   OK ahora precio 2895.0 stock 0
+
 2026-12-05 18:44 UTC · hoy 2026-12-05 · REAL
 vuelve a precio normal: Juego de dados Allen 1/4" y 3/8", 9 piezas (id 37114094) precio 10989.0 -> 10989
    OK ahora precio 10989.0 stock 10
