@@ -203,9 +203,15 @@ DATOS = {
     'pie-de-metro': ['yato/raw/YT-7201-0.jpg', (0.04, 0.66), 'Es un pie de metro digital',
                      'Pie de metro digital 150 mm YATO', 'YT7201',
                      ['Lectura digital en mm y pulgadas', 'Mide exterior, interior y profundidad', 'Acero inoxidable templado'], 43989, False],
+    'platos-magneticos': ['yato/raw/YT-08302-0.jpg', (0.72, 0.48), 'Son platos magnéticos',
+                          'Set de 2 platos magnéticos 108 y 150 mm YATO', 'YT08302',
+                          ['Pernos y tuercas siempre a mano', 'Nada se rueda bajo el auto', '2 tamaños: 108 y 150 mm'], 10989, False],
+    'lampara-uv': ['yato/raw/YT-08500-0.jpg', (0.51, 0.25), 'Es una lámpara UV para fugas de A/C',
+                   'Lámpara UV para fugas de A/C YATO', 'YT08500',
+                   ['Revela el contraste en la fuga', 'Resiste agua y polvo (IP65)', 'Batería de hasta 4,5 horas'], 87989, False],
 }
 CARD = {'fundas280': 'card-fundas-250.png'}
-PREG = {'adaptadores': ('¿Adivinas qué', 'son estos?'), 'abrazaderas': ('¿Adivinas qué', 'producto es?'), 'seeger-ext': ('¿Adivinas qué', 'producto es?'), 'embudo-filtro': ('¿Adivinas qué', 'producto es?'), 'jabon': ('¿Adivinas qué', 'producto es?'), 'orings': ('¿Adivinas qué', 'producto es?'), 'cable': ('¿Sabes qué', 'cable es este?'), 'williams': ('¿Adivinas qué', 'producto es?'), 'fundas280': ('¿Adivinas qué', 'producto es?')}
+PREG = {'platos-magneticos': ('¿Adivinas qué', 'son estos?'), 'lampara-uv': ('¿Adivinas para qué', 'sirve esta luz?'), 'adaptadores': ('¿Adivinas qué', 'son estos?'), 'abrazaderas': ('¿Adivinas qué', 'producto es?'), 'seeger-ext': ('¿Adivinas qué', 'producto es?'), 'embudo-filtro': ('¿Adivinas qué', 'producto es?'), 'jabon': ('¿Adivinas qué', 'producto es?'), 'orings': ('¿Adivinas qué', 'producto es?'), 'cable': ('¿Sabes qué', 'cable es este?'), 'williams': ('¿Adivinas qué', 'producto es?'), 'fundas280': ('¿Adivinas qué', 'producto es?')}
 CLAVE, OUT, TMP = sys.argv[1], sys.argv[2], sys.argv[3]
 FOTO, ZP, ES, NOM, COD, USOS, PRECIO, BOMBA = DATOS[CLAVE]
 W, H, FPS = 1080, 1920, 30
