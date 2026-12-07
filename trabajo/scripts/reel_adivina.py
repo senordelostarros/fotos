@@ -209,9 +209,15 @@ DATOS = {
     'lampara-uv': ['yato/raw/YT-08500-0.jpg', (0.51, 0.25), 'Es una lámpara UV para fugas de A/C',
                    'Lámpara UV para fugas de A/C YATO', 'YT08500',
                    ['Revela el contraste en la fuga', 'Resiste agua y polvo (IP65)', 'Batería de hasta 4,5 horas'], 87989, False],
+    'liquido-frenos': ['yato/raw/YT-72982-0.jpg', (0.70, 0.48), 'Es un comprobador de líquido de frenos',
+                       'Comprobador líquido de frenos YATO', 'YT72982',
+                       ['Mide el agua en el líquido DOT', 'Resultado con luces LED', 'Solo sumergir la punta'], 17039, False],
+    'alicate-combustible': ['yato/raw/YT-06082-0.jpg', (0.12, 0.50), 'Es un alicate para líneas de combustible',
+                            'Alicate líneas de combustible YATO', 'YT06082',
+                            ['Suelta los acoples sin romperlos', 'Mango ergonómico', 'Construcción robusta'], 16489, False],
 }
 CARD = {'fundas280': 'card-fundas-250.png'}
-PREG = {'platos-magneticos': ('¿Adivinas qué', 'son estos?'), 'lampara-uv': ('¿Adivinas para qué', 'sirve esta luz?'), 'adaptadores': ('¿Adivinas qué', 'son estos?'), 'abrazaderas': ('¿Adivinas qué', 'producto es?'), 'seeger-ext': ('¿Adivinas qué', 'producto es?'), 'embudo-filtro': ('¿Adivinas qué', 'producto es?'), 'jabon': ('¿Adivinas qué', 'producto es?'), 'orings': ('¿Adivinas qué', 'producto es?'), 'cable': ('¿Sabes qué', 'cable es este?'), 'williams': ('¿Adivinas qué', 'producto es?'), 'fundas280': ('¿Adivinas qué', 'producto es?')}
+PREG = {'liquido-frenos': ('¿Adivinas qué', 'mide esto?'), 'alicate-combustible': ('¿Adivinas para qué', 'es este alicate?'), 'platos-magneticos': ('¿Adivinas qué', 'son estos?'), 'lampara-uv': ('¿Adivinas para qué', 'sirve esta luz?'), 'adaptadores': ('¿Adivinas qué', 'son estos?'), 'abrazaderas': ('¿Adivinas qué', 'producto es?'), 'seeger-ext': ('¿Adivinas qué', 'producto es?'), 'embudo-filtro': ('¿Adivinas qué', 'producto es?'), 'jabon': ('¿Adivinas qué', 'producto es?'), 'orings': ('¿Adivinas qué', 'producto es?'), 'cable': ('¿Sabes qué', 'cable es este?'), 'williams': ('¿Adivinas qué', 'producto es?'), 'fundas280': ('¿Adivinas qué', 'producto es?')}
 CLAVE, OUT, TMP = sys.argv[1], sys.argv[2], sys.argv[3]
 FOTO, ZP, ES, NOM, COD, USOS, PRECIO, BOMBA = DATOS[CLAVE]
 W, H, FPS = 1080, 1920, 30
