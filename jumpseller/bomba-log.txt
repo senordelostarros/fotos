@@ -1,3 +1,9 @@
+2026-12-07 10:26 UTC · hoy 2026-12-07 · REAL
+vuelve a precio normal: Boquilla hidráulica engrasadora 15 mm (id 37114300) precio 2895.0 -> 3619
+   OK ahora precio 3619.0 stock 0
+BOMBA -20%: Embudo con filtro para aceite y combustible (id 37114302) precio 5159.0 -> 4127
+   OK ahora precio 4127.0 stock 0
+
 2026-12-06 18:39 UTC · hoy 2026-12-06 · REAL
 vuelve a precio normal: Juego de 4 mini ganchos (id 37114194) precio 5489.0 -> 5489
    OK ahora precio 5489.0 stock 0
