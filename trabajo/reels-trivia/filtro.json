@@ -1,0 +1,5 @@
+{"modo":"cual","pregunta":"¿Cuál usas para sacar un filtro de aceite pegado?",
+ "fotos":["yato/raw/YT-06082-0.jpg","ms5-llave-de-filtro-tipo-faja-metalica-95-a-111-mm.jpg","yato/raw/YT-06251-0.jpg"],
+ "opciones":["Alicate líneas de combustible","Llave de filtro de faja","Extractor de espárragos"],"correcta":1,
+ "explicacion":"La faja abraza todo el filtro y reparte la fuerza: lo suelta sin perforarlo ni chorrear aceite.",
+ "nombre":"Llave filtro de faja YATO","codigo":"YT0823","precio":8239}
