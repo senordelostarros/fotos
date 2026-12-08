@@ -1,0 +1,26 @@
+{
+ "modo": "cual",
+ "pregunta": "Tienes que sacar un filtro de aceite de 100 mm. ¿Cuál te sirve?",
+ "pista_multiple": true,
+ "fotos": [
+  "ms5-llave-de-filtro-tipo-faja-metalica-95-a-111-mm.jpg",
+  "yato/raw/YT-0594-0.jpg"
+ ],
+ "opciones": [
+  "Llave de faja 95-111 mm",
+  "Juego de copas 13 piezas"
+ ],
+ "precios": [
+  8239,
+  76989
+ ],
+ "correcta": [
+  0,
+  1
+ ],
+ "producto": 0,
+ "explicacion": "Si trabajas con pocas medidas, la llave de faja hace la pega por mucho menos. El juego de copas conviene si atiendes muchas marcas.",
+ "nombre": "Llave filtro de faja 95-111 mm YATO",
+ "codigo": "YT0823",
+ "precio": 8239
+}

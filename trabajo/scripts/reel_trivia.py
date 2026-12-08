@@ -15,7 +15,13 @@ CFG, OUT, TMP = json.load(open(sys.argv[1])), sys.argv[2], sys.argv[3]
 W, H, FPS = 1080, 1920, 30
 VERDE, ROJO = (46, 160, 90), (224, 71, 58)
 os.makedirs(TMP, exist_ok=True)
-MODO = CFG['modo']; OK = CFG['correcta']; LET = 'ABC'
+MODO = CFG['modo']; LET = 'ABC'
+OKS = CFG['correcta'] if isinstance(CFG['correcta'], list) else [CFG['correcta']]
+OK = OKS[0]  # producto principal en modo 'cual'
+MULTI = len(OKS) > 1 or CFG.get('pista_multiple', False)
+N = len(CFG['opciones'])
+RESP = ('¡LAS DOS!' if N == 2 else '¡LAS TRES!') if len(OKS) == N else 'RESPUESTA: ' + ' y '.join(LET[i] for i in OKS)
+PRECIOS = CFG.get('precios')
 insta.LOGO = R + '/trabajo/marca/logo-000.png'
 logo = Image.open(insta.LOGO).convert('RGBA')
 if MODO == 'usos':
@@ -23,7 +29,7 @@ if MODO == 'usos':
     prods = [prod]
 else:
     prods = [recortar(R + '/' + p) for p in CFG['fotos']]
-    prod = prods[OK]
+    prod = prods[CFG.get('producto', OK)]
 
 def _plano(base, fina, gruesa):
     im = Image.new('RGB', (W, H), base); d = ImageDraw.Draw(im)
@@ -92,39 +98,41 @@ def opciones(c, u, estado):
             if a <= .01: continue
             y = y0 + i * (alto + 26); x0 = 70; bw = int((W - 140) * min(1, a))
             col = CARBON + (235,)
-            if estado == 'respuesta': col = (VERDE if i == OK else (70, 74, 80)) + (255,)
+            if estado == 'respuesta': col = (VERDE if i in OKS else (70, 74, 80)) + (255,)
             lay = Image.new('RGBA', (W, H), (0, 0, 0, 0)); dl = ImageDraw.Draw(lay)
             dl.rounded_rectangle((x0, y, x0 + bw, y + alto), radius=28, fill=col, outline=AMAR + (255,) if estado != 'respuesta' else None, width=3)
             c.alpha_composite(lay)
             if a > .6:
                 d = ImageDraw.Draw(c)
-                cc = AMAR if estado != 'respuesta' else (BLANCO if i == OK else (120, 124, 130))
+                cc = AMAR if estado != 'respuesta' else (BLANCO if i in OKS else (120, 124, 130))
                 d.ellipse((x0 + 26, y + 33, x0 + 110, y + 117), fill=cc)
-                if estado == 'respuesta' and i == OK: marca(d, x0 + 68, y + 75, True, VERDE)
+                if estado == 'respuesta' and i in OKS: marca(d, x0 + 68, y + 75, True, VERDE)
                 else: d.text((x0 + 68, y + 75), LET[i], font=f(FB, 54), fill=CARBON, anchor='mm')
                 fs = f(FB, 44); ls = lineas(op, fs, W - 140 - 170)
                 if len(ls) > 1: fs = f(FB, 38); ls = lineas(op, fs, W - 140 - 170)[:2]
-                tcol = BLANCO if (estado != 'respuesta' or i == OK) else (170, 174, 180)
+                tcol = BLANCO if (estado != 'respuesta' or i in OKS) else (170, 174, 180)
                 for k, l in enumerate(ls):
                     d.text((x0 + 140, y + alto / 2 + (k - (len(ls) - 1) / 2) * (fs.size + 6)), l, font=fs, fill=tcol, anchor='lm')
     else:
-        cy, cw = 860, 320
-        for i in range(3):
+        cy, cw = (860, 320) if N == 3 else (860, 400)
+        for i in range(N):
             a = 1 if estado == 'respuesta' else back((u - .6 - i * .35) / .4)
             if a <= .01: continue
-            cx = 180 + i * 360
+            cx = (180 + i * 360) if N == 3 else (290 + i * 500)
             pegar(c, prods[i], cx, cy, cw - 40, cw - 40, a)
             d = ImageDraw.Draw(c)
             col = AMAR
-            if estado == 'respuesta': col = VERDE if i == OK else ROJO
+            if estado == 'respuesta': col = VERDE if i in OKS else ROJO
             d.ellipse((cx - 50, cy - cw / 2 - 70, cx + 50, cy - cw / 2 + 30), fill=col)
-            if estado == 'respuesta': marca(d, cx, cy - cw / 2 - 20, i == OK)
+            if estado == 'respuesta': marca(d, cx, cy - cw / 2 - 20, i in OKS)
             else: d.text((cx, cy - cw / 2 - 20), LET[i], font=f(FB, 60), fill=CARBON, anchor='mm')
-            if estado == 'respuesta' and i != OK:
+            if estado == 'respuesta' and i not in OKS:
                 lay = Image.new('RGBA', (W, H), (0, 0, 0, 0)); ImageDraw.Draw(lay).rounded_rectangle((cx - cw / 2, cy - cw / 2, cx + cw / 2, cy + cw / 2), radius=28, fill=(22, 26, 31, 150)); c.alpha_composite(lay)
-            fs = f(FB, 40)
-            for k, l in enumerate(lineas(CFG['opciones'][i], fs, 330)[:3]):
-                d.text((cx, cy + cw / 2 + 40 + k * 50), l, font=fs, fill=BLANCO if (estado != 'respuesta' or i == OK) else (150, 154, 160), anchor='mt')
+            fs = f(FB, 40); ls = lineas(CFG['opciones'][i], fs, cw + 10)[:3]
+            for k, l in enumerate(ls):
+                d.text((cx, cy + cw / 2 + 40 + k * 50), l, font=fs, fill=BLANCO if (estado != 'respuesta' or i in OKS) else (150, 154, 160), anchor='mt')
+            if PRECIOS:
+                d.text((cx, cy + cw / 2 + 50 + len(ls) * 50), cl(PRECIOS[i]) + ' + IVA', font=f(FB, 46), fill=AMAR, anchor='mt')
 
 ESC = [(0, 6.2), (6.2, 9.2), (9.2, 13.2), (13.2, 16.2)]
 TOTAL = ESC[-1][1]
@@ -139,10 +147,10 @@ def frame(t):
         opciones(c, u, 'pregunta')
         n = 3 - int((u - 2.9) // 1.0)
         if 2.9 <= u and 1 <= n <= 3: pastilla(c, str(n), f(FB, 96), 1600, AMAR, CARBON, back(((u - 2.9) % 1.0) / .35))
-        else: texto(c, '¿A, B o C? Comenta tu respuesta', f(FM, 44), 1640, GRIS, ease((u - 1.6) / .4))
+        else: texto(c, ('Ojo: puede haber más de una correcta' if MULTI else ('¿A o B? Comenta tu respuesta' if N == 2 else '¿A, B o C? Comenta tu respuesta')), f(FM, 44), 1640, AMAR if MULTI else GRIS, ease((u - 1.6) / .4))
     elif t < ESC[1][1]:
         c = fondo_c.copy(); u = t - ESC[1][0]
-        pastilla(c, 'RESPUESTA: ' + LET[OK], f(FB, 64), 120, VERDE, BLANCO, back(u / .4))
+        pastilla(c, RESP, f(FB, 64), 120, VERDE, BLANCO, back(u / .4))
         if MODO == 'usos': pegar(c, prod, W // 2, 690, 620, 400)
         opciones(c, u, 'respuesta')
         flash = max(0, 1 - u / .3)
@@ -152,7 +160,7 @@ def frame(t):
         d = ImageDraw.Draw(c); d.rectangle((0, 0, W, 230), fill=CARBON)
         texto(c, '¿Por qué?', f(FB, 70), 75, AMAR)
         fs = f(FM, 46)
-        for k, l in enumerate(lineas(CFG['explicacion'], fs, W - 140)[:4]): texto(c, l, fs, 280 + k * 62, CARBON, ease((u - .1 - k * .15) / .4))
+        for k, l in enumerate(lineas(CFG['explicacion'], fs, W - 140)[:5]): texto(c, l, fs, 280 + k * 62, CARBON, ease((u - .1 - k * .15) / .4))
         pegar(c, prod, W // 2, 860, 760, 520, back((u - .3) / .5), caja=False)
         box = Image.new('RGBA', (W, 520), CARBON + (240,)); c.alpha_composite(box, (0, 1250))
         texto(c, CFG['nombre'], f(FB, 50 if len(CFG['nombre']) < 32 else 44), 1290, BLANCO, ease((u - .5) / .4))
