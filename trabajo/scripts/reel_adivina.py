@@ -215,9 +215,15 @@ DATOS = {
     'alicate-combustible': ['yato/raw/YT-06082-0.jpg', (0.12, 0.50), 'Es un alicate para líneas de combustible',
                             'Alicate líneas de combustible YATO', 'YT06082',
                             ['Suelta los acoples sin romperlos', 'Mango ergonómico', 'Construcción robusta'], 16489, False],
+    'tapa-estanque': ['yato/raw/YT-06288-0.jpg', (0.48, 0.36), 'Es un extractor de tapa de estanque',
+                      'Extractor tapa estanque YATO', 'YT06288',
+                      ['Abre la tapa de la bomba de bencina', 'Ajustable de 75 a 160 mm', '3 brazos de agarre firme'], 16489, False],
+    'extractor-esparragos': ['yato/raw/YT-06251-0.jpg', (0.60, 0.44), 'Es un extractor de espárragos',
+                             'Extractor de espárragos YATO', 'YT06251',
+                             ['Saca espárragos, pasadores y tornillos', 'Rango de 8,5 a 19 mm', 'Se usa con chicharra de 1/2"'], 16489, False],
 }
 CARD = {'fundas280': 'card-fundas-250.png'}
-PREG = {'liquido-frenos': ('¿Adivinas qué', 'mide esto?'), 'alicate-combustible': ('¿Adivinas para qué', 'es este alicate?'), 'platos-magneticos': ('¿Adivinas qué', 'son estos?'), 'lampara-uv': ('¿Adivinas para qué', 'sirve esta luz?'), 'adaptadores': ('¿Adivinas qué', 'son estos?'), 'abrazaderas': ('¿Adivinas qué', 'producto es?'), 'seeger-ext': ('¿Adivinas qué', 'producto es?'), 'embudo-filtro': ('¿Adivinas qué', 'producto es?'), 'jabon': ('¿Adivinas qué', 'producto es?'), 'orings': ('¿Adivinas qué', 'producto es?'), 'cable': ('¿Sabes qué', 'cable es este?'), 'williams': ('¿Adivinas qué', 'producto es?'), 'fundas280': ('¿Adivinas qué', 'producto es?')}
+PREG = {'tapa-estanque': ('¿Adivinas qué', 'abre esta araña?'), 'extractor-esparragos': ('¿Adivinas para qué', 'sirve esta pieza?'), 'liquido-frenos': ('¿Adivinas qué', 'mide esto?'), 'alicate-combustible': ('¿Adivinas para qué', 'es este alicate?'), 'platos-magneticos': ('¿Adivinas qué', 'son estos?'), 'lampara-uv': ('¿Adivinas para qué', 'sirve esta luz?'), 'adaptadores': ('¿Adivinas qué', 'son estos?'), 'abrazaderas': ('¿Adivinas qué', 'producto es?'), 'seeger-ext': ('¿Adivinas qué', 'producto es?'), 'embudo-filtro': ('¿Adivinas qué', 'producto es?'), 'jabon': ('¿Adivinas qué', 'producto es?'), 'orings': ('¿Adivinas qué', 'producto es?'), 'cable': ('¿Sabes qué', 'cable es este?'), 'williams': ('¿Adivinas qué', 'producto es?'), 'fundas280': ('¿Adivinas qué', 'producto es?')}
 CLAVE, OUT, TMP = sys.argv[1], sys.argv[2], sys.argv[3]
 FOTO, ZP, ES, NOM, COD, USOS, PRECIO, BOMBA = DATOS[CLAVE]
 W, H, FPS = 1080, 1920, 30
