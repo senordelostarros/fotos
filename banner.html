@@ -273,14 +273,34 @@ nav.cat a.cot svg{stroke:#1D2126}
 <script>
 (function(){
   // PRODUCTOS DESTACADOS (slides de tienda). [etiqueta, nombre, permalink, precio neto, foto]
-  var PRODUCTOS=[
-    ['Nuevo · Jonnesway','Juego de dados 1/4" y 1/2" 94 piezas Jonnesway','juego-de-dados-1-4-y-1-2-94-piezas-jonnesway',210000,'jonnesway/aco-s04h52494s.jpg'],
-    ['Nuevo · Jonnesway','Kit llave de impacto neumática 1/2" con dados Jonnesway','kit-llave-de-impacto-neumatica-1-2-con-dados-jonnesway',292320,'jonnesway/aco-jai-1114k.jpg'],
-    ['Nuevo · Jonnesway','Caja de herramientas abatible 62 piezas Jonnesway','caja-de-herramientas-abatible-62-piezas-jonnesway',537250,'jonnesway/aco-c-3dh262.jpg'],
-    ['Más vendido','Juego de dados hexagonales 1/2" 12 piezas YATO','juegos-de-dados-hexagonales-std-12-12-pzas',51689,'ms2-juegos-de-dados-hexagonales-std-12-12-pzas.jpg'],
-    ['Más vendido','Guante de nitrilo naranjo alto espesor, caja','guante-de-nitrilo-naranjo-texturizado-alto-espesor-tallas-s-a-xl',8900,'ms-guante-de-nitrilo-naranjo-texturizado-alto-espesor-tallas-s-a-xl.jpg'],
-    ['Para tu taller','Paño mecánico Tork Heavy Duty, 280 paños','pano-mecanico-tork-heavy-duty-combi-roll-in-box-280-panos',33900,'ms-pano-mecanico-tork-heavy-duty-combi-roll-in-box-280-panos.jpg']
+  // Rotan solos cada 2 días (tanda = floor(días desde 1970 / 2) % cantidad de tandas). Agregar o cambiar tandas aquí.
+  var TANDAS=[
+    [
+      ['Nuevo · YATO','Llave de impacto inalámbrica 18 V 850 Nm YATO','llave-de-impacto-inalambrica-18-v-850-nm-12-sin-carbones-con-bateria-4-ah',285989,'yato/raw/YT-8277935-0.jpg'],
+      ['Nuevo · YATO','Pulidora roto-orbital inalámbrica 18 V YATO','pulidora-roto-orbital-inalambrica-18-v-6-con-bateria-4-ah',219989,'yato/raw/YT-82920-0.jpg'],
+      ['Nuevo · YATO','Linterna frontal 800 lm recargable YATO','linterna-frontal-800-lm-recargable-con-sensor-de-movimiento',65989,'yato/raw/YT-08594-0.jpg'],
+      ['Visto en reels','Comprobador de líquido de frenos YATO','comprobador-de-liquido-de-frenos',17039,'yato/raw/YT-72982-0.jpg'],
+      ['Más vendido','Juego de dados hexagonales 1/2" 12 piezas YATO','juegos-de-dados-hexagonales-std-12-12-pzas',51689,'ms2-juegos-de-dados-hexagonales-std-12-12-pzas.jpg'],
+      ['Más vendido','Guante de nitrilo naranjo alto espesor, caja','guante-de-nitrilo-naranjo-texturizado-alto-espesor-tallas-s-a-xl',8900,'ms-guante-de-nitrilo-naranjo-texturizado-alto-espesor-tallas-s-a-xl.jpg']
+    ],
+    [
+      ['Nuevo · YATO','Carro de herramientas 6 cajones con 177 piezas YATO','carro-de-herramientas-6-cajones-con-177-piezas',1259390,'yato/raw/YT-55300-0.jpg'],
+      ['Nuevo · YATO','Partidor de batería / power bank 16000 mAh YATO','partidor-de-bateria-power-bank-16000-mah-con-pantalla-lcd',197890,'yato/raw/YT-83085-0.jpg'],
+      ['Nuevo · YATO','Lámpara UV para fugas de aire acondicionado YATO','lampara-recargable-uv-para-detectar-fugas-de-aire-acondicionado',87989,'yato/raw/YT-08500-0.jpg'],
+      ['Visto en reels','Extractor de tapa de estanque 75-160 mm YATO','extractor-de-tapa-de-estanque-de-combustible-ajustable-75-160-mm',16489,'yato/raw/YT-06288-0.jpg'],
+      ['Para tu taller','Paño mecánico Tork Heavy Duty, 280 paños','pano-mecanico-tork-heavy-duty-combi-roll-in-box-280-panos',33900,'ms-pano-mecanico-tork-heavy-duty-combi-roll-in-box-280-panos.jpg'],
+      ['Más vendido','Guante de nitrilo naranjo alto espesor, caja','guante-de-nitrilo-naranjo-texturizado-alto-espesor-tallas-s-a-xl',8900,'ms-guante-de-nitrilo-naranjo-texturizado-alto-espesor-tallas-s-a-xl.jpg']
+    ],
+    [
+      ['Nuevo · YATO','Hidrolavadora inalámbrica 18 V YATO','hidrolavadora-inalambrica-18-v-23-bar-con-bateria-4-ah-y-cargador',164989,'yato/raw/YT-85930-0.jpg'],
+      ['Nuevo · YATO','Scanner automotriz OBD/EOBD YATO','scanner-automotriz-lector-de-codigos-obdeobd',54989,'yato/raw/YT-72978-0.jpg'],
+      ['Nuevo · YATO','Lámpara de taller 3 en 1 recargable YATO','lampara-de-taller-3-en-1-en-estuche-380-lm-recargable-ip54',109989,'yato/raw/YT-08521-0.jpg'],
+      ['Nuevo · YATO','Juego de saca filtros tipo copa 13 piezas YATO','juego-de-saca-filtros-tipo-copa-13-piezas-65-a-120-mm',76989,'yato/raw/YT-0594-0.jpg'],
+      ['Más vendido','Juego de dados hexagonales 1/2" 12 piezas YATO','juegos-de-dados-hexagonales-std-12-12-pzas',51689,'ms2-juegos-de-dados-hexagonales-std-12-12-pzas.jpg'],
+      ['Para tu taller','Paño mecánico Tork Heavy Duty, 280 paños','pano-mecanico-tork-heavy-duty-combi-roll-in-box-280-panos',33900,'ms-pano-mecanico-tork-heavy-duty-combi-roll-in-box-280-panos.jpg']
+    ]
   ];
+  var PRODUCTOS=TANDAS[Math.floor(Math.floor(Date.now()/864e5)/2)%TANDAS.length];
   function cl(v){return '$'+Math.round(v).toLocaleString('es-CL').replace(/,/g,'.')}
   var ref=document.getElementById('prod-aqui'),h='';
   PRODUCTOS.forEach(function(x){
