@@ -1,0 +1,16 @@
+{
+ "modo": "usos",
+ "pregunta": "En un neumático 205/55 R16 91V, ¿qué significa el 91?",
+ "foto": "trabajo/reels-trivia/neumatico-costado.png",
+ "opciones": [
+  "La velocidad máxima: 91 km/h",
+  "El índice de carga: 615 kg por neumático",
+  "El diámetro de la llanta"
+ ],
+ "correcta": 1,
+ "explicacion": "El 91 es el índice de carga: cada neumático soporta hasta 615 kg. La velocidad la indica la letra (V = 240 km/h) y el aro es el 16. Guía completa en el Rincón del Mecánico.",
+ "nombre": "Pistola infladora con manómetro YATO",
+ "codigo": "YT23701",
+ "precio": 21989,
+ "foto_producto": "ms5-pistola-infladora-de-neumaticos-con-manometro-2.jpg"
+}

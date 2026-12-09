@@ -23,6 +23,7 @@ N = len(CFG['opciones'])
 RESP = ('¡LAS DOS!' if N == 2 else '¡LAS TRES!') if len(OKS) == N else 'RESPUESTA: ' + ' y '.join(LET[i] for i in OKS)
 PRECIOS = CFG.get('precios')
 insta.LOGO = R + '/trabajo/marca/logo-000.png'
+prod_final = None
 logo = Image.open(insta.LOGO).convert('RGBA')
 if MODO == 'usos':
     prod = recortar(R + '/' + CFG['foto'])
@@ -30,6 +31,7 @@ if MODO == 'usos':
 else:
     prods = [recortar(R + '/' + p) for p in CFG['fotos']]
     prod = prods[CFG.get('producto', OK)]
+if CFG.get('foto_producto'): prod_final = recortar(R + '/' + CFG['foto_producto'])
 
 def _plano(base, fina, gruesa):
     im = Image.new('RGB', (W, H), base); d = ImageDraw.Draw(im)
@@ -161,7 +163,7 @@ def frame(t):
         texto(c, '¿Por qué?', f(FB, 70), 75, AMAR)
         fs = f(FM, 46)
         for k, l in enumerate(lineas(CFG['explicacion'], fs, W - 140)[:5]): texto(c, l, fs, 280 + k * 62, CARBON, ease((u - .1 - k * .15) / .4))
-        pegar(c, prod, W // 2, 860, 760, 520, back((u - .3) / .5), caja=False)
+        pegar(c, prod_final or prod, W // 2, 860, 760, 520, back((u - .3) / .5), caja=False)
         box = Image.new('RGBA', (W, 520), CARBON + (240,)); c.alpha_composite(box, (0, 1250))
         texto(c, CFG['nombre'], f(FB, 50 if len(CFG['nombre']) < 32 else 44), 1290, BLANCO, ease((u - .5) / .4))
         texto(c, 'Código ' + CFG['codigo'], f(FM, 40), 1370, GRIS, ease((u - .7) / .4))
