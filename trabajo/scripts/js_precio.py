@@ -1,9 +1,11 @@
-# Cambia precio/stock de productos por id. Lee jumpseller/precio.json: [{"id":..,"precio":..,"nota":".."}]
+# Cambia precio/stock/descripción de productos por id (precio y descripcion opcionales). Lee jumpseller/precio.json: [{"id":..,"precio":..,"nota":".."}]
 import os, json, base64, urllib.request, urllib.error, datetime
 AUTH = 'Basic ' + base64.b64encode(f"{os.environ['JS_LOGIN']}:{os.environ['JS_TOKEN']}".encode()).decode()
 log = [f'{datetime.datetime.utcnow():%Y-%m-%d %H:%M} UTC']
 for it in json.load(open('jumpseller/precio.json')):
-    body = {'product': {'price': it['precio']}}
+    body = {'product': {}}
+    if 'precio' in it: body['product']['price'] = it['precio']
+    if 'descripcion' in it: body['product']['description'] = it['descripcion']
     if 'stock' in it: body['product']['stock'] = it['stock']
     r = urllib.request.Request(f"https://api.jumpseller.com/v1/products/{it['id']}.json", method='PUT', data=json.dumps(body).encode(),
                                headers={'Authorization': AUTH, 'Content-Type': 'application/json', 'User-Agent': 'sdt-bot'})
