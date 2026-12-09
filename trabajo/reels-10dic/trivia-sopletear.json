@@ -1,0 +1,5 @@
+{"modo":"cual","pregunta":"Para limpiar con aire tu mesón de trabajo, ¿cuál te sirve?","pista_multiple":true,
+ "fotos":["ms-pistola-de-sopletear-corta.jpg","ms3-pistola-de-sopletear-con-extension-de-110mm.jpg"],
+ "opciones":["Pistola de sopletear corta","Pistola con extensión 110 mm"],"precios":[10450,13189],"correcta":[0,1],"producto":0,
+ "explicacion":"Para el mesón cualquiera sirve, y la corta es la más económica. La extensión conviene para llegar a rincones del motor o perforaciones.",
+ "nombre":"Pistola de sopletear corta","codigo":"DG10B1","precio":10450}
