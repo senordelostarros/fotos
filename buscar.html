@@ -30,6 +30,14 @@ input[type=search]::-webkit-search-cancel-button{-webkit-appearance:none;display
 mark{background:#ffe9a6;color:inherit;border-radius:3px}
 .marcas{display:flex;gap:8px;flex-wrap:wrap;padding:12px 10px 0}.marcas b{width:100%;font-size:13px;color:var(--gris)}.marcas button{border:1px solid var(--linea);background:#fff;border-radius:99px;padding:8px 13px;font:600 13px Poppins,system-ui,sans-serif;color:var(--carbon);cursor:pointer}.marcas button:active{background:var(--amar)}
 #mas{display:none;margin:6px auto 24px;border:0;background:var(--carbon);color:#fff;font:700 15px Poppins,system-ui,sans-serif;padding:12px 22px;border-radius:12px;cursor:pointer}
+#sol .card{margin:10px;background:#1D2126;color:#fff;border-radius:16px;padding:16px}
+#sol .tag{display:inline-block;background:var(--amar);color:var(--carbon);font-weight:800;font-size:12px;border-radius:99px;padding:3px 10px;letter-spacing:.05em}
+#sol h2{margin:8px 0 6px;font-size:20px;color:#fff}#sol p{margin:0 0 10px;color:#dfe4e8;font-size:14px;line-height:1.45}
+#sol h4{margin:14px 0 6px;font-size:14px;color:var(--amar)}
+#sol .fila{display:flex;gap:8px;overflow-x:auto;padding-bottom:4px;-webkit-overflow-scrolling:touch}
+#sol .fila a{flex:none;width:150px;background:#fff;color:var(--carbon);border-radius:12px;padding:8px;text-decoration:none;font-size:12px;line-height:1.3}
+#sol .fila img{width:100%;height:100px;object-fit:contain}#sol .fila b{display:block;font-weight:800;font-size:14px;margin-top:4px}
+#sol .wsp{display:inline-block;margin-top:14px;background:var(--amar);color:var(--carbon);font-weight:700;text-decoration:none;padding:10px 14px;border-radius:10px;font-size:14px}
 .vacio{text-align:center;color:var(--gris);padding:30px 16px}
 .vacio a{display:inline-block;margin-top:10px;background:var(--amar);color:var(--carbon);font-weight:700;text-decoration:none;padding:11px 16px;border-radius:10px}
 </style>
@@ -39,15 +47,17 @@ mark{background:#ffe9a6;color:inherit;border-radius:3px}
   <h1 style="display:flex;justify-content:space-between;align-items:center">Buscador <span style="flex:1;margin-left:6px">rápido</span><a href="https://elsenordelostarros.cl" style="color:#FFC72C;font-size:13px;text-decoration:none">← Ir a la tienda</a></h1>
   <div class="caja">
     <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#1D2126" stroke-width="2.5" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="M20 20l-4-4"/></svg>
-    <input id="q" type="search" placeholder="Ej: dado 1/2, YT-1763, abrazadera…" autocomplete="off" autofocus>
+    <input id="q" type="search" placeholder="Producto o problema: sacar rodamiento, dado 1/2…" autocomplete="off" autofocus>
     <button id="x" aria-label="Borrar">×</button>
   </div>
   <div class="info" id="info">Cargando productos…</div>
 </div>
 <div class="marcas" id="marcas"></div>
+<div id="sol"></div>
 <div class="lista" id="lista"></div>
 <div style="text-align:center"><button id="mas">Ver más resultados</button></div>
 <script src="cotizador-datos.js"></script>
+<script src="soluciones.js"></script>
 <script>
 (function(){
 var MAX=40, LIM=40, ULT=[], q=document.getElementById('q'), lista=document.getElementById('lista'), info=document.getElementById('info'), x=document.getElementById('x');
@@ -73,21 +83,42 @@ if(marcasEl){var top=Object.keys(MC).map(function(k){return MC[k]}).filter(funct
   marcasEl.addEventListener('click',function(e){var b=e.target.closest('button');if(!b)return;q.value=b.getAttribute('data-m');buscar();window.scrollTo(0,0)})}
 if(masEl)masEl.addEventListener('click',function(){LIM+=40;pintar()});
 function resaltar(txt,ws){var t=esc(txt);ws.forEach(function(w){if(w.length<2)return;var re=new RegExp('('+w.replace(/[.*+?^${}()|[\]\\\/]/g,'\\$&')+')','ig');t=t.replace(re,'<mark>$1</mark>')});return t}
+var solEl=document.getElementById('sol');
+function tokens(t){return norm(t).split(' ').filter(function(x){return x.length>=3})}
+function grupoOk(g,qn,qt){for(var i=0;i<g.length;i++){var w=norm(g[i]);if(w.indexOf(' ')>=0||w.indexOf('/')>=0){if(qn.indexOf(w)>=0)return true;continue}
+  for(var j=0;j<qt.length;j++){var t=qt[j];if(t===w||(w.length>=4&&t.indexOf(w)===0)||(t.length>=4&&w.indexOf(t)===0))return true}}return false}
+function problemas(v){var qn=norm(v),qt=tokens(v),out=[];if(typeof SOLUCIONES==='undefined')return out;
+  SOLUCIONES.forEach(function(s){var ok=s.req.every(function(g){return grupoOk(g,qn,qt)});if(ok)out.push({s:s,sc:s.req.length})});
+  out.sort(function(a,b){return b.sc-a.sc});return out.filter(function(o){return o.sc===out[0].sc}).slice(0,2).map(function(o){return o.s})}
+function topProd(qs,n){var ph=norm(qs),r=[],sc={};
+  for(var i=0;i<CAT.length;i++)if(IDX[i].indexOf(ph)>=0){r.push(i);sc[i]=0}
+  if(!r.length){var ws=ph.split(' ');for(var i2=0;i2<CAT.length;i2++){var ok=true,t=0;for(var k=0;k<ws.length;k++){var d=calza(i2,ws[k],false);if(d<0){ok=false;break}t+=d}if(ok){r.push(i2);sc[i2]=t}}}
+  r.sort(function(a,b){var A=CAT[a],B=CAT[b];return (sc[a]-sc[b])||((B[2]>0)+(!!B[4]))-((A[2]>0)+(!!A[4]))});return r.slice(0,n)}
+function pintarSol(ps){if(!solEl)return 0;if(!ps.length){solEl.innerHTML='';return 0}var h='',tot=0;
+  ps.forEach(function(s){var bloques='';s.herr.forEach(function(hh){var r=topProd(hh[1],6);if(!r.length)return;tot+=r.length;
+      bloques+='<h4>'+esc(hh[0])+'</h4><div class="fila">'+r.map(function(i){var p=CAT[i],im=img(p[4]);return '<a target="_top" href="https://elsenordelostarros.cl/'+p[3]+'">'+(im?'<img loading="lazy" src="'+esc(im)+'" alt="">':'')+esc(p[1].slice(0,60))+(p[2]>0?'<b>'+cl(p[2])+' + IVA</b>':'')+'</a>'}).join('')+'</div>'});
+    if(!bloques)return;
+    h+='<div class="card"><span class="tag">SOLUCIÓN DE TALLER</span><h2>'+esc(s.t)+'</h2><p>'+esc(s.tip)+'</p>'+bloques+
+      '<a class="wsp" target="_blank" href="https://wa.me/56949691686?text='+encodeURIComponent('Hola, necesito ayuda para: '+s.t)+'">¿Dudas? Te asesoramos por WhatsApp</a></div>'});
+  solEl.innerHTML=h;return tot}
 var tm;
 function buscar(){
   var v=q.value.trim(); x.style.display=v?'block':'none';
   var ws=norm(v).split(' ').filter(Boolean);
   LIM=MAX;
   if(marcasEl)marcasEl.style.display=v?'none':'flex';
-  if(!ws.length||norm(v).length<2){lista.innerHTML='';ULT=[];if(masEl)masEl.style.display='none';info.textContent=CAT.length.toLocaleString('es-CL')+' productos · escribe al menos 2 letras';return}
+  if(!ws.length||norm(v).length<2){if(solEl)solEl.innerHTML='';lista.innerHTML='';ULT=[];if(masEl)masEl.style.display='none';info.textContent=CAT.length.toLocaleString('es-CL')+' productos · escribe al menos 2 letras';return}
   var res=[];
   var difuso=false,DIST={};
   for(var pasada=0;pasada<2&&!res.length;pasada++){difuso=pasada===1;
     for(var i=0;i<CAT.length;i++){var ok=true,tot=0;for(var k=0;k<ws.length;k++){var d=calza(i,ws[k],difuso);if(d<0){ok=false;break}tot+=d}if(ok){res.push(i);DIST[i]=tot}}}
+  var nsol=pintarSol(problemas(v));
+  if(nsol&&difuso)res=[];
   var kq=norm(v).replace(/ /g,'');
   res.sort(function(a,b){var A=CAT[a],B=CAT[b];return (DIST[a]-DIST[b])||(norm(B[0])===kq)-(norm(A[0])===kq)||((B[2]>0)+(!!B[4]))-((A[2]>0)+(!!A[4]))});
-  info.textContent=res.length?((difuso?'Quizás quisiste decir… ':'')+res.length+' resultado'+(res.length>1?'s':'')):'Sin resultados';
+  info.textContent=nsol?('Te sugerimos estas herramientas'+(res.length?' · '+res.length+' productos más':'')):(res.length?((difuso?'Quizás quisiste decir… ':'')+res.length+' resultado'+(res.length>1?'s':'')):'Sin resultados');
   ULT=res;WS=ws;
+  if(!res.length&&nsol){if(masEl)masEl.style.display='none';lista.innerHTML='';return}
   if(!res.length){if(masEl)masEl.style.display='none';lista.innerHTML='<div class="vacio">No lo encontramos con esas palabras.<br>Prueba con otra palabra o el código.<br><a href="https://wa.me/56949691686?text='+encodeURIComponent('Hola, busco: '+v)+'" target="_blank">Pedirlo por WhatsApp</a></div>';return}
   pintar();
 }
