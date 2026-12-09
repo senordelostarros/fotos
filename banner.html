@@ -136,13 +136,15 @@ a{color:inherit}
 }
 
 /* portada: banner fijo arriba (con categorías) y carrusel de promociones abajo */
-.pg{grid-template-areas:"rot rot" "nav hero";row-gap:16px}
+.pg{grid-template-areas:"bus bus" "rot rot" "nav hero";row-gap:16px}
+.pg form.bus{grid-area:bus;margin:0;min-width:0}
+form.bus input{width:0}
 .pg nav.cat{grid-area:nav}
 .pg .hero{grid-area:hero}
 .pg .rot{grid-area:rot}
 .pg .rot .sl{min-height:400px}
 @media(max-width:760px){
-  .pg{grid-template-areas:"nav" "rot" "hero";grid-template-columns:1fr;row-gap:8px}
+  .pg{grid-template-areas:"bus" "nav" "rot" "hero";grid-template-columns:minmax(0,1fr);row-gap:8px}
   .hero .sl.cj .media{aspect-ratio:900/520!important}
   /* celular: categorías como fila de botones que se desliza */
   .pg nav.cat{display:flex;gap:8px;overflow-x:auto;-webkit-overflow-scrolling:touch;scrollbar-width:none;background:none;border:0;box-shadow:none;border-radius:0;padding:2px 0}
@@ -173,6 +175,10 @@ a{color:inherit}
   #sl-box .reg b{font-size:11px}
 }
 @media(prefers-reduced-motion:reduce){.sl{transition:none}}
+form.bus{display:flex;align-items:center;gap:8px;background:#fff;border:3px solid #FFC72C;border-radius:14px;padding:0 6px 0 12px;margin:0 0 12px}
+form.bus svg{width:22px;height:22px;flex:none;fill:none;stroke:#1D2126;stroke-width:2.5;stroke-linecap:round}
+form.bus input{flex:1;min-width:0;border:0;outline:0;background:transparent;font:600 16px Poppins,system-ui,sans-serif;color:#1D2126;padding:12px 4px}
+form.bus button{border:0;background:#1D2126;color:#fff;font:700 14px Poppins,system-ui,sans-serif;padding:9px 14px;border-radius:10px;cursor:pointer}
 nav.cat a.cot{background:#FFC72C;color:#1D2126;font-weight:700}
 nav.cat a.cot svg{stroke:#1D2126}
 .pagos{margin:10px 16px 0;background:#1D2126;border-radius:12px;border-left:6px solid #FFC72C;display:flex;align-items:center;gap:14px;padding:12px 16px;font-family:Poppins,Arial,sans-serif;box-sizing:border-box}
@@ -187,6 +193,12 @@ nav.cat a.cot svg{stroke:#1D2126}
 </head>
 <body>
 <div class="w pg">
+
+  <form class="bus" action="https://senordelostarros.github.io/fotos/buscar.html" method="get" target="_top" role="search">
+    <svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="M20 20l-4-4"/></svg>
+    <input name="q" type="search" placeholder="¿Qué buscas? Ej: dado 1/2" aria-label="Buscar productos">
+    <button type="submit">Buscar</button>
+  </form>
 
   <nav class="cat" aria-label="Categorías">
     <h3>Categorías</h3>
