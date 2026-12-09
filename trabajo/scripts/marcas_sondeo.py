@@ -6,12 +6,28 @@ def get(u):
         r=urllib.request.urlopen(urllib.request.Request(u,headers=UA),timeout=30); b=r.read(); return r.status, r.headers.get('Content-Type',''), b, r.url
     except Exception as e: return str(e)[:80], '', b'', u
 pruebas={
- 'truper': [('PTI-300','14234'),('GRAS-3',None),('MEA-200X',None)],
- 'ingco': [('HKSPAR1082',None),('HKSD0818',None),('HTCS221321',None)],
+ 'truper': [('14234','14234')],
+ 'wadfow': [('WWQ1D14',None)],
+ 'bahco': [('SL25L',None)],
+ 'irimo': [('070421',None)],
+ 'kendo': [('90274',None)],
+ 'crossman': [('99-089',None)],
+ 'tactix': [('320230',None)],
+ 'delius': [('244808',None)],
+ 'action': [('64826004',None)],
+ 'thortools': [('KEP100',None)],
 }
 urls={
- 'truper':['https://www.truper.com/media/import/imagenes/{num}.jpg','https://www.truper.com/buscar?q={cod}','https://www.truper.com/index.php?route=product/search&search={cod}','https://www.truper.com/catalogo/buscar?search={cod}','https://www.truper.com/productos/busqueda?search={cod}'],
- 'ingco':['https://www.ingco.com/search?keyword={cod}','https://www.ingco.com/en/search?keyword={cod}','https://www.ingcotools.com/search?q={cod}','https://ingco.cl/?s={cod}&post_type=product','https://www.ingco.cl/search?q={cod}','https://ingco.com.co/search?q={cod}','https://www.ingco.com.mx/search?q={cod}','https://ingcoperu.com/?s={cod}&post_type=product'],
+ 'truper':['https://www.truper.com/ficha_merca/ficha-print.php?code={cod}','https://www.truper.com/catalogo/producto/{cod}','https://www.truper.com/producto/{cod}'],
+ 'wadfow':['https://www.wadfow.com/search?keyword={cod}','https://wadfow.com/?s={cod}','https://www.wadfow.cl/search?q={cod}','https://wadfow.cl/?s={cod}&post_type=product'],
+ 'bahco':['https://www.bahco.com/int_es/catalogsearch/result/?q={cod}','https://www.bahco.com/int_en/catalogsearch/result/?q={cod}'],
+ 'irimo':['https://www.irimo.com/es/search?q={cod}','https://irimo.es/?s={cod}'],
+ 'kendo':['https://www.kendo-tools.com/search?q={cod}','https://kendo.cl/?s={cod}&post_type=product','https://www.kendotools.com/search?q={cod}'],
+ 'crossman':['https://www.crossman.com.tw/search?q={cod}','https://crossman.cl/?s={cod}&post_type=product'],
+ 'tactix':['https://tactix.com.au/?s={cod}&post_type=product','https://www.tactix.com.au/search?q={cod}'],
+ 'delius':['https://delius.cl/?s={cod}&post_type=product','https://www.delius.cl/search?q={cod}'],
+ 'action':['https://action.cl/?s={cod}&post_type=product','https://www.actiontools.cl/search?q={cod}'],
+ 'thortools':['https://thortools.cl/?s={cod}&post_type=product','https://www.thortools.cl/search?q={cod}'],
 }
 out=[]
 for marca,items in pruebas.items():
