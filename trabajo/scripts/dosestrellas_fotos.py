@@ -22,7 +22,9 @@ for linea in open('marcas/de-pedir.txt'):
         urls=[img]
         try:
             f=get('https://dosestrellas.cl/'+ficha).decode('utf8','ignore')
-            urls=[u for u in dict.fromkeys(re.findall(r'https://dosestrellas-ecommerce\.s3\.amazonaws\.com/imagenes/productos/[^"\' )]+',f)) if '_'+sku in u][:6] or urls
+            a=f.find('slider-ficha-for'); b=f.find('slider-ficha-nav', a)
+            gal=f[a:b] if a>0 and b>a else ''
+            urls=list(dict.fromkeys(re.findall(r'https://dosestrellas-ecommerce\.s3\.amazonaws\.com/imagenes/productos/[^"\' )]+',gal)))[:6] or urls
         except Exception: pass
         fotos=[]
         for u in urls:
