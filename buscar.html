@@ -28,6 +28,8 @@ a.it:active{background:#fff8e0}
 .it .pr em{font-style:normal;font-weight:600;font-size:12px;color:var(--gris)}
 input[type=search]::-webkit-search-cancel-button{-webkit-appearance:none;display:none}
 mark{background:#ffe9a6;color:inherit;border-radius:3px}
+.marcas{display:flex;gap:8px;flex-wrap:wrap;padding:12px 10px 0}.marcas b{width:100%;font-size:13px;color:var(--gris)}.marcas button{border:1px solid var(--linea);background:#fff;border-radius:99px;padding:8px 13px;font:600 13px Poppins,system-ui,sans-serif;color:var(--carbon);cursor:pointer}.marcas button:active{background:var(--amar)}
+#mas{display:none;margin:6px auto 24px;border:0;background:var(--carbon);color:#fff;font:700 15px Poppins,system-ui,sans-serif;padding:12px 22px;border-radius:12px;cursor:pointer}
 .vacio{text-align:center;color:var(--gris);padding:30px 16px}
 .vacio a{display:inline-block;margin-top:10px;background:var(--amar);color:var(--carbon);font-weight:700;text-decoration:none;padding:11px 16px;border-radius:10px}
 </style>
@@ -42,18 +44,20 @@ mark{background:#ffe9a6;color:inherit;border-radius:3px}
   </div>
   <div class="info" id="info">Cargando productos…</div>
 </div>
+<div class="marcas" id="marcas"></div>
 <div class="lista" id="lista"></div>
+<div style="text-align:center"><button id="mas">Ver más resultados</button></div>
 <script src="cotizador-datos.js"></script>
 <script>
 (function(){
-var MAX=40, q=document.getElementById('q'), lista=document.getElementById('lista'), info=document.getElementById('info'), x=document.getElementById('x');
+var MAX=40, LIM=40, ULT=[], q=document.getElementById('q'), lista=document.getElementById('lista'), info=document.getElementById('info'), x=document.getElementById('x');
 function norm(s){return (s||'').toString().toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'').replace(/[-_.]/g,'').replace(/\s+/g,' ')}
 function img(p){return p?(/^https?:|^ms\d*-/.test(p)?p:IMGPRE+p):''}
 function cl(n){return '$'+Math.round(n).toString().replace(/\B(?=(\d{3})+(?!\d))/g,'.')}
 function esc(s){return (s||'').replace(/[&<>"]/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]})}
 var IDX=CAT.map(function(p){return norm(p[0]+' '+p[1]+' '+p[5])});
 var PAL=null; // palabras por producto (para tolerar errores de tipeo)
-var SIN={pistola:['llave'],matraca:['chicharra'],ratchet:['chicharra'],copa:['dado'],tubo:['dado'],gato:['gata'],pinza:['alicate'],atornillador:['destornillador'],desarmador:['destornillador'],cinta:['huincha'],metro:['huincha','flexometro'],taladro:['taladro','rotomartillo'],esmeril:['esmeril','galletera'],galletera:['esmeril'],caiman:['gata'],torquimetro:['torque'],dinamometrica:['torque'],grasera:['engrasadora','grasa'],aceitero:['aceitera'],linterna:['linterna','lampara'],foco:['foco','lampara'],compresora:['compresor'],tester:['multitester','probador'],escaner:['scanner'],torke:['torque'],caja:['juego','maleta','set','estuche'],juego:['set','caja','kit'],set:['juego','kit'],kit:['juego','set'],maleta:['juego','caja','estuche'],estuche:['juego','maleta'],torq:['torque'],alicates:['alicate'],guante:['guante']};
+var SIN={pistola:['llave'],matraca:['chicharra'],ratchet:['chicharra'],copa:['dado'],tubo:['dado'],gato:['gata'],pinza:['alicate'],atornillador:['destornillador'],desarmador:['destornillador'],cinta:['huincha'],metro:['huincha','flexometro'],taladro:['taladro','rotomartillo'],esmeril:['esmeril','galletera'],galletera:['esmeril'],caiman:['gata'],torquimetro:['torque'],dinamometrica:['torque'],grasera:['engrasadora','grasa'],aceitero:['aceitera'],linterna:['linterna','lampara'],foco:['foco','lampara'],compresora:['compresor'],tester:['multitester','probador'],escaner:['scanner'],jonesway:['jonnesway'],jonneswey:['jonnesway'],kingtony:['king tony'],ingko:['ingco'],bajco:['bahco'],torke:['torque'],caja:['juego','maleta','set','estuche'],juego:['set','caja','kit'],set:['juego','kit'],kit:['juego','set'],maleta:['juego','caja','estuche'],estuche:['juego','maleta'],torq:['torque'],alicates:['alicate'],guante:['guante']};
 function raiz(w){if(w.length>4)w=w.replace(/(es|s)$/,'');if(w.length>5)w=w.replace(/[oa]$/,'');return w}
 function lev(a,b,max){if(Math.abs(a.length-b.length)>max)return max+1;var d=[],i,j;for(i=0;i<=b.length;i++)d[i]=i;for(i=1;i<=a.length;i++){var prev=d[0];d[0]=i;var mn=d[0];for(j=1;j<=b.length;j++){var t=d[j];d[j]=Math.min(d[j]+1,d[j-1]+1,prev+(a[i-1]===b[j-1]?0:1));prev=t;if(d[j]<mn)mn=d[j]}if(mn>max)return max+1}return d[b.length]}
 function variantes(w){var v=[raiz(w)];(SIN[raiz(w)]||SIN[w]||[]).forEach(function(x){v.push(x)});return v}
@@ -62,26 +66,40 @@ function calza(i,w,difuso){var s=IDX[i],vs=variantes(w);for(var k=0;k<vs.length;
   if(!PAL)PAL=IDX.map(function(t){return t.split(' ')});
   var ps=PAL[i];for(var k2=0;k2<ps.length;k2++){var p=ps[k2];if(p.length<3)continue;var d=Math.min(lev(w,p,max),lev(w,p.slice(0,w.length+1),max));if(d<=max&&(best<0||d<best))best=d}return best}
 info.textContent=CAT.length.toLocaleString('es-CL')+' productos · escribe al menos 2 letras';
+var MC={};CAT.forEach(function(p){var m=(p[5]||'').toString().trim();if(m){var k=norm(m);MC[k]=MC[k]||{n:m,c:0};MC[k].c++}});
+var marcasEl=document.getElementById('marcas'),masEl=document.getElementById('mas');
+if(marcasEl){var top=Object.keys(MC).map(function(k){return MC[k]}).filter(function(m){return m.c>=4}).sort(function(a,b){return b.c-a.c}).slice(0,24);
+  marcasEl.innerHTML='<b>Buscar por marca</b>'+top.map(function(m){return '<button data-m="'+esc(m.n)+'">'+esc(m.n)+' <span style="color:#6b7480">'+m.c+'</span></button>'}).join('');
+  marcasEl.addEventListener('click',function(e){var b=e.target.closest('button');if(!b)return;q.value=b.getAttribute('data-m');buscar();window.scrollTo(0,0)})}
+if(masEl)masEl.addEventListener('click',function(){LIM+=40;pintar()});
 function resaltar(txt,ws){var t=esc(txt);ws.forEach(function(w){if(w.length<2)return;var re=new RegExp('('+w.replace(/[.*+?^${}()|[\]\\\/]/g,'\\$&')+')','ig');t=t.replace(re,'<mark>$1</mark>')});return t}
 var tm;
 function buscar(){
   var v=q.value.trim(); x.style.display=v?'block':'none';
   var ws=norm(v).split(' ').filter(Boolean);
-  if(!ws.length||norm(v).length<2){lista.innerHTML='';info.textContent=CAT.length.toLocaleString('es-CL')+' productos · escribe al menos 2 letras';return}
+  LIM=MAX;
+  if(marcasEl)marcasEl.style.display=v?'none':'flex';
+  if(!ws.length||norm(v).length<2){lista.innerHTML='';ULT=[];if(masEl)masEl.style.display='none';info.textContent=CAT.length.toLocaleString('es-CL')+' productos · escribe al menos 2 letras';return}
   var res=[];
   var difuso=false,DIST={};
   for(var pasada=0;pasada<2&&!res.length;pasada++){difuso=pasada===1;
     for(var i=0;i<CAT.length;i++){var ok=true,tot=0;for(var k=0;k<ws.length;k++){var d=calza(i,ws[k],difuso);if(d<0){ok=false;break}tot+=d}if(ok){res.push(i);DIST[i]=tot}}}
   var kq=norm(v).replace(/ /g,'');
   res.sort(function(a,b){var A=CAT[a],B=CAT[b];return (DIST[a]-DIST[b])||(norm(B[0])===kq)-(norm(A[0])===kq)||((B[2]>0)+(!!B[4]))-((A[2]>0)+(!!A[4]))});
-  info.textContent=res.length?((difuso?'Quizás quisiste decir… ':'')+res.length+' resultado'+(res.length>1?'s':'')+(res.length>MAX?' · mostrando '+MAX:'')):'Sin resultados';
-  if(!res.length){lista.innerHTML='<div class="vacio">No lo encontramos con esas palabras.<br>Prueba con otra palabra o el código.<br><a href="https://wa.me/56949691686?text='+encodeURIComponent('Hola, busco: '+v)+'" target="_blank">Pedirlo por WhatsApp</a></div>';return}
+  info.textContent=res.length?((difuso?'Quizás quisiste decir… ':'')+res.length+' resultado'+(res.length>1?'s':'')):'Sin resultados';
+  ULT=res;WS=ws;
+  if(!res.length){if(masEl)masEl.style.display='none';lista.innerHTML='<div class="vacio">No lo encontramos con esas palabras.<br>Prueba con otra palabra o el código.<br><a href="https://wa.me/56949691686?text='+encodeURIComponent('Hola, busco: '+v)+'" target="_blank">Pedirlo por WhatsApp</a></div>';return}
+  pintar();
+}
+var WS=[];
+function pintar(){var res=ULT,ws=WS;
   var h='';
-  res.slice(0,MAX).forEach(function(i){var p=CAT[i],im=img(p[4]);
+  res.slice(0,LIM).forEach(function(i){var p=CAT[i],im=img(p[4]);
     h+='<a class="it" target="_top" href="https://elsenordelostarros.cl/'+p[3]+'">'+(im?'<img loading="lazy" src="'+esc(im)+'" alt="">':'<span class="sin">sin foto</span>')+
     '<span><b>'+resaltar(p[1],ws)+'</b><small>'+resaltar(p[0],ws)+(p[5]?' · '+esc(p[5]):'')+'</small>'+
     (p[2]>0?'<span class="pr">'+cl(p[2])+' <em>+ IVA</em></span>':'<span class="pr"><em>Consultar precio</em></span>')+'</span></a>'});
   lista.innerHTML=h;
+  if(masEl)masEl.style.display=res.length>LIM?'inline-block':'none';
 }
 q.addEventListener('input',function(){clearTimeout(tm);tm=setTimeout(buscar,120)});
 x.addEventListener('click',function(){q.value='';buscar();q.focus()});
