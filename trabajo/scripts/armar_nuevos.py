@@ -26,7 +26,7 @@ def slug(s):
     s = unicodedata.normalize('NFKD', s).encode('ascii', 'ignore').decode().lower()
     return re.sub(r'[^a-z0-9]+', '-', s).strip('-')[:90]
 
-def descripcion(nom, txt, cod):
+def descripcion(nom, txt, cod, marca=None):
     ls = [' '.join(l.split()) for l in txt.split('\n')][1:]
     ls = [l for l in ls if l]
     out, li = [f'<p>{html.escape(nom)}.</p>'], []
@@ -37,7 +37,7 @@ def descripcion(nom, txt, cod):
             if li: out.append('<ul>' + ''.join(f'<li>{x}</li>' for x in li) + '</ul>'); li = []
             out.append(f'<p>{html.escape(l)}</p>')
     if li: out.append('<ul>' + ''.join(f'<li>{x}</li>' for x in li) + '</ul>')
-    out.append(f'<p>Código {cod} · Marca {MARCA.upper()}.</p>')
+    out.append(f'<p>Código {cod} · Marca {marca or MARCA.upper()}.</p>')
     out.append('<p><b>Producto a pedido: despacho en 2 a 4 días hábiles.</b> Precio neto + IVA. Emitimos factura.</p>')
     return ''.join(out)
 
@@ -73,7 +73,16 @@ def categoria(t):
         if re.search(rx, t): return c
     return 'Herramientas manuales / Otras herramientas'
 
+DE = {}
+if MARCA == 'otras':
+    for l in open('marcas/de-log.txt'):
+        x = l.rstrip('\n').split('\t')
+        if len(x) > 4 and x[1] == 'OK' and int(x[4]) >= 400: DE[x[0]] = x
 def fotos(cod):
+    if MARCA == 'otras':
+        if cod not in DE: return []
+        b = cod.replace('/', '_')
+        return [BASE + f for f in sorted(glob.glob(f'marcas/de/{b}-*.jpg'))[:3]]
     if MARCA == 'yato':
         c = cod.upper().replace('YT', 'YT-').replace('YT--', 'YT-')
         fs = sorted(glob.glob(f'yato/raw/{c}-*.jpg'))
@@ -83,15 +92,15 @@ def fotos(cod):
 
 out, vistos, sinfoto = [], set(), []
 for cod, r in L.items():
-    if r['MARCA'].upper() != MARCA.upper() or norm(cod) in skus or norm(cod) in vistos: continue
+    if (MARCA != 'otras' and r['MARCA'].upper() != MARCA.upper()) or (MARCA == 'otras' and r['MARCA'] in ('YATO', 'INGCO')) or norm(cod) in skus or norm(cod) in vistos: continue
     vistos.add(norm(cod))
     im = fotos(cod)
     if not im: sinfoto.append(cod); continue
     nom = nombre(r['DESCRIPCION'])
     if MARCA == 'ingco' and 'ingco' not in nom.lower(): pass
     out.append({'nombre': nom, 'sku': cod, 'precio': round(float(r['PRECIO_NETO']) * 1.1), 'ilimitado': True, 'stock': 0,
-                'marca': MARCA.upper(), 'categoria': categoria(nom + ' ' + r['DESCRIPCION'][:200]),
-                'permalink': slug(nom + ' ' + MARCA + ' ' + cod), 'descripcion': descripcion(nom, r['DESCRIPCION'], cod), 'imagenes': im})
+                'marca': (r['MARCA'].strip() if MARCA == 'otras' else MARCA.upper()), 'categoria': categoria(nom + ' ' + r['DESCRIPCION'][:200]),
+                'permalink': slug(nom + ' ' + cod), 'descripcion': descripcion(nom, r['DESCRIPCION'], cod, r['MARCA'].strip()), 'imagenes': im})
 import os
 A = f'trabajo/datos/nuevos-{MARCA}-ajustes.json'
 if os.path.exists(A):
@@ -107,7 +116,7 @@ for x in out:
     n = n.replace('Dado Impacto hex largo ', 'Dado de impacto largo ').replace('Dado impacto hex largo ', 'Dado de impacto largo ')
     n = re.sub(r'(\d)mm\b', r'\1 mm', n)
     x['nombre'] = n
-    x['permalink'] = slug(n + ' ' + MARCA + ' ' + x['sku'])
+    x['permalink'] = slug(n + ' ' + x['sku'])
     x['descripcion'] = re.sub(r'^<p>.*?</p>', '<p>' + html.escape(n) + '.</p>', x['descripcion'], count=1)
 json.dump(out, open(f'trabajo/datos/nuevos-{MARCA}.json', 'w'), ensure_ascii=False, indent=1)
 print(len(out), 'con foto ·', len(sinfoto), 'sin foto')
