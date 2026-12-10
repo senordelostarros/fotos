@@ -1,0 +1,5 @@
+{"modo":"cual","pregunta":"Para revisar la presión de tus neumáticos, ¿cuál te sirve?","pista_multiple":true,
+ "fotos":["marcas/de/MEA-200X-0.jpg","ms5-pistola-infladora-de-neumaticos-con-manometro-2.jpg","6399240-limpia.jpg"],
+ "opciones":["Medidor cabeza doble","Pistola infladora con manómetro","Medidor dual Force"],"precios":[15389,21989,26686],"correcta":[0,1,2],"producto":0,
+ "explicacion":"Para medir sirven las tres, y el medidor de cabeza doble es el más económico. Si además necesitas inflar, la pistola con manómetro hace las dos cosas.",
+ "nombre":"Medidor de presión cabeza doble 10-200 psi","codigo":"MEA-200X","precio":15389}
