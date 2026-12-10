@@ -136,7 +136,7 @@ a{color:inherit}
 }
 
 /* portada: banner fijo arriba (con categorías) y carrusel de promociones abajo */
-.pg{grid-template-areas:"bus bus" "rot rot" "nav hero";row-gap:16px}
+.pg{grid-template-areas:"bus bus" "rot rot" "nav hero" "dad dad";row-gap:16px}
 .pg form.bus{grid-area:bus;margin:0;min-width:0}
 form.bus input{width:0}
 .pg nav.cat{grid-area:nav}
@@ -144,7 +144,7 @@ form.bus input{width:0}
 .pg .rot{grid-area:rot}
 .pg .rot .sl{min-height:400px}
 @media(max-width:760px){
-  .pg{grid-template-areas:"bus" "nav" "rot" "hero";grid-template-columns:minmax(0,1fr);row-gap:8px}
+  .pg{grid-template-areas:"bus" "nav" "rot" "dad" "hero";grid-template-columns:minmax(0,1fr);row-gap:8px}
   .hero .sl.cj .media{aspect-ratio:900/520!important}
   /* celular: categorías como fila de botones que se desliza */
   .pg nav.cat{display:flex;gap:8px;overflow-x:auto;-webkit-overflow-scrolling:touch;scrollbar-width:none;background:none;border:0;box-shadow:none;border-radius:0;padding:2px 0}
@@ -175,6 +175,19 @@ form.bus input{width:0}
   #sl-box .reg b{font-size:11px}
 }
 @media(prefers-reduced-motion:reduce){.sl{transition:none}}
+section.sue{background:#fff;border:1px solid #e3e7eb;border-radius:18px;padding:16px}
+section.sue h2{margin:0;font:800 20px Poppins,system-ui,sans-serif;color:#1D2126}
+section.sue h2 span{color:#6FC8DA}
+section.sue p.sub{margin:4px 0 12px;color:#5b646d;font:400 14px Poppins,system-ui,sans-serif}
+.sue .gr{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:10px}
+.sue a{display:flex;flex-direction:column;align-items:center;text-align:center;text-decoration:none;color:#1D2126;border:1px solid #e3e7eb;border-radius:14px;padding:10px 6px;background:#fff;transition:transform .15s}
+.sue a:hover{transform:translateY(-2px);border-color:#FFC72C}
+.sue img{width:100%;max-width:120px;aspect-ratio:1;object-fit:contain}
+.sue b{font:700 14px Poppins,system-ui,sans-serif;margin-top:6px;line-height:1.2}
+.sue small{font:400 12px Poppins,system-ui,sans-serif;color:#5b646d}
+.sue em{white-space:nowrap;font-style:normal;font:800 13px Poppins,system-ui,sans-serif;background:#FFC72C;border-radius:8px;padding:2px 8px;margin-top:6px}
+.pg section.sue{grid-area:dad;min-width:0}
+@media (max-width:820px){.sue .gr{grid-template-columns:repeat(3,minmax(0,1fr))}section.sue h2{font-size:18px}.sue em{font-size:11px;padding:2px 6px}.sue b{font-size:13px}}
 form.bus{display:flex;align-items:center;gap:8px;background:#fff;border:3px solid #FFC72C;border-radius:14px;padding:0 6px 0 12px;margin:0 0 12px}
 form.bus svg{width:22px;height:22px;flex:none;fill:none;stroke:#1D2126;stroke-width:2.5;stroke-linecap:round}
 form.bus input{flex:1;min-width:0;border:0;outline:0;background:transparent;font:600 16px Poppins,system-ui,sans-serif;color:#1D2126;padding:12px 4px}
@@ -227,6 +240,12 @@ nav.cat a.cot svg{stroke:#1D2126}
     </div>
 
   </div>
+
+  <section class="sue" aria-label="Dados y llaves sueltos">
+    <h2>Dados y llaves <span>sueltos</span>, en todas las medidas</h2>
+    <p class="sub">¿Te falta uno del juego? Compra solo el que necesitas. Precios + IVA.</p>
+    <div class="gr"><a target="_top" href="https://senordelostarros.github.io/fotos/buscar.html?q=dado%20hexagonal"><img loading="lazy" src="https://images.jumpseller.com/store/el-senor-de-los-tarros/27696106/fotos/yato/raw/YT-1223-0.jpg" alt="Dados hexagonales"><b>Dados hexagonales</b><small>183 medidas</small><em>desde $825</em></a><a target="_top" href="https://senordelostarros.github.io/fotos/buscar.html?q=dado%20poligonal"><img loading="lazy" src="https://images.jumpseller.com/store/el-senor-de-los-tarros/27696105/fotos/yato/raw/YT-12942-0.jpg" alt="Dados poligonales"><b>Dados poligonales</b><small>47 medidas</small><em>desde $2.629</em></a><a target="_top" href="https://senordelostarros.github.io/fotos/buscar.html?q=dado%20torx"><img loading="lazy" src="https://images.jumpseller.com/store/el-senor-de-los-tarros/27696103/fotos/yato/raw/YT-04323-0.jpg" alt="Dados Torx"><b>Dados Torx</b><small>31 medidas</small><em>desde $2.299</em></a><a target="_top" href="https://senordelostarros.github.io/fotos/buscar.html?q=dado%20allen"><img loading="lazy" src="https://images.jumpseller.com/store/el-senor-de-los-tarros/27696487/fotos/ms-dado-allen-de-12-corto-516.jpg" alt="Dados Allen"><b>Dados Allen</b><small>43 medidas</small><em>desde $2.739</em></a><a target="_top" href="https://senordelostarros.github.io/fotos/buscar.html?q=dado%20impacto"><img loading="lazy" src="https://images.jumpseller.com/store/el-senor-de-los-tarros/27696253/fotos/yato/raw/YT-1037-0.jpg" alt="Dados de impacto"><b>Dados de impacto</b><small>60 medidas</small><em>desde $5.489</em></a><a target="_top" href="https://senordelostarros.github.io/fotos/buscar.html?q=llave%20punta%20corona"><img loading="lazy" src="https://images.jumpseller.com/store/el-senor-de-los-tarros/27696095/fotos/yato/raw/YT-0192-0.jpg" alt="Llaves punta corona"><b>Llaves punta corona</b><small>164 medidas</small><em>desde $1.210</em></a></div>
+  </section>
 
   <div class="sl-box rot" id="sl-box">
 
