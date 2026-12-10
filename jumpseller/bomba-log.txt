@@ -1,3 +1,9 @@
+2026-12-10 10:26 UTC · hoy 2026-12-10 · REAL
+vuelve a precio normal: Llave de filtro tipo faja metálica, 95 a 111 mm (id 37114305) precio 6591.0 -> 8239
+   OK ahora precio 8239.0 stock 0
+BOMBA -20%: Flexible para engrasadora 500 mm (id 37114301) precio 4389.0 -> 3511
+   OK ahora precio 3511.0 stock 0
+
 2026-12-10 00:46 UTC · hoy 2026-12-09 · REAL
 vuelve a precio normal: Acople rápido 1/4" para manguera (id 37114312) precio 4059.0 -> 4059
    OK ahora precio 4059.0 stock 0
