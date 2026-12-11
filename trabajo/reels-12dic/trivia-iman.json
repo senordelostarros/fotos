@@ -1,0 +1,5 @@
+{"modo":"cual","pregunta":"Se te cayó una tuerca al fondo del motor, ¿cuál te sirve?","pista_multiple":true,
+ "fotos":["smart/smart-1089.jpg","trabajo/reels-12dic/fotos/YT-0661-0.jpg","trabajo/reels-12dic/fotos/YT-0662-0.jpg"],
+ "opciones":["Imán telescópico Smart Tools","Imán telescópico YATO 2 kg","Set espejo e imanes YATO"],"precios":[5040,10989,24189],"correcta":[0,1,2],"producto":0,
+ "explicacion":"Para rescatar una tuerca sirven los tres, y el Smart Tools es el más económico. El YATO levanta hasta 2 kg, y el set suma un espejo para ver lo que está escondido.",
+ "nombre":"Imán telescópico Smart Tools","codigo":"6104520","precio":5040}
