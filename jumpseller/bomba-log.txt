@@ -1,3 +1,9 @@
+2026-12-12 03:11 UTC · hoy 2026-12-12 · REAL
+vuelve a precio normal: Display de abrazaderas con perno, 26 piezas (id 37114185) precio 7031.0 -> 8789
+   OK ahora precio 8789.0 stock 0
+BOMBA -20%: Aceitera manual con aplicador flexible 300 cc (id 37114306) precio 8679.0 -> 6943
+   OK ahora precio 6943.0 stock 0
+
 2026-12-11 03:15 UTC · hoy 2026-12-11 · REAL
 vuelve a precio normal: Flexible para engrasadora 500 mm (id 37114301) precio 3511.0 -> 4389
    OK ahora precio 4389.0 stock 0
