@@ -1,0 +1,5 @@
+{"modo":"cual","pregunta":"Tienes que soltar la abrazadera de una manguera, ¿cuál te sirve?","pista_multiple":true,
+ "fotos":["ms5-alicate-saca-abrazaderas-de-manguera-230-mm-2.jpg","trabajo/reels-13dic/fotos/DND2001.jpg","ms-alicate-para-abrazaderas-de-escape.jpg"],
+ "opciones":["Alicate saca abrazaderas 45° YATO","Alicate con piola","Alicate abrazaderas de escape"],"precios":[14839,27390,20790],"correcta":[0,1],"producto":0,
+ "explicacion":"Sirven los dos primeros, y el YATO de 45° es el más económico. El de piola llega a lugares de difícil acceso. El de escape es para otro tipo de abrazadera.",
+ "nombre":"Alicate saca abrazaderas YATO","codigo":"YT0651","precio":14839}
