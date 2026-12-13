@@ -11,7 +11,8 @@ for it in json.load(open('jumpseller/precio.json')):
     if 'precio' in it: body['product']['price'] = it['precio']
     if 'descripcion' in it: body['product']['description'] = it['descripcion']
     if 'stock' in it: body['product']['stock'] = it['stock']
-    r = urllib.request.Request(f"https://api.jumpseller.com/v1/products/{it['id']}.json", method='PUT', data=json.dumps(body).encode(),
+    if not body['product']: body = None
+    r = urllib.request.Request(f"https://api.jumpseller.com/v1/products/{it['id']}.json", method='PUT' if body else 'GET', data=json.dumps(body).encode() if body else None,
                                headers={'Authorization': AUTH, 'Content-Type': 'application/json', 'User-Agent': 'sdt-bot'})
     try:
         p = json.loads(urllib.request.urlopen(r, timeout=60).read()); p = p.get('product', p)
