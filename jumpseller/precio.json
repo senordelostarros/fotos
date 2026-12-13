@@ -1,7 +1,10 @@
 [
  {
   "id": 37114284,
-  "descripcion": "<p><b>Bomba de vacío y presión con purgador de frenos YATO, 22 piezas</b>: purga el circuito de frenos y diagnostica sistemas del auto que funcionan con presión o con vacío.</p><ul><li><b>Doble función:</b> un selector cambia la bomba entre vacío y presión.</li><li><b>Rango de trabajo:</b> de -1 a 3 bar, con manómetro.</li><li><b>Purga de frenos:</b> saca el aire del circuito y ayuda a dejar el líquido de frenos en su nivel.</li><li><b>Diagnóstico:</b> sistemas de control del motor y otros componentes que trabajan con vacío o presión.</li><li><b>Cuerpo de aluminio</b> y accesorios para casi cualquier motor, en maletín.</li></ul><p>Código YT0674 · Marca YATO</p><p>Despacho en 24 horas. Consultas por WhatsApp +56 9 4969 1686.</p>",
-  "nota": "YT0674 descripción completa (datos oficiales toya24)"
+  "imagenes": [
+   "https://senordelostarros.github.io/fotos/yato/oficial/YT-0674-2.jpg",
+   "https://senordelostarros.github.io/fotos/yato/oficial/YT-0674-1.jpg"
+  ],
+  "nota": "YT0674 fotos oficiales YATO (la anterior mezclaba otro producto)"
  }
 ]
