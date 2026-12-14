@@ -1,3 +1,9 @@
+2026-12-14 01:44 UTC · hoy 2026-12-13 · REAL
+vuelve a precio normal: Aceitera manual con aplicador flexible 300 cc (id 37114306) precio 8679.0 -> 8679
+   OK ahora precio 8679.0 stock 0
+BOMBA -20%: Destornillador flexible con dados y puntas (id 37114098) precio 14071.0 -> 14071
+   OK ahora precio 14071.0 stock 10
+
 2026-12-13 10:26 UTC · hoy 2026-12-13 · REAL
 vuelve a precio normal: Aceitera manual con aplicador flexible 300 cc (id 37114306) precio 6943.0 -> 8679
    OK ahora precio 8679.0 stock 0
