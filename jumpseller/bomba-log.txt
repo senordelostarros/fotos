@@ -1,3 +1,10 @@
+2026-12-14 12:11 UTC · hoy 2026-12-14 · REAL
+categoría Promociones id 2758198
+vuelve a precio normal: Destornillador flexible con dados y puntas (id 37114098) precio 17589.0 -> 17589
+   OK ahora precio 17589.0 stock 10
+BOMBA -20%: Juego extractor de pernos cola de chancho (id 37114242) precio 5271.0 -> 5271 · entra a Promociones
+   OK ahora precio 5271.0 stock 0
+
 2026-12-14 10:26 UTC · hoy 2026-12-14 · REAL
 vuelve a precio normal: Destornillador flexible con dados y puntas (id 37114098) precio 14071.0 -> 17589
    OK ahora precio 17589.0 stock 10
