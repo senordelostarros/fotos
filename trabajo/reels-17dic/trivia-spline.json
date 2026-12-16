@@ -1,0 +1,5 @@
+{"modo":"cual","pregunta":"Tienes un perno con cabeza de 12 estrías, ¿cuál te sirve?",
+ "fotos":["ms5-juego-de-dados-allen-14-y-38-9-piezas.jpg","ms5-juego-de-dados-imbus-spline-14-y-38.jpg"],
+ "opciones":["Dados Allen","Dados spline (Imbus)"],"precios":[10989,10989],"correcta":1,"producto":1,
+ "explicacion":"El dado spline calza en las 12 estrías: medidas M5 a M12. El Allen es hexagonal, no calza bien y puede dañar la cabeza. Mismo precio: elige el correcto.",
+ "nombre":"Dados spline YATO","codigo":"YT04360","precio":10989}
