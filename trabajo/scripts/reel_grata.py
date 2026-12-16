@@ -83,7 +83,7 @@ def frame(t):
         pastilla(c, '+56 9 4969 1686', f(FB, 66), 930, AMAR, CARBON, back((u - .8) / .5))
         pastilla(c, 'elsenordelostarros.cl', f(FB, 58), 1090, TURQ, CARBON, back((u - 1.1) / .5))
         texto(c, 'Emitimos factura', f(FM, 42), 1290, BLANCO, ease((u - 1.5) / .4))
-        texto(c, 'Despacho gratis dentro de Vespucio', f(FR, 40), 1360, GR, ease((u - 1.7) / .4))
+        texto(c, 'Despacho gratis sobre $30.000 + IVA', f(FR, 40), 1360, GR, ease((u - 1.7) / .4))
         texto(c, 'sobre $50.000 + IVA', f(FR, 40), 1412, GR, ease((u - 1.7) / .4))
     return c
 n = int(ESC[-1] * FPS)

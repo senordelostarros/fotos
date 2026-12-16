@@ -25,6 +25,6 @@ d.rounded_rectangle([W // 2 - tw / 2 - 45, py, W // 2 + tw / 2 + 45, py + 140], 
 d.text((W // 2, py + 70), t, font=fp, fill=CARBON, anchor='mm')
 d.rectangle([0, H - 240, W, H], fill=CARBON)
 d.text((W // 2, H - 170), 'Pídelo por WhatsApp +56 9 4969 1686', font=f(FB, 46), fill=AMAR, anchor='mm')
-d.text((W // 2, H - 105), 'Despacho gratis dentro de Vespucio sobre $50.000 + IVA', font=f(FM, 32), fill=BLANCO, anchor='mm')
+d.text((W // 2, H - 105), 'Despacho gratis en Santiago sobre $30.000 + IVA', font=f(FM, 32), fill=BLANCO, anchor='mm')
 d.text((W // 2, H - 55), 'elsenordelostarros.cl', font=f(FR, 30), fill=TURQ, anchor='mm')
 c.save(out, quality=92); print(out)
