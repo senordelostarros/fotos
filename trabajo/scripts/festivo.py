@@ -15,7 +15,8 @@ from PIL import Image
 
 ROJO = (224, 71, 58); VERDE = (46, 160, 90); AMAR = (255, 199, 44); TURQ = (111, 200, 218)
 BLANCO = (255, 255, 255)
-T, FPS = 6.0, 30  # el loop dura 6 s y se repite
+T, FPS = 6.0, 30
+BANDA = 70  # alto (px) de la franja con nieve/confeti, solo arriba junto a la guirnalda
 
 
 def modo_auto():
@@ -25,9 +26,9 @@ def modo_auto():
 
 def particulas(modo, W, H, seed=7):
     rnd = random.Random(seed); out = []
-    n = 55 if modo == 'navidad' else 60
+    n = 26 if modo == 'navidad' else 30
     for _ in range(n):
-        out.append(dict(x=rnd.uniform(0, W), y=rnd.uniform(0, H), k=rnd.choice([1, 1, 2]),
+        out.append(dict(x=rnd.uniform(0, W), y=rnd.uniform(0, BANDA), k=rnd.choice([1, 1, 2]),
                         r=rnd.uniform(3, 7.5), a=rnd.uniform(0.45, 0.85), sw=rnd.uniform(10, 30),
                         ph=rnd.uniform(0, 1), col=rnd.choice([AMAR, TURQ, BLANCO, ROJO]),
                         rot=rnd.uniform(0, 6.28), m=rnd.choice([1, 2])))
@@ -39,14 +40,16 @@ def dibujar(modo, W, H, t, parts):
     u = t / T
     # partículas
     for p in parts:
-        y = (p['y'] + p['k'] * (H + 40) * u) % (H + 40) - 20
+        # solo en la franja de arriba: nunca tapa producto, precio ni textos
+        y = (p['y'] + p['k'] * BANDA * u) % BANDA
+        a_borde = min(1, (BANDA - y) / 60)  # se desvanece al llegar al borde de la franja
         x = p['x'] + p['sw'] * math.sin(2 * math.pi * (u * p['m'] + p['ph']))
         if modo == 'navidad':
-            c.set_source_rgba(1, 1, 1, p['a']); c.arc(x, y, p['r'], 0, 2 * math.pi); c.fill()
+            c.set_source_rgba(1, 1, 1, p['a'] * a_borde); c.arc(x, y, p['r'], 0, 2 * math.pi); c.fill()
         else:
             r, g, b = (v / 255 for v in p['col'])
             c.save(); c.translate(x, y); c.rotate(p['rot'] + 2 * math.pi * u * p['m'])
-            c.set_source_rgba(r, g, b, min(1, p['a'] + 0.15)); c.rectangle(-p['r'], -p['r'] * 0.45, p['r'] * 2, p['r'] * 0.9); c.fill(); c.restore()
+            c.set_source_rgba(r, g, b, min(1, p['a'] + 0.15) * a_borde); c.rectangle(-p['r'], -p['r'] * 0.45, p['r'] * 2, p['r'] * 0.9); c.fill(); c.restore()
     # guirnalda: cable con 3 caídas y ampolletas
     tramos = 3; ancho = W / tramos
     def ycable(x):

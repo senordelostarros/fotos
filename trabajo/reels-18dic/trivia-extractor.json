@@ -1,0 +1,5 @@
+{"modo":"cual","pregunta":"Para sacar un rodamiento, ¿cuál te sirve?",
+ "fotos":["yato/raw/YT-2515-0.jpg","yato/raw/YT-2511-0.jpg"],
+ "opciones":["Extractor 2 brazos 3\"","Extractor 3 brazos 3\""],"precios":[14289,21989],"correcta":[0,1],"producto":0,"pista_multiple":true,
+ "explicacion":"Los dos sirven: ambos son de 3\" (75 mm). El de 2 brazos cuesta menos; el de 3 brazos agarra por tres puntos y sirve para diámetros de 50 a 150 mm.",
+ "nombre":"Extractor 2 brazos YATO","codigo":"YT2515","precio":14289}
