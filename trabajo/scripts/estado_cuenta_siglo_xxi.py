@@ -9,16 +9,16 @@ D=[(4942,"2026-06-17","2026-07-17",153129),(5132,"2026-09-11","2026-10-11",15351
 tot=sum(x[3] for x in D); assert tot==1638634
 def cl(v): return '$'+f'{round(v):,}'.replace(',','.')
 f=lambda s:"-".join(reversed(s.split("-")))
-out='trabajo/clientes/Estado_de_cuenta_Siglo_XXL_17dic2026.pdf'
+out='trabajo/clientes/Estado_de_cuenta_Siglo_XXI_17dic2026.pdf'
 import os; os.makedirs('trabajo/clientes',exist_ok=True)
-c=canvas.Canvas(out,pagesize=A4); c.setTitle('Estado de cuenta - Comercial Automotriz Siglo XXL')
+c=canvas.Canvas(out,pagesize=A4); c.setTitle('Estado de cuenta - Comercial Automotriz Siglo XXI')
 c.setFillColor(C); c.rect(0,H-120,W,120,fill=1,stroke=0)
 logo=ImageReader('trabajo/marca/logo-encabezado-ancho-v2.jpg'); iw,ih=logo.getSize(); lh=38; c.drawImage(logo,36,H-82,width=lh*iw/ih,height=lh)
 c.setFillColor(Y); c.setFont('Helvetica-Bold',17); c.drawRightString(W-36,H-56,'ESTADO DE CUENTA')
 c.setFillColor(white); c.setFont('Helvetica',10); c.drawRightString(W-36,H-76,'Facturas vencidas'); c.drawRightString(W-36,H-90,'Fecha: 17 de diciembre de 2026')
 c.setFillColor(T); c.rect(0,H-126,W,6,fill=1,stroke=0)
 y=H-160; c.setFillColor(C); c.setFont('Helvetica-Bold',11); c.drawString(36,y,'Señores:')
-c.setFont('Helvetica-Bold',10); c.drawString(36,y-16,'Comercial Automotriz Siglo XXL Limitada'); c.setFont('Helvetica',9.5); c.setFillColor(G); c.drawString(36,y-30,'RUT 78.770.630-4')
+c.setFont('Helvetica-Bold',10); c.drawString(36,y-16,'Comercial Automotriz Siglo XXI Limitada'); c.setFont('Helvetica',9.5); c.setFillColor(G); c.drawString(36,y-30,'RUT 78.770.630-4')
 y-=60; c.setFillColor(C); c.setFont('Helvetica',10)
 for l in ['Junto con saludar, les enviamos el detalle de las facturas que a la fecha se encuentran vencidas.',
           'Les agradeceremos regularizar el pago a la brevedad o indicarnos una fecha de pago.']:
