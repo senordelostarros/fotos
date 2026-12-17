@@ -1,3 +1,10 @@
+2026-12-17 10:27 UTC · hoy 2026-12-17 · REAL
+categoría Promociones id 2758198
+vuelve a precio normal: Juego de 8 adaptadores para dados (id 37114090) precio 6151.0 -> 7689 · sale de Promociones
+   OK ahora precio 7689.0 stock 10
+BOMBA -20%: Juego de dados torx hembra (estrella) (id 37114091) precio 10989.0 -> 8791 · entra a Promociones
+   OK ahora precio 8791.0 stock 10
+
 2026-12-16 19:52 UTC · hoy 2026-12-16 · REAL
 categoría Promociones id 2758198
 vuelve a precio normal: Juego de 4 mini ganchos (id 37114194) precio 5489.0 -> 5489
