@@ -1,0 +1,28 @@
+<!DOCTYPE html><html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Código: Confían en nosotros</title>
+<style>body{font-family:-apple-system,Helvetica,Arial,sans-serif;background:#1D2126;color:#fff;margin:0;padding:24px}h1{font-size:22px;color:#FFC72C;margin:0 0 6px}p{color:#c9d0d7;margin:0 0 16px}
+button{font-size:22px;font-weight:700;background:#FFC72C;color:#1D2126;border:0;border-radius:12px;padding:16px 34px;cursor:pointer}#ok{margin-left:14px;color:#6FC8DA;font-weight:700;font-size:18px}
+textarea{width:100%;height:340px;margin-top:18px;font-family:Menlo,monospace;font-size:12px;border-radius:10px;padding:10px;box-sizing:border-box}</style></head><body>
+<h1>Código limpio: “Confían en nosotros”</h1><p>1) Aprieta COPIAR. 2) Vuelve a la pestaña de Jumpseller. 3) Clic dentro del código, Cmd + A y luego Cmd + V.</p>
+<button id="b">COPIAR</button><span id="ok"></span>
+<textarea id="t" readonly>&lt;style&gt;
+.sdt-c~.sdt-c{display:none!important}
+.sdt-c{max-width:1280px;margin:32px auto;padding:0 16px;font-family:Poppins,sans-serif;text-align:center}
+.sdt-c h3{margin:0;font-size:26px;font-weight:700;color:#1D2126}
+.sdt-c h3 span{border-bottom:4px solid #FFC72C}
+.sdt-c p{margin:10px 0 22px;color:#5b646d;font-size:15px}
+.sdt-cg{display:grid;grid-template-columns:repeat(6,1fr);gap:12px}
+.sdt-cg div{display:flex;align-items:center;justify-content:center;min-height:72px;padding:10px;background:#fff;border:1px solid #e3e6e8;border-top:4px solid #6FC8DA;border-radius:8px;font-weight:600;font-size:14px;color:#1D2126;line-height:1.3}
+@media(max-width:900px){.sdt-cg{grid-template-columns:repeat(3,1fr)}}
+@media(max-width:520px){.sdt-cg{grid-template-columns:repeat(2,1fr)}.sdt-c h3{font-size:21px}}
+&lt;/style&gt;
+&lt;section class=&quot;sdt-c&quot;&gt;
+&lt;h3&gt;Confían en &lt;span&gt;nosotros&lt;/span&gt;&lt;/h3&gt;
+&lt;p&gt;Talleres y empresas que se abastecen con El Señor de los Tarros&lt;/p&gt;
+&lt;div class=&quot;sdt-cg&quot;&gt;
+&lt;div&gt;Kaufmann&lt;/div&gt;&lt;div&gt;Astara&lt;/div&gt;&lt;div&gt;Automóviles Achondo&lt;/div&gt;&lt;div&gt;Cruz y Cía&lt;/div&gt;&lt;div&gt;Hormitec&lt;/div&gt;&lt;div&gt;Comercial Automotriz JPN&lt;/div&gt;
+&lt;div&gt;Klassik Car&lt;/div&gt;&lt;div&gt;Siglo XXI&lt;/div&gt;&lt;div&gt;Battaglia&lt;/div&gt;&lt;div&gt;LINK&lt;/div&gt;&lt;div&gt;Servicio Gracia&lt;/div&gt;&lt;div&gt;Mecpro&lt;/div&gt;
+&lt;/div&gt;
+&lt;/section&gt;
+</textarea>
+<script>document.getElementById('b').onclick=function(){var t=document.getElementById('t');t.focus();t.select();t.setSelectionRange(0,999999);var ok=false;try{ok=document.execCommand('copy')}catch(e){}
+if(navigator.clipboard){navigator.clipboard.writeText(t.value).then(function(){document.getElementById('ok').textContent='¡Copiado!'},function(){document.getElementById('ok').textContent=ok?'¡Copiado!':'Selecciona el texto y aprieta Cmd + C'})}else{document.getElementById('ok').textContent=ok?'¡Copiado!':'Selecciona el texto y aprieta Cmd + C'}};</script></body></html>
