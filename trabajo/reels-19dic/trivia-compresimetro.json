@@ -1,0 +1,4 @@
+{"modo":"usos","pregunta":"¿Para qué sirve este instrumento YATO?","foto":"yato/raw/YT-7301-0.jpg",
+ "opciones":["Para medir la presión de los neumáticos","Para medir la compresión del motor a gasolina","Para medir el nivel de aceite"],"correcta":1,
+ "explicacion":"Es un compresímetro para motor a gasolina: mide hasta 21 bar y trae manguera flexible.",
+ "nombre":"Compresímetro YATO","codigo":"YT7301","precio":24189}

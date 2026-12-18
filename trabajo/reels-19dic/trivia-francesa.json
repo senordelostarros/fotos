@@ -1,0 +1,5 @@
+{"modo":"cual","pregunta":"Tuerca de 17 mm: ¿qué llave francesa te sirve?",
+ "fotos":["yato/raw/YT-2071-0.jpg","yato/raw/YT-2072-0.jpg"],
+ "opciones":["Llave francesa 6\"","Llave francesa 8\""],"precios":[10989,13739],"correcta":[0,1],"producto":0,"pista_multiple":true,
+ "explicacion":"Las dos: la de 6\" abre hasta 19 mm y la de 8\" hasta 25 mm. Para 17 mm sirve la de 6\", que cuesta menos.",
+ "nombre":"Llave francesa 6\" YATO","codigo":"YT2071","precio":10989}
