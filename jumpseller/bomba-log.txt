@@ -1,3 +1,10 @@
+2026-12-18 10:26 UTC · hoy 2026-12-18 · REAL
+categoría Promociones id 2758198
+vuelve a precio normal: Juego de dados torx hembra (estrella) (id 37114091) precio 8791.0 -> 10989 · sale de Promociones
+   OK ahora precio 10989.0 stock 10
+BOMBA -20%: Alicate saca abrazaderas de manguera 230 mm (id 37114192) precio 14839.0 -> 11871 · entra a Promociones
+   OK ahora precio 11871.0 stock 0
+
 2026-12-17 16:26 UTC · hoy 2026-12-17 · REAL
 categoría Promociones id 2758198
 vuelve a precio normal: Juego de 8 adaptadores para dados (id 37114090) precio 7689.0 -> 7689
