@@ -1,3 +1,10 @@
+2026-12-19 10:27 UTC · hoy 2026-12-19 · REAL
+categoría Promociones id 2758198
+vuelve a precio normal: Alicate saca abrazaderas de manguera 230 mm (id 37114192) precio 11871.0 -> 14839 · sale de Promociones
+   OK ahora precio 14839.0 stock 0
+BOMBA -20%: GRATA COPA 100MM PARA GALLETERO M14 (id 27696572) precio 9669.0 -> 7735 · entra a Promociones
+   OK ahora precio 7735.0 stock 5
+
 2026-12-18 16:10 UTC · hoy 2026-12-18 · REAL
 categoría Promociones id 2758198
 vuelve a precio normal: Juego de dados torx hembra (estrella) (id 37114091) precio 10989.0 -> 10989
