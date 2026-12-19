@@ -1,0 +1,5 @@
+{"modo":"cual","pregunta":"Bujía de 16 mm: ¿qué dado te sirve?",
+ "fotos":["yato/raw/YT-3851-0.jpg","yato/raw/YT-38511-0.jpg"],
+ "opciones":["Dado bujía hexagonal","Dado bujía poligonal"],"precios":[4059,8019],"correcta":[0,1],"producto":0,"pista_multiple":true,
+ "explicacion":"Los dos: son de 3/8\" y 16 mm para bujía. El hexagonal cuesta la mitad; el poligonal calza en más posiciones.",
+ "nombre":"Dado bujía 16 mm YATO","codigo":"YT3851","precio":4059}

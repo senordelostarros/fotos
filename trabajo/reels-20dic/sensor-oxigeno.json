@@ -1,0 +1,9 @@
+{"foto":"yato/raw/YT-1753-0.jpg",
+ "problema":"¿Sensor de oxígeno apretado y el cable no deja meter un dado?",
+ "consecuencia":"Con la llave equivocada se redondea y terminas cambiándolo.",
+ "error":"Sacarlo con llave punta o dado común",
+ "por_que":"El dado común no entra por el cable y la llave punta lo redondea.",
+ "solucion":"Usa un dado para sensor de oxígeno: tiene ranura para el cable",
+ "nombre":"Dado sensor oxígeno YATO",
+ "beneficios":["Medida 22 mm (7/8\")","Ranura para el cable","Para sensores de oxígeno"],
+ "precio":10989, "dibujo":"ninguno"}
