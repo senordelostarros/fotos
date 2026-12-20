@@ -1,0 +1,5 @@
+{"modo":"cual","pregunta":"Filtro de 100 mm: ¿qué dado de cadena te sirve?",
+ "fotos":["yato/raw/YT-08253-0.jpg","yato/raw/YT-08254-0.jpg"],
+ "opciones":["Dado cadena 60-115 mm","Dado cadena 73-169 mm"],"precios":[20889,23089],"correcta":[0,1],"producto":0,"pista_multiple":true,
+ "explicacion":"Los dos: el de 60-115 mm y el de 73-169,5 mm abarcan 100 mm. El de 60-115 mm cuesta menos; el otro sirve también para filtros más grandes.",
+ "nombre":"Dado cadena 60-115 YATO","codigo":"YT08253","precio":20889}
