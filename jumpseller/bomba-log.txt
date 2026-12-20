@@ -1,3 +1,10 @@
+2026-12-20 10:26 UTC · hoy 2026-12-20 · REAL
+categoría Promociones id 2758198
+vuelve a precio normal: GRATA COPA 100MM PARA GALLETERO M14 (id 27696572) precio 7735.0 -> 9669 · sale de Promociones
+   OK ahora precio 9669.0 stock 5
+BOMBA -20%: Dado para sensores de oxígeno 7/8" 22mm (id 27697378) precio 10989.0 -> 8791 · entra a Promociones
+   OK ahora precio 8791.0 stock 5
+
 2026-12-19 15:26 UTC · hoy 2026-12-19 · REAL
 categoría Promociones id 2758198
 vuelve a precio normal: Alicate saca abrazaderas de manguera 230 mm (id 37114192) precio 14839.0 -> 14839
