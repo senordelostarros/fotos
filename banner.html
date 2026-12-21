@@ -331,7 +331,17 @@ nav.cat a.cot svg{stroke:#1D2126}
       ['Para tu taller','Paño mecánico Tork Heavy Duty, 280 paños','pano-mecanico-tork-heavy-duty-combi-roll-in-box-280-panos',33900,'ms-pano-mecanico-tork-heavy-duty-combi-roll-in-box-280-panos.jpg']
     ]
   ];
-  var PRODUCTOS=TANDAS[Math.floor(Math.floor(Date.now()/864e5)/2)%TANDAS.length];
+  // NAVIDAD 2026: hasta el 25 dic la portada muestra los regalos (después vuelve sola a las TANDAS)
+  var REGALOS=[
+      ['Corta con las malas vibras','Cuchillo hoja negra drop point YATO','cuchillo-con-hoja-negra-drop-point-95-mm-de-largo',20779,'trabajo/fotos-regalos/ms-cuchillo-con-hoja-negra-drop-point-95-mm-de-largo.jpg'],
+      ['Corta con las malas vibras','Cuchillo negro plegable 190 mm YATO','cuchillo-negro-plegable-190-mm',16049,'trabajo/fotos-regalos/YT-76051-0.jpg'],
+      ['Corta con las malas vibras','Hacha de mano YATO, mango de nogal','hacha-de-mano-mango-ergonomico-de-madera-de-nogal',17589,'trabajo/fotos-regalos/YT-8001-0.jpg'],
+      ['Corta con las malas vibras','Cortapluma multifunción INGCO, 15 usos','cortapluma-multifuncion-15-aplicaciones',11539,'trabajo/fotos-regalos/HMFK8158-0.jpg'],
+      ['Corta con las malas vibras','Navaja de electricista BAHCO, mango de madera','navaja-para-electricista-plegable-mango-de-madera',10989,'trabajo/fotos-regalos/ms-navaja-para-electricista-plegable-mango-de-madera.jpg'],
+      ['Corta con las malas vibras','Cuchillo con mosquetón YATO','cuchillo-con-mosqueton',6919,'trabajo/fotos-regalos/YT-76050-0.jpg'],
+      ['Corta con las malas vibras','Cuchillo multiusos IRIMO 220 mm','cuchillo-multiusos-con-hoja-de-acero-inoxidable-220-mm',6589,'trabajo/fotos-regalos/ms-cuchillo-multiusos-con-hoja-de-acero-inoxidable-220-mm.jpg']
+  ];
+  var PRODUCTOS=(Date.now()<Date.UTC(2026,11,26,3))?REGALOS:TANDAS[Math.floor(Math.floor(Date.now()/864e5)/2)%TANDAS.length];
   function cl(v){return '$'+Math.round(v).toLocaleString('es-CL').replace(/,/g,'.')}
   var ref=document.getElementById('prod-aqui'),h='';
   PRODUCTOS.forEach(function(x){
