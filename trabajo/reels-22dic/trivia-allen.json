@@ -1,0 +1,5 @@
+{"modo":"cual","pregunta":"Tornillo allen en ángulo, la llave no entra derecha: ¿cuál te sirve?",
+ "fotos":["yato/raw/YT-0500-rec.jpg","yato/raw/YT-0505-rec.jpg"],
+ "opciones":["Allen largas 9 pzs","Allen largas con bola 9 pzs"],"precios":[10989,13739],"correcta":[1],"producto":1,
+ "explicacion":"El juego con bola: la punta redondeada permite girar el tornillo aunque la llave entre inclinada. Las dos traen 9 medidas de 1,5 a 10 mm.",
+ "nombre":"Allen largas con bola YATO","codigo":"YT0505","precio":13739}
