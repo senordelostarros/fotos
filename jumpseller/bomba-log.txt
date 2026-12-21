@@ -1,3 +1,10 @@
+2026-12-21 10:26 UTC · hoy 2026-12-21 · REAL
+categoría Promociones id 2758198
+vuelve a precio normal: Dado para sensores de oxígeno 7/8" 22mm (id 27697378) precio 8791.0 -> 10989 · sale de Promociones
+   OK ahora precio 10989.0 stock 5
+BOMBA -20%: Llave Corona Corona Media Luna (Tipo C) 10×12 mm (id 27696546) precio 7689.0 -> 6151 · entra a Promociones
+   OK ahora precio 6151.0 stock 5
+
 2026-12-20 15:37 UTC · hoy 2026-12-20 · REAL
 categoría Promociones id 2758198
 vuelve a precio normal: GRATA COPA 100MM PARA GALLETERO M14 (id 27696572) precio 9669.0 -> 9669
