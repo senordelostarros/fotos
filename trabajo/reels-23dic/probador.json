@@ -1,0 +1,9 @@
+{"foto":"yato/raw/YT-2866-0.jpg",
+ "problema":"¿Ampolleta que no prende y no sabes si le llega corriente?",
+ "consecuencia":"Cambias piezas a ciegas y la falla sigue.",
+ "error":"Cambiar ampolletas y fusibles al tanteo",
+ "por_que":"Gastas plata en repuestos que no estaban malos.",
+ "solucion":"Usa un probador de circuitos: te dice al tiro si llega corriente",
+ "nombre":"Probador de circuitos YATO",
+ "beneficios":["Para 6 y 12 V","Cable de 90 cm","Punta y caimán"],
+ "precio":7689,"dibujo":"ninguno"}
