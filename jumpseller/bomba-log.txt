@@ -1,3 +1,10 @@
+2026-12-22 17:29 UTC · hoy 2026-12-22 · REAL
+categoría Promociones id 2758198
+vuelve a precio normal: Llave Corona Corona Media Luna (Tipo C) 10×12 mm (id 27696546) precio 7689.0 -> 7689
+   OK ahora precio 7689.0 stock 5
+BOMBA -20%: Llave Punta Corona con Chicharra 13 mm (id 27696188) precio 8791.0 -> 8791
+   OK ahora precio 8791.0 stock 5
+
 2026-12-22 10:26 UTC · hoy 2026-12-22 · REAL
 categoría Promociones id 2758198
 vuelve a precio normal: Llave Corona Corona Media Luna (Tipo C) 10×12 mm (id 27696546) precio 6151.0 -> 7689 · sale de Promociones
