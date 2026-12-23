@@ -1,0 +1,19 @@
+{
+ "videos": [
+  {
+   "v": "trabajo/reels-22dic/uso-real-chicharra.mp4",
+   "p": "trabajo/reels-22dic/uso-real-chicharra-poster.jpg",
+   "t": "Bomba del día"
+  },
+  {
+   "v": "trabajo/reels-22dic/trivia-allen.mp4",
+   "p": "trabajo/reels-22dic/trivia-allen-poster.jpg",
+   "t": "Trivia de taller"
+  },
+  {
+   "v": "trabajo/reels-22dic/trivia-brunidor.mp4",
+   "p": "trabajo/reels-22dic/trivia-brunidor-poster.jpg",
+   "t": "Trivia de taller"
+  }
+ ]
+}
