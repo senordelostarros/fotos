@@ -1,3 +1,10 @@
+2026-12-24 17:10 UTC · hoy 2026-12-24 · REAL
+categoría Promociones id 2758198
+vuelve a precio normal: Probador de circuitos 6 - 12 V (id 27696823) precio 7689.0 -> 7689
+   OK ahora precio 7689.0 stock 5
+BOMBA -20%: Cuchillo con mosquetón (id 27698079) precio 5535.0 -> 5535
+   OK ahora precio 5535.0 stock 5
+
 2026-12-24 10:26 UTC · hoy 2026-12-24 · REAL
 categoría Promociones id 2758198
 vuelve a precio normal: Probador de circuitos 6 - 12 V (id 27696823) precio 6151.0 -> 7689 · sale de Promociones
