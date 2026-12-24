@@ -1,0 +1,5 @@
+{"modo":"cual","pregunta":"Tuerca de 19 mm con la pistola de impacto: ¿qué dado te sirve?",
+ "fotos":["yato/raw/YT-1037-rec.jpg","yato/raw/YT-1039-rec.jpg"],
+ "opciones":["Dado impacto largo 17 mm","Dado impacto largo 19 mm"],"precios":[6919,6919],"correcta":[1],"producto":1,
+ "explicacion":"El de 19 mm: el dado tiene que ser de la misma medida que la tuerca. Los dos son de impacto, de 1/2\" y largos.",
+ "nombre":"Dado impacto largo 19 mm YATO","codigo":"YT1039","precio":6919}
