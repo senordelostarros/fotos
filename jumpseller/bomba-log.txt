@@ -1,3 +1,10 @@
+2026-12-25 17:11 UTC · hoy 2026-12-25 · REAL
+categoría Promociones id 2758198
+vuelve a precio normal: Cuchillo con mosquetón (id 27698079) precio 6919.0 -> 6919
+   OK ahora precio 6919.0 stock 5
+BOMBA -20%: GAFAS DE SEGURIDAD (id 27696445) precio 5535.0 -> 5535
+   OK ahora precio 5535.0 stock 5
+
 2026-12-25 10:26 UTC · hoy 2026-12-25 · REAL
 categoría Promociones id 2758198
 vuelve a precio normal: Cuchillo con mosquetón (id 27698079) precio 5535.0 -> 6919 · sale de Promociones
