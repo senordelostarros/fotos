@@ -1,0 +1,5 @@
+{"modo":"cual","pregunta":"Cortar y doblar alambre en el taller: ¿qué alicate te sirve?",
+ "fotos":["yato/raw/YT-1941-rec.jpg","yato/raw/YT-1942-rec.jpg"],
+ "opciones":["Alicate universal 7\"","Alicate universal 8\""],"precios":[13189,14839],"correcta":[0,1],"producto":0,"pista_multiple":true,
+ "explicacion":"Los dos: son alicates universales. El de 7\" (180 mm) cuesta menos; el de 8\" (200 mm) es más largo.",
+ "nombre":"Alicate universal 7\" YATO","codigo":"YT1941","precio":13189}
