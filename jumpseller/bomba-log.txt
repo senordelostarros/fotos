@@ -1,3 +1,10 @@
+2026-12-25 10:26 UTC · hoy 2026-12-25 · REAL
+categoría Promociones id 2758198
+vuelve a precio normal: Cuchillo con mosquetón (id 27698079) precio 5535.0 -> 6919 · sale de Promociones
+   OK ahora precio 6919.0 stock 5
+BOMBA -20%: GAFAS DE SEGURIDAD (id 27696445) precio 6919.0 -> 5535 · entra a Promociones
+   OK ahora precio 5535.0 stock 5
+
 2026-12-24 17:10 UTC · hoy 2026-12-24 · REAL
 categoría Promociones id 2758198
 vuelve a precio normal: Probador de circuitos 6 - 12 V (id 27696823) precio 7689.0 -> 7689
