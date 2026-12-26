@@ -136,7 +136,7 @@ a{color:inherit}
 }
 
 /* portada: banner fijo arriba (con categorías) y carrusel de promociones abajo */
-.pg{grid-template-areas:"bus bus" "rot rot" "nav hero" "dad dad";row-gap:16px}
+.pg{grid-template-areas:"bus bus" "rot rot" "nav hero" "dad dad" "vid vid";row-gap:16px}
 .pg form.bus{grid-area:bus;margin:0;min-width:0}
 form.bus input{width:0}
 .pg nav.cat{grid-area:nav}
@@ -144,7 +144,7 @@ form.bus input{width:0}
 .pg .rot{grid-area:rot}
 .pg .rot .sl{min-height:400px}
 @media(max-width:760px){
-  .pg{grid-template-areas:"bus" "nav" "rot" "dad" "hero";grid-template-columns:minmax(0,1fr);row-gap:8px}
+  .pg{grid-template-areas:"bus" "nav" "rot" "dad" "vid" "hero";grid-template-columns:minmax(0,1fr);row-gap:8px}
   .hero .sl.cj .media{aspect-ratio:900/520!important}
   /* celular: categorías como fila de botones que se desliza */
   .pg nav.cat{display:flex;gap:8px;overflow-x:auto;-webkit-overflow-scrolling:touch;scrollbar-width:none;background:none;border:0;box-shadow:none;border-radius:0;padding:2px 0}
@@ -202,21 +202,24 @@ nav.cat a.cot svg{stroke:#1D2126}
 .pagos p small{display:block;color:#cfd4d8;font-size:12.5px}
 .pagos a{background:#FFC72C;color:#1D2126!important;font-weight:700;font-size:13px;padding:9px 14px;border-radius:8px;text-decoration:none;white-space:nowrap}
 @media(max-width:700px){.pagos .tbk{height:32px;padding-right:0;border-right:0}.pagos{flex-wrap:wrap;gap:10px;padding:12px;margin:8px 10px 0}.pagos p{font-size:13.5px;flex-basis:calc(100% - 48px)}.pagos a{width:100%;text-align:center}}
-section.vid{background:#1D2126;border-radius:18px;padding:16px;color:#fff}
-section.vid h2{margin:0;font:800 20px Poppins,system-ui,sans-serif;color:#fff}
-section.vid h2 span{color:#FFC72C}
-section.vid p.sub{margin:4px 0 12px;color:#c9d0d6;font:400 14px Poppins,system-ui,sans-serif}
+section.vid{grid-area:vid;min-width:0;background:linear-gradient(135deg,#FFF8E1 0%,#FFFDF5 60%,#EAF6F9 100%);border:1px solid #F3E2A6;border-left:6px solid #FFC72C;border-radius:18px;padding:16px;color:#1D2126;box-sizing:border-box}
+section.vid h2{margin:0;font:800 20px Poppins,system-ui,sans-serif;color:#1D2126}
+section.vid h2 span{color:#E0A800}
+section.vid p.sub{margin:4px 0 12px;color:#5b646d;font:400 14px Poppins,system-ui,sans-serif}
 .vid .vg{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}
 .vid .vg a{position:relative;display:block;text-decoration:none}
-.vid .vg img{width:100%;aspect-ratio:9/16;object-fit:cover;border-radius:14px;background:#000;display:block}
-.vid .vg i{position:absolute;left:50%;top:44%;transform:translate(-50%,-50%);width:54px;height:54px;border-radius:50%;background:rgba(255,199,44,.95);display:flex;align-items:center;justify-content:center}
+.vid .vg img{width:100%;aspect-ratio:9/16;object-fit:cover;border-radius:14px;background:#1D2126;display:block;box-shadow:0 4px 12px rgba(29,33,38,.18)}
+.vid .vg i{position:absolute;left:50%;top:44%;transform:translate(-50%,-50%);width:54px;height:54px;border-radius:50%;background:rgba(255,199,44,.95);display:flex;align-items:center;justify-content:center;box-shadow:0 2px 8px rgba(0,0,0,.3)}
 .vid .vg i:after{content:'';border-left:18px solid #1D2126;border-top:11px solid transparent;border-bottom:11px solid transparent;margin-left:5px}
-.vid .vg b{display:block;font:600 13px Poppins,system-ui,sans-serif;color:#FFC72C;margin-top:6px;text-align:center}
+.vid .vg b{display:block;font:700 13px Poppins,system-ui,sans-serif;color:#1D2126;margin-top:6px;text-align:center}
 .vid .redes{display:flex;gap:10px;flex-wrap:wrap;margin-top:14px}
 .vid .redes a{flex:1;min-width:150px;display:flex;align-items:center;justify-content:center;gap:8px;text-decoration:none;font:700 14px Poppins,system-ui,sans-serif;border-radius:12px;padding:11px 12px}
 .vid .redes .ig{background:#FFC72C;color:#1D2126}
-.vid .redes .tt{background:#fff;color:#1D2126}
+.vid .redes .tt{background:#1D2126;color:#fff}
 .vid .redes svg{width:20px;height:20px;fill:none;stroke:currentColor;stroke-width:2}
+@media(min-width:761px){section.vid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,560px);grid-template-areas:"t v" "s v" "r v";column-gap:28px;align-items:start;padding:22px 26px}
+section.vid h2{grid-area:t;font-size:26px;align-self:end}section.vid p.sub{grid-area:s;font-size:16px}
+.vid .vg{grid-area:v}.vid .redes{grid-area:r;flex-direction:column;max-width:320px;margin-top:4px}}
 @media(max-width:760px){.vid .vg{gap:8px}.vid .vg i{width:38px;height:38px}.vid .vg i:after{border-left-width:13px;border-top-width:8px;border-bottom-width:8px}.vid .vg b{font-size:11px}}
 </style>
 </head>
