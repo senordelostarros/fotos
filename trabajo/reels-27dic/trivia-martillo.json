@@ -1,0 +1,5 @@
+{"modo":"cual","pregunta":"Golpear un pasador en el taller: ¿qué martillo te sirve?",
+ "fotos":["yato/raw/YT-4515-rec.jpg","yato/raw/YT-4516-rec.jpg"],
+ "opciones":["Martillo 0,5 LB","Martillo 1 LB"],"precios":[8679,12089],"correcta":[0,1],"producto":0,"pista_multiple":true,
+ "explicacion":"Los dos: son martillos mecánicos con mango de fibra. El de 0,5 LB (227 g) cuesta menos y es más liviano; el de 1 LB (454 g) pega más fuerte.",
+ "nombre":"Martillo mecánico 0,5 LB YATO","codigo":"YT4515","precio":8679}
