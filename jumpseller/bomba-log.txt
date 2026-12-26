@@ -1,3 +1,10 @@
+2026-12-26 16:13 UTC · hoy 2026-12-26 · REAL
+categoría Promociones id 2758198
+vuelve a precio normal: GAFAS DE SEGURIDAD (id 27696445) precio 6919.0 -> 6919
+   OK ahora precio 6919.0 stock 5
+BOMBA -20%: Juego de 3 gratas (id 27696396) precio 4831.0 -> 4831
+   OK ahora precio 4831.0 stock 5
+
 2026-12-26 10:26 UTC · hoy 2026-12-26 · REAL
 categoría Promociones id 2758198
 vuelve a precio normal: GAFAS DE SEGURIDAD (id 27696445) precio 5535.0 -> 6919 · sale de Promociones
