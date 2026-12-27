@@ -1,3 +1,7 @@
+2026-12-27 21:27 UTC
+OK 36163476 Desengrasante alto poder industrial EOX 5 L precio 14890.0 EOX DA-01 5L: precio 18900->14890, marca y foto
+   fotos: 1 nuevas, 1 borradas
+
 2026-12-13 14:55 UTC
 OK 37114195 Juego de 4 ganchos largos 240 mm precio 7689.0 YT08429 fotos oficiales (la anterior incluía ganchos cortos)
    fotos: 2 nuevas, 1 borradas
