@@ -1,2 +1,2 @@
-CREADA id 2939643 /como-pulir-opticos-opacos-amarillos status public
+CREADA id 2945142 /alcohol-isopropilico-interior-auto status public
 ACTUALIZADA id 2316292 titulo Rincón del Mecánico status public /blog
