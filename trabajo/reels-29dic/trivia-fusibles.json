@@ -1,0 +1,5 @@
+{"modo":"cual","pregunta":"Tu auto usa fusibles planos MINI: ¿qué display te sirve?",
+ "fotos":["yato/raw/YT-83141-rec.jpg","yato/raw/YT-83143-rec.jpg"],
+ "opciones":["Fusibles estándar","Fusibles MINI"],"precios":[13739,13739],"correcta":[1],"producto":1,"pista_multiple":false,
+ "explicacion":"El de fusibles MINI: 121 piezas, de 5 a 30 A, con gancho. El otro trae fusibles planos estándar, que son más grandes.",
+ "nombre":"Display fusibles MINI YATO","codigo":"YT83143","precio":13739}

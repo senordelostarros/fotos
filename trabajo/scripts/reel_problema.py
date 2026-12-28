@@ -103,7 +103,9 @@ def esc5(t):
     d.text((W // 2, 1060), cfg['nombre'], font=f(FB, 48), fill=BLANCO, anchor='mt')
     ant = f'Antes {cl(cfg["precio"])}'; fa = f(FM, 50); y = 1160
     d.text((W // 2, y), ant, font=fa, fill=GRIS, anchor='mt'); tw = d.textlength(ant, font=fa); d.line([(W - tw) // 2, y + 32, (W + tw) // 2, y + 32], fill=ROJO, width=6)
-    s = 1 + 0.06 * math.sin(t * 6); fp = f(FB, int(130 * s))
+    txt = cl(round(cfg['precio'] * 0.8)) + ' + IVA'; base_sz = 130
+    while base_sz > 70 and d.textlength(txt, font=f(FB, base_sz)) * 1.06 > W - 340: base_sz -= 4
+    s = 1 + 0.06 * math.sin(t * 6); fp = f(FB, int(base_sz * s))
     d.rounded_rectangle([140, 1250, W - 140, 1440], radius=34, fill=AMAR)
     d.text((W // 2, 1345), cl(round(cfg['precio'] * 0.8)) + ' + IVA', font=fp, fill=CARBON, anchor='mm')
     d.text((W // 2, 1490), '20% menos · solo por hoy', font=f(FB, 50), fill=TURQ, anchor='mt')
