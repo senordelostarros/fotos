@@ -13,6 +13,7 @@ for it in json.load(open('jumpseller/precio.json')):
     if 'stock' in it: body['product']['stock'] = it['stock']
     if 'nombre' in it: body['product']['name'] = it['nombre']
     if 'marca' in it: body['product']['brand'] = it['marca']
+    if 'estado' in it: body['product']['status'] = it['estado']
     if not body['product']: body = None
     r = urllib.request.Request(f"https://api.jumpseller.com/v1/products/{it['id']}.json", method='PUT' if body else 'GET', data=json.dumps(body).encode() if body else None,
                                headers={'Authorization': AUTH, 'Content-Type': 'application/json', 'User-Agent': 'sdt-bot'})
