@@ -1,3 +1,10 @@
+2026-12-28 10:26 UTC · hoy 2026-12-28 · REAL
+categoría Promociones id 2758198
+vuelve a precio normal: Extensión 1/2 x 254mm (10") (id 27696576) precio 6767.0 -> 8459 · sale de Promociones
+   OK ahora precio 8459.0 stock 5
+BOMBA -20%: Pistola de sopletear con extensión de 110mm (id 27696566) precio 13189.0 -> 10551 · entra a Promociones
+   OK ahora precio 10551.0 stock 5
+
 2026-12-27 16:54 UTC · hoy 2026-12-27 · REAL
 categoría Promociones id 2758198
 vuelve a precio normal: Juego de 3 gratas (id 27696396) precio 6039.0 -> 6039
