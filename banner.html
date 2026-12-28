@@ -136,7 +136,7 @@ a{color:inherit}
 }
 
 /* portada: banner fijo arriba (con categorías) y carrusel de promociones abajo */
-.pg{grid-template-areas:"bus bus" "rot rot" "nav hero" "dad dad" "vid vid";row-gap:16px}
+.pg{grid-template-areas:"bus bus" "rot rot" "nav hero" "dad dad" "comp comp" "vid vid";row-gap:16px}
 .pg form.bus{grid-area:bus;margin:0;min-width:0}
 form.bus input{width:0}
 .pg nav.cat{grid-area:nav}
@@ -144,7 +144,7 @@ form.bus input{width:0}
 .pg .rot{grid-area:rot}
 .pg .rot .sl{min-height:400px}
 @media(max-width:760px){
-  .pg{grid-template-areas:"bus" "nav" "rot" "dad" "vid" "hero";grid-template-columns:minmax(0,1fr);row-gap:8px}
+  .pg{grid-template-areas:"bus" "nav" "rot" "dad" "comp" "vid" "hero";grid-template-columns:minmax(0,1fr);row-gap:8px}
   .hero .sl.cj .media{aspect-ratio:900/520!important}
   /* celular: categorías como fila de botones que se desliza */
   .pg nav.cat{display:flex;gap:8px;overflow-x:auto;-webkit-overflow-scrolling:touch;scrollbar-width:none;background:none;border:0;box-shadow:none;border-radius:0;padding:2px 0}
@@ -202,6 +202,17 @@ nav.cat a.cot svg{stroke:#1D2126}
 .pagos p small{display:block;color:#cfd4d8;font-size:12.5px}
 .pagos a{background:#FFC72C;color:#1D2126!important;font-weight:700;font-size:13px;padding:9px 14px;border-radius:8px;text-decoration:none;white-space:nowrap}
 @media(max-width:700px){.pagos .tbk{height:32px;padding-right:0;border-right:0}.pagos{flex-wrap:wrap;gap:10px;padding:12px;margin:8px 10px 0}.pagos p{font-size:13.5px;flex-basis:calc(100% - 48px)}.pagos a{width:100%;text-align:center}}
+section.comp{grid-area:comp;min-width:0;background:#1D2126;border-radius:18px;padding:18px 16px;color:#fff;box-sizing:border-box}
+section.comp h2{margin:0 0 4px;font:800 20px Poppins,system-ui,sans-serif;color:#fff}
+section.comp h2 span{color:#FFC72C}
+section.comp p.sub{margin:0 0 14px;color:#c9d0d6;font:400 14px Poppins,system-ui,sans-serif}
+.comp .cg{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+.comp .ci{background:#2a3038;border-radius:14px;padding:12px;border-top:4px solid #FFC72C}
+.comp .ci .ic{font-size:26px;line-height:1}
+.comp .ci b{display:block;font:700 14.5px Poppins,system-ui,sans-serif;margin:6px 0 3px;color:#fff}
+.comp .ci span{display:block;font:400 12.5px/1.35 Poppins,system-ui,sans-serif;color:#c9d0d6}
+.comp .cta{display:flex;align-items:center;justify-content:center;gap:8px;margin-top:14px;background:#FFC72C;color:#1D2126;text-decoration:none;font:700 15px Poppins,system-ui,sans-serif;border-radius:12px;padding:12px}
+@media(min-width:761px){section.comp{padding:22px 26px}section.comp h2{font-size:26px}.comp .cg{grid-template-columns:repeat(4,minmax(0,1fr));gap:14px}.comp .ci{padding:16px}.comp .ci b{font-size:16px}.comp .ci span{font-size:13.5px}.comp .cta{max-width:380px;margin:16px auto 0}}
 section.vid{grid-area:vid;min-width:0;background:linear-gradient(135deg,#FFF8E1 0%,#FFFDF5 60%,#EAF6F9 100%);border:1px solid #F3E2A6;border-left:6px solid #FFC72C;border-radius:18px;padding:16px;color:#1D2126;box-sizing:border-box}
 section.vid h2{margin:0;font:800 20px Poppins,system-ui,sans-serif;color:#1D2126}
 section.vid h2 span{color:#E0A800}
@@ -266,6 +277,17 @@ section.vid h2{grid-area:t;font-size:26px;align-self:end}section.vid p.sub{grid-
     <div class="gr"><a target="_top" href="https://senordelostarros.github.io/fotos/buscar.html?q=dado%20hexagonal"><img loading="lazy" src="https://images.jumpseller.com/store/el-senor-de-los-tarros/27696106/fotos/yato/raw/YT-1223-0.jpg" alt="Dados hexagonales"><b>Dados hexagonales</b><small>183 medidas</small><em>desde $825</em></a><a target="_top" href="https://senordelostarros.github.io/fotos/buscar.html?q=dado%20poligonal"><img loading="lazy" src="https://images.jumpseller.com/store/el-senor-de-los-tarros/27696105/fotos/yato/raw/YT-12942-0.jpg" alt="Dados poligonales"><b>Dados poligonales</b><small>47 medidas</small><em>desde $2.629</em></a><a target="_top" href="https://senordelostarros.github.io/fotos/buscar.html?q=dado%20torx"><img loading="lazy" src="https://images.jumpseller.com/store/el-senor-de-los-tarros/27696103/fotos/yato/raw/YT-04323-0.jpg" alt="Dados Torx"><b>Dados Torx</b><small>31 medidas</small><em>desde $2.299</em></a><a target="_top" href="https://senordelostarros.github.io/fotos/buscar.html?q=dado%20allen"><img loading="lazy" src="https://images.jumpseller.com/store/el-senor-de-los-tarros/27696487/fotos/ms-dado-allen-de-12-corto-516.jpg" alt="Dados Allen"><b>Dados Allen</b><small>43 medidas</small><em>desde $2.739</em></a><a target="_top" href="https://senordelostarros.github.io/fotos/buscar.html?q=dado%20impacto"><img loading="lazy" src="https://images.jumpseller.com/store/el-senor-de-los-tarros/27696253/fotos/yato/raw/YT-1037-0.jpg" alt="Dados de impacto"><b>Dados de impacto</b><small>60 medidas</small><em>desde $5.489</em></a><a target="_top" href="https://senordelostarros.github.io/fotos/buscar.html?q=llave%20punta%20corona"><img loading="lazy" src="https://images.jumpseller.com/store/el-senor-de-los-tarros/27696095/fotos/yato/raw/YT-0192-0.jpg" alt="Llaves punta corona"><b>Llaves punta corona</b><small>164 medidas</small><em>desde $1.210</em></a></div>
   </section>
 
+  <section class="comp" aria-label="Nuestro compromiso">
+    <h2>El compromiso del <span>Señor de los Tarros</span></h2>
+    <p class="sub">Lo que no te da una tienda grande.</p>
+    <div class="cg">
+      <div class="ci"><div class="ic">🔧</div><b>Te asesoramos antes de comprar</b><span>Te decimos qué te sirve, aunque sea lo más barato.</span></div>
+      <div class="ci"><div class="ic">🔁</div><b>Si no era el adecuado, lo cambiamos</b><span>10 días y retiro gratis en Santiago.</span></div>
+      <div class="ci"><div class="ic">🚚</div><b>Despacho en 24 horas</b><span>Gratis en Santiago sobre $30.000 + IVA.</span></div>
+      <div class="ci"><div class="ic">👤</div><b>Hablas con una persona</b><span>Más de 20 años de experiencia con talleres.</span></div>
+    </div>
+    <a class="cta" href="https://wa.me/56949691686?text=Hola%2C%20necesito%20asesor%C3%ADa%20para%20elegir%20un%20producto" target="_blank" rel="noopener">💬 Pide asesoría por WhatsApp</a>
+  </section>
   <section class="vid" aria-label="Nuestros videos">
     <h2>Mira nuestros <span>videos</span></h2>
     <p class="sub">Bomba del día y trivias de taller, nuevos todos los días.</p>
