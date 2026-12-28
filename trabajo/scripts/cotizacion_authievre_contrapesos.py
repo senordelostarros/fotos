@@ -17,11 +17,11 @@ c.setFont('Helvetica-Bold',11); c.drawString(330,y,'De:'); c.setFont('Helvetica'
 for i,t in enumerate(['El Señor de los Tarros SPA','Renato González Madrid','WhatsApp +56 9 4969 1686','elsenordelostarros.cl']): c.drawString(330,y-15-13.5*i,t)
 y=H-262; c.setFillColor(C); c.rect(36,y,W-72,24,fill=1,stroke=0); c.setFillColor(white); c.setFont('Helvetica-Bold',9.5)
 for x,t in [(46,'Producto'),(330,'Cant.'),(395,'P. unitario'),(500,'Total')]: c.drawString(x,y+8,t)
-items=[('Contrapesos adhesivos THORTOOLS','1 caja',1,39900)]
+items=[('Contrapesos adhesivos THORTOOLS','1',1,39900)]
 neto=0; rh=150
 for n,u,q,p in items:
     y-=rh; c.setStrokeColor(L); c.setFillColor(white); c.rect(36,y,W-72,rh,fill=1,stroke=1)
-    c.drawImage(ImageReader('trabajo/fotos-clientes/plomo-ta0510-rec.jpg'),44,y+6,width=136,height=138,preserveAspectRatio=True); c.setFillColor(C); c.setFont('Helvetica-Bold',10); c.drawString(190,y+80,n); c.setFont('Helvetica',9); c.setFillColor(G); c.drawString(190,y+64,'Código TA0510 · para auto y camioneta');c.drawString(190,y+52,'Plomo adhesivo de 5 y 10 g');c.drawString(190,y+40,'5 y 10 g x 4 = 60 g por tira');c.drawString(190,y+28,'Unidad de venta: caja de 100 tiras'); c.setFillColor(C)
+    c.drawImage(ImageReader('trabajo/fotos-clientes/plomo-ta0510-rec.jpg'),44,y+6,width=136,height=138,preserveAspectRatio=True); c.setFillColor(C); c.setFont('Helvetica-Bold',10); c.drawString(190,y+80,n); c.setFont('Helvetica',9); c.setFillColor(G); c.drawString(190,y+64,'Cód. TA0510 · auto y camioneta');c.drawString(190,y+52,'Plomo adhesivo de 5 y 10 g');c.drawString(190,y+40,'5 y 10 g x 4 = 60 g por tira');c.drawString(190,y+28,'Unidad de venta: caja de 100 tiras'); c.setFillColor(C)
     c.setFont('Helvetica',10); c.drawString(338,y+72,u); c.drawString(395,y+72,cl(p)); c.setFont('Helvetica-Bold',10); c.drawRightString(W-44,y+72,cl(p*q))
     neto+=p*q
 y-=70; iva=round(neto*0.19)
