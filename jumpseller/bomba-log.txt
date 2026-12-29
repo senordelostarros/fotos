@@ -1,3 +1,10 @@
+2026-12-29 10:27 UTC · hoy 2026-12-29 · REAL
+categoría Promociones id 2758198
+vuelve a precio normal: Pistola de sopletear con extensión de 110mm (id 27696566) precio 10551.0 -> 13189 · sale de Promociones
+   OK ahora precio 13189.0 stock 5
+BOMBA -20%: Shampoo automotriz concentrado EOX 5 L (id 1236082444) precio 16565.0 -> 13252 · entra a Promociones
+   OK ahora precio 13252.0 stock 0
+
 2026-12-28 20:43 UTC · hoy 2026-12-28 · REAL
 categoría Promociones id 2758198
 vuelve a precio normal: Extensión 1/2 x 254mm (10") (id 27696576) precio 8459.0 -> 8459
