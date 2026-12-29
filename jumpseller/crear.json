@@ -1,72 +1,67 @@
 [
  {
-  "nombre": "Renovador de gomas no siliconado EOX 5 L",
-  "sku": "EOX-RG01-5L",
-  "precio": 18000,
-  "ilimitado": true,
-  "stock": 0,
-  "marca": "EOX",
-  "categoria": "Insumos de taller / Químicos y Lubricantes",
-  "permalink": "renovador-de-gomas-no-siliconado-eox-5-l",
-  "descripcion": "<p><b>Renovador de gomas no siliconado EOX 5 L</b> (código EOX RG-01). Listo para usar, sin fragancia. Deja un acabado húmedo y lustroso en neumáticos, gomas y cauchos.</p><ul><li>Previene el agrietamiento prematuro.</li><li>Devuelve el aspecto original a todo tipo de gomas y cauchos.</li><li>Producto biodegradable.</li></ul><p>Marca EOX (Chile). Precio neto + IVA. Emitimos factura. Despacho gratis en Santiago sobre $30.000 + IVA.</p><p><b>¿Compraventa, automotora o lavado?</b> Pide precio por volumen al WhatsApp +56 9 4969 1686.</p>",
+  "nombre": "Pila alcalina AA Duracell (unidad)",
+  "sku": "PILA-AA-DURACELL",
+  "precio": 899,
+  "stock": 10,
+  "marca": "Duracell",
+  "categoria": "Diagnóstico y herramienta especial / Electricidad Automotriz",
+  "permalink": "pila-alcalina-aa-duracell-unidad",
+  "descripcion": "<p><b>Pila alcalina AA Duracell</b> de 1,5 V. Para linternas, testers, controles y equipos de uso diario.</p><p><b>Precio por unidad</b>, neto + IVA. Compra las que necesites. Emitimos factura. Despacho gratis en Santiago sobre $30.000 + IVA. Consultas al WhatsApp +56 9 4969 1686.</p>",
   "imagenes": [
-   "https://senordelostarros.github.io/fotos/marcas/eox/RG01-5L.jpg"
+   "https://senordelostarros.github.io/fotos/marcas/pilas/AA-duracell.jpg"
   ]
  },
  {
-  "nombre": "Renovador de gomas no siliconado EOX 22 L",
-  "sku": "EOX-RG01-22L",
-  "precio": 42900,
-  "ilimitado": true,
-  "stock": 0,
-  "marca": "EOX",
-  "categoria": "Insumos de taller / Químicos y Lubricantes",
-  "permalink": "renovador-de-gomas-no-siliconado-eox-22-l",
-  "descripcion": "<p><b>Renovador de gomas no siliconado EOX 22 L</b> (código EOX RG-01). Listo para usar, sin fragancia. Deja un acabado húmedo y lustroso en neumáticos, gomas y cauchos.</p><ul><li>Previene el agrietamiento prematuro.</li><li>Devuelve el aspecto original a todo tipo de gomas y cauchos.</li><li>Producto biodegradable.</li></ul><p>Marca EOX (Chile). Precio neto + IVA. Emitimos factura. Despacho gratis en Santiago sobre $30.000 + IVA.</p><p><b>¿Compraventa, automotora o lavado?</b> Pide precio por volumen al WhatsApp +56 9 4969 1686.</p>",
+  "nombre": "Pila alcalina AAA Maxell (unidad)",
+  "sku": "PILA-AAA-MAXELL",
+  "precio": 890,
+  "stock": 10,
+  "marca": "Maxell",
+  "categoria": "Diagnóstico y herramienta especial / Electricidad Automotriz",
+  "permalink": "pila-alcalina-aaa-maxell-unidad",
+  "descripcion": "<p><b>Pila alcalina AAA Maxell Maximum Power</b> de 1,5 V. Para termómetros infrarrojos, linternas tipo lápiz, testers y controles.</p><ul><li>Hasta 10 veces más duración que una pila de carbón (según fabricante).</li><li>Sello Max-Seal de protección contra fugas.</li><li>Libre de mercurio, cadmio y plomo.</li></ul><p>Viene en blíster de 2; se vende por unidad.</p><p><b>Precio por unidad</b>, neto + IVA. Compra las que necesites. Emitimos factura. Despacho gratis en Santiago sobre $30.000 + IVA. Consultas al WhatsApp +56 9 4969 1686.</p>",
   "imagenes": [
-   "https://senordelostarros.github.io/fotos/marcas/eox/RG01-22L.jpg"
+   "https://senordelostarros.github.io/fotos/marcas/pilas/AAA-maxell.jpg"
   ]
  },
  {
-  "nombre": "Shampoo automotriz concentrado EOX 5 L",
-  "sku": "EOX-SA01-5L",
-  "precio": 16565,
-  "ilimitado": true,
-  "stock": 0,
-  "marca": "EOX",
-  "categoria": "Insumos de taller / Químicos y Lubricantes",
-  "permalink": "shampoo-automotriz-concentrado-eox-5-l",
-  "descripcion": "<p><b>Shampoo automotriz concentrado EOX 5 L</b> (código EOX SA-01). Para diluir. Fragancia bambú. Para lavado manual o con hidrolavadora.</p><ul><li>Abundante espuma que realza el brillo.</li><li>Contiene aditivos que evitan las aureolas blancas.</li><li>No daña tratamientos cerámicos.</li></ul><p>Marca EOX (Chile). Precio neto + IVA. Emitimos factura. Despacho gratis en Santiago sobre $30.000 + IVA.</p><p><b>¿Compraventa, automotora o lavado?</b> Pide precio por volumen al WhatsApp +56 9 4969 1686.</p>",
+  "nombre": "Pila de litio CR2032 3 V Energizer (unidad)",
+  "sku": "PILA-CR2032-ENERGIZER",
+  "precio": 1290,
+  "stock": 10,
+  "marca": "Energizer",
+  "categoria": "Diagnóstico y herramienta especial / Electricidad Automotriz",
+  "permalink": "pila-de-litio-cr2032-3v-energizer-unidad",
+  "descripcion": "<p><b>Pila de botón de litio CR2032 Energizer</b>, 3 V. Para llaves y controles de auto, sensores, balanzas y equipos electrónicos.</p><ul><li>Empaque a prueba de niños.</li><li>Recubrimiento con sabor amargo y alerta de color, como medida de seguridad.</li></ul><p><b>Precio por unidad</b>, neto + IVA. Compra las que necesites. Emitimos factura. Despacho gratis en Santiago sobre $30.000 + IVA. Consultas al WhatsApp +56 9 4969 1686.</p>",
   "imagenes": [
-   "https://senordelostarros.github.io/fotos/marcas/eox/SA01-5L.jpg"
+   "https://senordelostarros.github.io/fotos/marcas/pilas/CR2032-energizer.jpg"
   ]
  },
  {
-  "nombre": "Shampoo automotriz concentrado EOX 22 L",
-  "sku": "EOX-SA01-22L",
-  "precio": 48900,
-  "ilimitado": true,
-  "stock": 0,
-  "marca": "EOX",
-  "categoria": "Insumos de taller / Químicos y Lubricantes",
-  "permalink": "shampoo-automotriz-concentrado-eox-22-l",
-  "descripcion": "<p><b>Shampoo automotriz concentrado EOX 22 L</b> (código EOX SA-01). Para diluir. Fragancia bambú. Para lavado manual o con hidrolavadora.</p><ul><li>Abundante espuma que realza el brillo.</li><li>Contiene aditivos que evitan las aureolas blancas.</li><li>No daña tratamientos cerámicos.</li></ul><p>Marca EOX (Chile). Precio neto + IVA. Emitimos factura. Despacho gratis en Santiago sobre $30.000 + IVA.</p><p><b>¿Compraventa, automotora o lavado?</b> Pide precio por volumen al WhatsApp +56 9 4969 1686.</p>",
+  "nombre": "Pila de litio CR2450 3 V Panasonic (unidad)",
+  "sku": "PILA-CR2450-PANASONIC",
+  "precio": 2990,
+  "stock": 10,
+  "marca": "Panasonic",
+  "categoria": "Diagnóstico y herramienta especial / Electricidad Automotriz",
+  "permalink": "pila-de-litio-cr2450-3v-panasonic-unidad",
+  "descripcion": "<p><b>Pila de botón de litio CR2450 Panasonic</b>, 3 V. La que usan muchas máscaras de soldar fotosensibles (como la YATO YT73921), llaves de auto y equipos electrónicos.</p><p><b>Precio por unidad</b>, neto + IVA. Compra las que necesites. Emitimos factura. Despacho gratis en Santiago sobre $30.000 + IVA. Consultas al WhatsApp +56 9 4969 1686.</p>",
   "imagenes": [
-   "https://senordelostarros.github.io/fotos/marcas/eox/SA01-22L.jpg"
+   "https://senordelostarros.github.io/fotos/marcas/pilas/CR2450-panasonic.jpg"
   ]
  },
  {
-  "nombre": "Desengrasante alto poder industrial EOX 22 L",
-  "sku": "EOX-DA01-22L",
-  "precio": 39900,
-  "ilimitado": true,
-  "stock": 0,
-  "marca": "EOX",
-  "categoria": "Insumos de taller / Químicos y Lubricantes",
-  "permalink": "desengrasante-alto-poder-industrial-eox-22-l",
-  "descripcion": "<p><b>Desengrasante alto poder industrial EOX 22 L</b> (código EOX DA-01). Desengrasante base agua, para diluir, sin fragancia. Remueve suciedades pesadas.</p><ul><li>Elimina eficazmente grasas y aceites.</li><li>Espuma fácil de enjuagar.</li><li>Fórmula no inflamable, libre de solventes clorados.</li></ul><p>Marca EOX (Chile). Precio neto + IVA. Emitimos factura. Despacho gratis en Santiago sobre $30.000 + IVA.</p><p><b>¿Compraventa, automotora o lavado?</b> Pide precio por volumen al WhatsApp +56 9 4969 1686.</p>",
+  "nombre": "Pila de litio CR2450 3 V Toshiba (unidad)",
+  "sku": "PILA-CR2450-TOSHIBA",
+  "precio": 2590,
+  "stock": 10,
+  "marca": "Toshiba",
+  "categoria": "Diagnóstico y herramienta especial / Electricidad Automotriz",
+  "permalink": "pila-de-litio-cr2450-3v-toshiba-unidad",
+  "descripcion": "<p><b>Pila de botón de litio CR2450 Toshiba</b>, 3 V, 0 % mercurio. Equivalente a DL2450 / ECR2450. La que usan muchas máscaras de soldar fotosensibles (como la YATO YT73921), llaves de auto y equipos electrónicos.</p><p><b>Precio por unidad</b>, neto + IVA. Compra las que necesites. Emitimos factura. Despacho gratis en Santiago sobre $30.000 + IVA. Consultas al WhatsApp +56 9 4969 1686.</p>",
   "imagenes": [
-   "https://senordelostarros.github.io/fotos/marcas/eox/DA01-22L.jpg"
+   "https://senordelostarros.github.io/fotos/marcas/pilas/CR2450-toshiba.jpg"
   ]
  }
 ]
