@@ -1,3 +1,14 @@
+CREADO Pila alcalina AA Duracell (unidad) id 1236131122 precio 899.0 permalink pila-alcalina-aa-duracell-unidad categoria Diagnóstico y herramienta especial / Electricidad Automotriz
+   foto OK
+CREADO Pila alcalina AAA Maxell (unidad) id 1236131123 precio 890.0 permalink pila-alcalina-aaa-maxell-unidad categoria Diagnóstico y herramienta especial / Electricidad Automotriz
+   foto OK
+CREADO Pila de litio CR2032 3 V Energizer (unidad) id 1236131124 precio 1290.0 permalink pila-de-litio-cr2032-3-v-energizer-unidad categoria Diagnóstico y herramienta especial / Electricidad Automotriz
+   foto OK
+CREADO Pila de litio CR2450 3 V Panasonic (unidad) id 1236131125 precio 2990.0 permalink pila-de-litio-cr2450-3-v-panasonic-unidad categoria Diagnóstico y herramienta especial / Electricidad Automotriz
+   foto OK
+CREADO Pila de litio CR2450 3 V Toshiba (unidad) id 1236131126 precio 2590.0 permalink pila-de-litio-cr2450-3-v-toshiba-unidad categoria Diagnóstico y herramienta especial / Electricidad Automotriz
+   foto OK
+
 CREADO Renovador de gomas no siliconado EOX 5 L id 1236082441 precio 18000.0 permalink renovador-de-gomas-no-siliconado-eox-5-l categoria Insumos de taller / Químicos y Lubricantes
    foto OK
 CREADO Renovador de gomas no siliconado EOX 22 L id 1236082443 precio 42900.0 permalink renovador-de-gomas-no-siliconado-eox-22-l categoria Insumos de taller / Químicos y Lubricantes
