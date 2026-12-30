@@ -1,3 +1,10 @@
+2026-12-30 10:26 UTC · hoy 2026-12-30 · REAL
+categoría Promociones id 2758198
+vuelve a precio normal: Shampoo automotriz concentrado EOX 5 L (id 1236082444) precio 13252.0 -> 16565 · sale de Promociones
+   OK ahora precio 16565.0 stock 0
+BOMBA -20%: Aceitera manual con aplicador flexible 500cc (id 27697665) precio 10659.0 -> 8527 · entra a Promociones
+   OK ahora precio 8527.0 stock 5
+
 2026-12-29 17:51 UTC · hoy 2026-12-29 · REAL
 categoría Promociones id 2758198
 vuelve a precio normal: Pistola de sopletear con extensión de 110mm (id 27696566) precio 13189.0 -> 13189
