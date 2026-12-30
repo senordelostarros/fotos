@@ -1,0 +1,5 @@
+{"modo":"cual","pregunta":"Tienes que sacar una rótula con poco espacio: ¿cuál extractor cabe mejor?",
+ "fotos":["yato/raw/YT-0612-rec.jpg","yato/raw/YT-06122-rec.jpg"],
+ "opciones":["Extractor de rótulas 135 mm","Extractor de rótulas 100 mm"],"precios":[32989,26389],"correcta":[1],"producto":1,"pista_multiple":false,
+ "explicacion":"El de 100 mm: es más compacto y entra donde el de 135 mm no cabe. El de 135 mm sirve cuando hay espacio.",
+ "nombre":"Extractor de rótulas 100 mm YATO","codigo":"YT06122","precio":26389}
