@@ -1,0 +1,9 @@
+{"foto":"yato/raw/YT-2380-rec.jpg",
+ "problema":"¿Le entra agua y suciedad a tu herramienta neumática?",
+ "consecuencia":"El agua del compresor llega a la herramienta y la va dañando por dentro.",
+ "error":"Conectar la herramienta sin ningún filtro",
+ "por_que":"El aire del compresor trae agua y suciedad.",
+ "solucion":"Pon un mini filtro en la herramienta",
+ "nombre":"Mini filtro neumático YATO",
+ "beneficios":["Separa la suciedad y el agua","Va directo en la herramienta o manguera","Rosca G 1/4\""],
+ "precio":9339,"dibujo":"ninguno"}

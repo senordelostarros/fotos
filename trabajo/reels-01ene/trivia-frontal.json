@@ -1,0 +1,5 @@
+{"modo":"cual","pregunta":"Quieres prender la linterna con un movimiento de la mano, sin tocarla: ¿cuál?",
+ "fotos":["yato/raw/YT-08590-rec.jpg","yato/raw/YT-08592-rec.jpg"],
+ "opciones":["Frontal CREE 100 lm","Frontal recargable 480 lm"],"precios":[17589,43989],"correcta":[1],"producto":1,"pista_multiple":false,
+ "explicacion":"La de 480 lm: trae sensor de movimiento y es recargable. La de 100 lm es más simple y liviana.",
+ "nombre":"Frontal recargable 480 lm YATO","codigo":"YT08592","precio":43989}
