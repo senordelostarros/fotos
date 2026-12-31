@@ -1,3 +1,10 @@
+2026-12-31 17:48 UTC · hoy 2026-12-31 · REAL
+categoría Promociones id 2758198
+vuelve a precio normal: Aceitera manual con aplicador flexible 500cc (id 27697665) precio 10659.0 -> 10659
+   OK ahora precio 10659.0 stock 5
+BOMBA -20%: Caimán con Punta 165 mm (id 27696760) precio 8439.0 -> 8439
+   OK ahora precio 8439.0 stock 5
+
 2026-12-31 10:26 UTC · hoy 2026-12-31 · REAL
 categoría Promociones id 2758198
 vuelve a precio normal: Aceitera manual con aplicador flexible 500cc (id 27697665) precio 8527.0 -> 10659 · sale de Promociones
@@ -398,6 +405,4 @@ BOMBA -20%: Probador de batería y alternador 12 V (id 37114320) precio 16489.0 
    OK ahora precio 13191.0 stock 0
 
 2026-11-27 18:31 UTC · hoy 2026-11-27 · PRUEBA (no cambia nada)
-vuelve a precio normal: Jabón mecánico 2 litros (id 27697791) precio 14289.0 -> 14289
-BOMBA -20%: ESTETOSCOPIO PARA DETECTAR RUIDO DE MOTORES (id 27697880) precio 8712.0 -> 8712
-
+vuelve a precio normal: Jabón mecánico 2 litros (id 2
