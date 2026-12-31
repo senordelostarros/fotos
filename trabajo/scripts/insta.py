@@ -33,7 +33,7 @@ def recortar(path, umbral=238):
     """Producto con fondo blanco transparente (solo el blanco unido al borde)."""
     im = Image.open(path).convert("RGB")
     a = np.asarray(im).astype(np.int16)
-    claro = a.max(axis=2) > umbral
+    claro = a.min(axis=2) > umbral  # min: solo blanco real (max borraba rojos y amarillos)
     et, n = ndimage.label(claro)
     borde = set(et[0, :]) | set(et[-1, :]) | set(et[:, 0]) | set(et[:, -1])
     borde.discard(0)
