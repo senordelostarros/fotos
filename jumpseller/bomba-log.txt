@@ -1,3 +1,10 @@
+2027-01-01 10:26 UTC · hoy 2027-01-01 · REAL
+categoría Promociones id 2758198
+vuelve a precio normal: Caimán con Punta 165 mm (id 27696760) precio 8439.0 -> 10549 · sale de Promociones
+   OK ahora precio 10549.0 stock 5
+BOMBA -20%: Mini filtro para herramientas neumáticas (id 27698350) precio 9339.0 -> 7471 · entra a Promociones
+   OK ahora precio 7471.0 stock 5
+
 2026-12-31 17:48 UTC · hoy 2026-12-31 · REAL
 categoría Promociones id 2758198
 vuelve a precio normal: Aceitera manual con aplicador flexible 500cc (id 27697665) precio 10659.0 -> 10659
@@ -399,10 +406,4 @@ BOMBA -20%: Probador de batería y alternador 12 V (id 37114320) precio 13191.0 
    OK ahora precio 13191.0 stock 0
 
 2026-11-28 10:33 UTC · hoy 2026-11-28 · REAL
-vuelve a precio normal: ESTETOSCOPIO PARA DETECTAR RUIDO DE MOTORES (id 27697880) precio 8712.0 -> 10890
-   OK ahora precio 10890.0 stock 5
-BOMBA -20%: Probador de batería y alternador 12 V (id 37114320) precio 16489.0 -> 13191
-   OK ahora precio 13191.0 stock 0
-
-2026-11-27 18:31 UTC · hoy 2026-11-27 · PRUEBA (no cambia nada)
-vuelve a precio normal: Jabón mecánico 2 litros (id 2
+vuelve a precio normal: ESTETOSCOPIO PARA DETECTAR RUI
