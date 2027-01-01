@@ -135,6 +135,21 @@ a{color:inherit}
   .dots{bottom:10px}
 }
 
+
+/* saludo Año Nuevo (se muestra hasta el 8 ene 2027) */
+section.an{display:none;grid-area:an;position:relative;overflow:hidden;border-radius:18px;background:radial-gradient(circle at 85% 20%,rgba(255,199,44,.35),transparent 45%),radial-gradient(circle at 70% 90%,rgba(111,200,218,.3),transparent 40%),linear-gradient(135deg,#0B1024,#1D2126);color:#fff;padding:20px 18px;box-sizing:border-box;min-width:0}
+.pg.an-on section.an{display:block}
+.pg.an-on{grid-template-areas:"an an" "bus bus" "rot rot" "nav hero" "dad dad" "comp comp" "vid vid"}
+section.an .k{font:600 12px Poppins,system-ui,sans-serif;letter-spacing:.12em;color:#6FC8DA;margin:0 0 4px}
+section.an h2{font:800 34px/1.05 Poppins,system-ui,sans-serif;color:#FFC72C;margin:0}
+section.an p{font:400 14.5px/1.45 Poppins,system-ui,sans-serif;color:#E1E8EE;margin:8px 0 0;max-width:560px}
+section.an p b{color:#fff}
+section.an .cf{position:absolute;inset:0;pointer-events:none}
+section.an .cf i{position:absolute;width:9px;height:4px;border-radius:2px;opacity:.85}
+section.an .fw{position:absolute;right:14px;top:50%;transform:translateY(-50%);font-size:54px;line-height:1}
+@media(min-width:761px){section.an{padding:26px 30px}section.an h2{font-size:44px}section.an p{font-size:16px}section.an .fw{font-size:80px;right:40px}}
+@media(max-width:760px){.pg.an-on{grid-template-areas:"an" "bus" "nav" "rot" "dad" "comp" "vid" "hero"}section.an .fw{font-size:40px;top:22px;transform:none}}
+
 /* portada: banner fijo arriba (con categorías) y carrusel de promociones abajo */
 .pg{grid-template-areas:"bus bus" "rot rot" "nav hero" "dad dad" "comp comp" "vid vid";row-gap:16px}
 .pg form.bus{grid-area:bus;margin:0;min-width:0}
@@ -236,6 +251,14 @@ section.vid h2{grid-area:t;font-size:26px;align-self:end}section.vid p.sub{grid-
 </head>
 <body>
 <div class="w pg">
+
+  <section class="an" aria-label="Saludo de Año Nuevo">
+    <div class="cf" id="anCf"></div>
+    <div class="fw" aria-hidden="true">🎆</div>
+    <div class="k">EL SEÑOR DE LOS TARROS</div>
+    <h2>¡Feliz 2027!</h2>
+    <p>Gracias a todos los talleres, empresas y clientes que confiaron en nosotros en 2026. <b>Vamos por un año con más soluciones para tu taller.</b></p>
+  </section>
 
   <form class="bus" action="https://senordelostarros.github.io/fotos/buscar.html" method="get" target="_top" role="search">
     <svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="M20 20l-4-4"/></svg>
@@ -383,6 +406,10 @@ section.vid h2{grid-area:t;font-size:26px;align-self:end}section.vid p.sub{grid-
     ]
   ];
   // NAVIDAD 2026: hasta el 25 dic la portada muestra los regalos (después vuelve sola a las TANDAS)
+
+  (function(){var pg=document.querySelector('.pg');if(!pg||Date.now()>=Date.UTC(2027,0,8,3))return;pg.classList.add('an-on');
+   var cf=document.getElementById('anCf'),col=['#FFC72C','#6FC8DA','#FF5A4D','#fff','#66E680'];
+   for(var i=0;i<38;i++){var e=document.createElement('i');e.style.left=(55+Math.random()*45)+'%';e.style.top=(Math.random()*100)+'%';e.style.background=col[i%5];e.style.transform='rotate('+Math.round(Math.random()*180)+'deg)';cf.appendChild(e);}})();
   var REGALOS=[
       ['Corta con las malas vibras','Cuchillo hoja negra drop point YATO','cuchillo-con-hoja-negra-drop-point-95-mm-de-largo',20779,'trabajo/fotos-regalos/ms-cuchillo-con-hoja-negra-drop-point-95-mm-de-largo.jpg'],
       ['Corta con las malas vibras','Cuchillo negro plegable 190 mm YATO','cuchillo-negro-plegable-190-mm',16049,'trabajo/fotos-regalos/YT-76051-0.jpg'],
