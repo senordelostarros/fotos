@@ -1,3 +1,10 @@
+2027-01-02 10:26 UTC · hoy 2027-01-02 · REAL
+categoría Promociones id 2758198
+vuelve a precio normal: Mini filtro para herramientas neumáticas (id 27698350) precio 7471.0 -> 9339 · sale de Promociones
+   OK ahora precio 9339.0 stock 5
+BOMBA -20%: Display de abrazaderas con perno, 26 piezas (id 37114185) precio 8789.0 -> 7031 · entra a Promociones
+   OK ahora precio 7031.0 stock 0
+
 2027-01-01 18:05 UTC · hoy 2027-01-01 · REAL
 categoría Promociones id 2758198
 vuelve a precio normal: Caimán con Punta 165 mm (id 27696760) precio 10549.0 -> 10549
@@ -400,10 +407,4 @@ vuelve a precio normal: Probador de batería y alternador 12 V (id 37114320) pre
 BOMBA -20%: Cubo para comprimir caliper de freno (id 37114270) precio 7031.0 -> 7031
    OK ahora precio 7031.0 stock 0
 
-2026-11-29 14:29 UTC · hoy 2026-11-29 · REAL
-vuelve a precio normal: Probador de batería y alternador 12 V (id 37114320) precio 13191.0 -> 16489
-   OK ahora precio 16489.0 stock 0
-BOMBA -20%: Cubo para comprimir caliper de freno (id 37114270) precio 8789.0 -> 7031
-   OK ahora precio 7031.0 stock 0
-
-2026-11-28 18:06 UTC · hoy 2026-11-28 · REA
+2026-11-29 14:29 UTC
